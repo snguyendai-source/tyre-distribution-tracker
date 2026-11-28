@@ -1,31 +1,47 @@
 {
-  "runAt": "2026-11-27T16:22:32.438692+00:00",
-  "totalNew": 3,
+  "runAt": "2026-11-28T15:15:41.326588+00:00",
+  "totalNew": 5,
   "entitiesChecked": 26,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 5,
   "newItemsByEntity": {
-    "Hankook": [
+    "Bridgestone": [
       {
-        "title": "Hankook iON FlexClimate wins the 2026 Auto Bild EV all-season tyre test - Hankook Media Center",
-        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOVzNIblpVbGpzTkVEbG1yd3Q0dk5JNkwyQlpEUnUyNDR4QTJ1TXVWT0FxbFV2RnBZQ3otdlF0NE02eWlOLWVrdXN0RHVWREpFeGR6d3k2ak5lN2hMWG5oU3JnZGY0QzN1ZzR2dlphYktSUXVUb0lwbXFsZW14aDZhZllONnJ5WWF1VWJXa09TT0Ztclg0VEY2SXNqdHFFZS0zb1dvR01BS1NTOTdyRzg5X0pnMm0td2R0RDB2UHpIc09mU3dHd1dYMVBPd2FSbTFjVnNfNGhtV29fejJHT3NaR2kzV1hGN1pPTGpnSV9rV1k1ZEt4dkhzZVVlWXhoZi1xQUczR0JTcGdpSUpLY0JXdGFtS3hlUXhsWV96Rm5xYTQ?oc=5",
-        "pubDate": "Thu, 28 May 2026 07:00:00 GMT",
-        "category": "Korean"
-      }
-    ],
-    "Michelin": [
-      {
-        "title": "Compagnie Générale des Établissements Michelin Société en commandite par actions (ML.PA) - Yahoo Finance Singapore",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5VE9UVVVyMmUzcFV2TEVTNzl1b2NKTEFhY3JaeVhzYzBMQzhscjlBSXE3Vm9BRzNreUxWRzB5RWpwWFRqTmk4SkxsSUtBYTA4dFhN?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 10:35:57 GMT",
+        "title": "Bridgestone Extends Tyre Partnership with Lamborghini - Construction World",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdThvVGpxVFZST19rcGlEWHBqQjU5ZldkblVnenMxV1ZzbmJtb1NZT3lNbU83c19PQjVMSTFqUmFnQ3dYOXpNUDVSMUxiT0NybUFaNjZWYjlLY2toNDlFUGRiQ201a3RjUTdxMEVWYjZvUFRMcGFIZzNPSGhrMldXN3JiNDRvdEhpSkV4TGJGRUd0RFRDS01TOERpbDlBX0x0S1lLLTZxdW5NbkQyUDR6aUtRSWxqUnBVYkJVSzljOVd0ZXZl?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 10:38:10 GMT",
         "category": "Premium global"
       }
     ],
-    "Toyo Tires": [
+    "Nokian Tyres": [
       {
-        "title": "Toyo Tires evaluating construction of new factory - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkc1enNSSm02M2tJdGVkVDhZNkI5ZDl4MDg3U0NsRXBPcHV6SW9Uc3I1UFNMcEVKdGJkay0yZUZicUJGZXdXdjlyN1VNZVVVVHhUSW53LVBpSE9XTlY4T2FNS01vTVdNTDI2bWdYYTR4WDlEQVlQcGNZZll1M1RVV0NNak9kZlNSU0RBajUtSkl1UERMRUhHb1hSWFUxVUVrN2dfWUpER1E?oc=5",
-        "pubDate": "Wed, 29 Oct 2025 07:00:00 GMT",
-        "category": "Japanese"
+        "title": "Nokian Tyres offering “predictable, high-performance driving” with Snowproof 3P - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVVKT3dnOTZCS2cwcGsyTklWd0R2Q1JLWWhkbEJiUS01M0xDaXJRU2tNdkMtMWxydVpsQWl5US1NYlZxZ0s0N21PY3hPTE96dVQ1VEJ6MldhYWx1MkhXX1NvbXk4V2NzUEVSQ3hiYUhsSXp0Y1FWMnRoUWxWVU5hc2Z4by11aFAydVd0MnQ2eFphbElzakU0UjJEQTdiY1dnVVRpXzBIclVUMkVSTUVjUg?oc=5",
+        "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT",
+        "category": "Nordic"
+      }
+    ],
+    "Sailun Tire": [
+      {
+        "title": "Maxam-Tire-opens-Latin-America-branch-in-Panama - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVV5S0E1bDNNbU1XRTY0SXpWQ2duaUFvWm9oTzVZY1NYNGRtNU5KNTdZZ1o5WkE3enN6SlhkLWhtejQ0anJvaTNpR3o3ZlR2SGU0TzdlZVZ1WE91R0dJVWxwZjBhend6clJYM1Z3VTFSeE9FLVpHcy00amdJLTVJUjQtUmhnYkVtRjB6THJtU29sNnZyTC1ITERlLV9WeXhOWVU2am1FQkktbUN3U2dR?oc=5",
+        "pubDate": "Thu, 18 Aug 2016 07:00:00 GMT",
+        "category": "Chinese"
+      }
+    ],
+    "Maxxis Tyres": [
+      {
+        "title": "Maxxis Ravager Folding Tyre - Cycling News | Bike Reviews - Road.cc",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40bzVDMWE4dHlkdktjZnlFY0M4eWlldE1zd3ZYRFk5MDhIMkRKcE9wWUVjVGJDdTczY0pVTUZtQ18tNXFsLVMzOGNjcEJQc2pLYlFudlhEdXVmUW43S0NMdjl5d3hMS3oyWnN2X0ZzM2c5LXc?oc=5",
+        "pubDate": "Tue, 07 Dec 2021 08:00:00 GMT",
+        "category": "Taiwanese"
+      }
+    ],
+    "MRF Tyres": [
+      {
+        "title": "MRF Tyres extends New Zealand Rally Championship control tyre deal - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb3h5UnB4eTdfLWpRdUxLMlA5ZkZ6UGNHRnh0SGw1MExINkxPY2g3MV9oeVlyc1ctcHQzcF84X2Z0ZlQ4Y1NEWlZLNlo5dERRTGtBcUp4TUgxVnZhdXBBcmtSYTltSm1xTGRlZlRoXzBwZm5hamZTYTNMZlItdUV1TVRYRHloakV6Tmx5MlFfblNGeldhQXcxc01fOWVMd1BRbnZB?oc=5",
+        "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
+        "category": "Indian"
       }
     ]
   }
