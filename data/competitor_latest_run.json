@@ -1,47 +1,47 @@
 {
-  "runAt": "2026-11-28T15:15:41.326588+00:00",
+  "runAt": "2026-11-29T15:17:38.331299+00:00",
   "totalNew": 5,
   "entitiesChecked": 26,
   "entitiesWithNews": 5,
   "newItemsByEntity": {
-    "Bridgestone": [
+    "Michelin": [
       {
-        "title": "Bridgestone Extends Tyre Partnership with Lamborghini - Construction World",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdThvVGpxVFZST19rcGlEWHBqQjU5ZldkblVnenMxV1ZzbmJtb1NZT3lNbU83c19PQjVMSTFqUmFnQ3dYOXpNUDVSMUxiT0NybUFaNjZWYjlLY2toNDlFUGRiQ201a3RjUTdxMEVWYjZvUFRMcGFIZzNPSGhrMldXN3JiNDRvdEhpSkV4TGJGRUd0RFRDS01TOERpbDlBX0x0S1lLLTZxdW5NbkQyUDR6aUtRSWxqUnBVYkJVSzljOVd0ZXZl?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 10:38:10 GMT",
+        "title": "Partial court victory for Michelin in fight against EU cartel dawn raids - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNclVoR0pNbXJ6SXFOcDZXRXd0ekVFTlN3N2pyVDdUM3dPS2pDMVh3WkRDbks2S05BV3hqeU9DLTJMSEdUQTN0czR0OU96WkQzV1hhTjZzbi0yMEk2WmhVSjJUeWRraTQ1UElmTjhnQ044MlY2c2hOTjFDMk1QNW9kTVlOeW5QcVFWMzY2bHZ3TUtBUzJWRU5RR3JvcTdxandfYkVfaTQ1TzRaeWZxR0R4TjdaRzVHLTVUNThyMXBrMlVxMnNGWXpCYVFJZngzZGIzRTRfaDlLWno?oc=5",
+        "pubDate": "Thu, 10 Jul 2025 07:00:00 GMT",
         "category": "Premium global"
       }
     ],
-    "Nokian Tyres": [
+    "Nexen Tire": [
       {
-        "title": "Nokian Tyres offering “predictable, high-performance driving” with Snowproof 3P - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVVKT3dnOTZCS2cwcGsyTklWd0R2Q1JLWWhkbEJiUS01M0xDaXJRU2tNdkMtMWxydVpsQWl5US1NYlZxZ0s0N21PY3hPTE96dVQ1VEJ6MldhYWx1MkhXX1NvbXk4V2NzUEVSQ3hiYUhsSXp0Y1FWMnRoUWxWVU5hc2Z4by11aFAydVd0MnQ2eFphbElzakU0UjJEQTdiY1dnVVRpXzBIclVUMkVSTUVjUg?oc=5",
-        "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT",
-        "category": "Nordic"
+        "title": "Nexen Tire opens Purple Snow testing facility in Finland - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90OGFwQ0FiWElVSHJPX1h4UF9nTDNyak9YRGhtZWpnX2w4U1ZkVHNEWmZPcC1COXI3M0U1LXVqc3lqbzhrdkN4U1FaaHIzSlZoNlkwMjZaWDlzeExlMWVGOTZHRV96M3hSNjA1OVMwY0RxWVluTGZxTW9WbnZsVUk?oc=5",
+        "pubDate": "Tue, 17 Feb 2026 08:00:00 GMT",
+        "category": "Korean"
+      }
+    ],
+    "Hankook": [
+      {
+        "title": "Hankook presents its city bus tyre SmartCity AU04+ with an even longer service life - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQkNNcWRMOW14aUNMa2RQOFhZVkF4YkZ1Uks5V2taQlNVR1Vza0RhTzlHVWFJdFMtYkJWckhLVmZBYk16ZEdtU3NIdW9QaUNQWTVHcXd5Z25tQno1Qk9xdnI1VndXWGlObGZxLXBfWC1rVzh4TUJnZldiSURtalpkNkpuRHBXSnAxaHYyZUQzYzlrWldGazBxYVk0S21Ta2xvY25uQzktRTIwb1pSMG5EZExFRmk3MWtNT3BIaVMtRGF6R1ZudlBTS2kzYU1rdUNXTlFhN2xUOURLdWJwanUxY3l3MkREQm4xX3N2cDQzVnhVMUhfeUlUREE3TG5CSEhYQmtGTk1rLXlpWGxwcG1OeFhPWUxCUjg5Wk9IZFp4ckduTkJpMVc3ZGljUUVlZERfdHZmMDRUajBTbTh6ZDNnMU1hWQ?oc=5",
+        "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT",
+        "category": "Korean"
+      }
+    ],
+    "Falken Tyres": [
+      {
+        "title": "Falken Tyre AZENIS FK510 - Cision News",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzEyV2FwZXFua2tvSGdCMFltUEJaUG5Gd2dHQ09QMlZVSVFsNjJjbUczNlMtY0ZGMHhzTGNVVzRfbHBBeW5wV0FLc0RDdTkzdlRDT1RnTjY5dlhRYkgwY1UxWFBmNklpV2pCczlqM1FvbkF1dmVfamE0dWZ5Y05JczQ1X1I?oc=5",
+        "pubDate": "Mon, 29 Feb 2016 08:00:00 GMT",
+        "category": "Japanese"
       }
     ],
     "Sailun Tire": [
       {
-        "title": "Maxam-Tire-opens-Latin-America-branch-in-Panama - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVV5S0E1bDNNbU1XRTY0SXpWQ2duaUFvWm9oTzVZY1NYNGRtNU5KNTdZZ1o5WkE3enN6SlhkLWhtejQ0anJvaTNpR3o3ZlR2SGU0TzdlZVZ1WE91R0dJVWxwZjBhend6clJYM1Z3VTFSeE9FLVpHcy00amdJLTVJUjQtUmhnYkVtRjB6THJtU29sNnZyTC1ITERlLV9WeXhOWVU2am1FQkktbUN3U2dR?oc=5",
-        "pubDate": "Thu, 18 Aug 2016 07:00:00 GMT",
+        "title": "Sailun to invest $1.1 billion in Egyptian tire plant - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNTRkQVpnOHRuSGJDamxYbzNSY2hPNURLZ3JyVG51NV9zNEpOMWFxUDFMakp6emtUVFRlNldfLU1SRk5NRHJ5NlBNUnE2b09IWVo0Q1ctY29YcDVFNTFfZUFlMUFCWFI0Q2hfd0lUeUpQN0dkWEtPWWJQX3dBX2l1Q3VKZmFTejg?oc=5",
+        "pubDate": "Fri, 19 Jun 2026 07:00:00 GMT",
         "category": "Chinese"
-      }
-    ],
-    "Maxxis Tyres": [
-      {
-        "title": "Maxxis Ravager Folding Tyre - Cycling News | Bike Reviews - Road.cc",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40bzVDMWE4dHlkdktjZnlFY0M4eWlldE1zd3ZYRFk5MDhIMkRKcE9wWUVjVGJDdTczY0pVTUZtQ18tNXFsLVMzOGNjcEJQc2pLYlFudlhEdXVmUW43S0NMdjl5d3hMS3oyWnN2X0ZzM2c5LXc?oc=5",
-        "pubDate": "Tue, 07 Dec 2021 08:00:00 GMT",
-        "category": "Taiwanese"
-      }
-    ],
-    "MRF Tyres": [
-      {
-        "title": "MRF Tyres extends New Zealand Rally Championship control tyre deal - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb3h5UnB4eTdfLWpRdUxLMlA5ZkZ6UGNHRnh0SGw1MExINkxPY2g3MV9oeVlyc1ctcHQzcF84X2Z0ZlQ4Y1NEWlZLNlo5dERRTGtBcUp4TUgxVnZhdXBBcmtSYTltSm1xTGRlZlRoXzBwZm5hamZTYTNMZlItdUV1TVRYRHloakV6Tmx5MlFfblNGeldhQXcxc01fOWVMd1BRbnZB?oc=5",
-        "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
-        "category": "Indian"
       }
     ]
   }

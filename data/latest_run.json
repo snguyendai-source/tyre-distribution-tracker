@@ -1,17 +1,7 @@
 {
-  "runAt": "2026-11-28T15:15:41.326588+00:00",
-  "totalNew": 1,
+  "runAt": "2026-11-29T15:17:38.331299+00:00",
+  "totalNew": 0,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
-  "newItemsByEntity": {
-    "Tructyre": [
-      {
-        "title": "Tructyre ATS Creates New Jobs In Gateshead - Newcastle Magazine",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CdFBGcEFsaVZOM3Ntb09SSmxFUzhtZHVwd0FObW9sbFY2UnFCTjBaSE5vc1E3TEg3NnQyODBoR0VHUVhzX282SEZjVXd4a2ZRcjJFbEdSdmU5MmFWeW1QUU1xVEoxT0k5X3A0cTQxbkhhVUJ4c1h6WHhJQkw?oc=5",
-        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
-        "country": "UK",
-        "cluster": "North-West"
-      }
-    ]
-  }
+  "entitiesWithNews": 0,
+  "newItemsByEntity": {}
 }
