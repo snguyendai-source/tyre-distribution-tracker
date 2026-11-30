@@ -1,47 +1,39 @@
 {
-  "runAt": "2026-11-29T15:17:38.331299+00:00",
-  "totalNew": 5,
+  "runAt": "2026-11-30T18:44:50.406451+00:00",
+  "totalNew": 4,
   "entitiesChecked": 26,
-  "entitiesWithNews": 5,
+  "entitiesWithNews": 4,
   "newItemsByEntity": {
-    "Michelin": [
+    "Goodyear": [
       {
-        "title": "Partial court victory for Michelin in fight against EU cartel dawn raids - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNclVoR0pNbXJ6SXFOcDZXRXd0ekVFTlN3N2pyVDdUM3dPS2pDMVh3WkRDbks2S05BV3hqeU9DLTJMSEdUQTN0czR0OU96WkQzV1hhTjZzbi0yMEk2WmhVSjJUeWRraTQ1UElmTjhnQ044MlY2c2hOTjFDMk1QNW9kTVlOeW5QcVFWMzY2bHZ3TUtBUzJWRU5RR3JvcTdxandfYkVfaTQ1TzRaeWZxR0R4TjdaRzVHLTVUNThyMXBrMlVxMnNGWXpCYVFJZngzZGIzRTRfaDlLWno?oc=5",
-        "pubDate": "Thu, 10 Jul 2025 07:00:00 GMT",
+        "title": "Goodyear Announces Sale of Dunlop Brand to Sumitomo Rubber Industries - Goodyear",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS12LWVDemdFajNKdkpxWldhSlJHNVpBd0k2YWFScHZILWU5UGtFLWpiR1g2Ry16anY1Tl8tNUtjTjNqT2dPUFBUVlc2UndOdlpHcmt1a0Z0eXVDMDBIZXVRSjFRMjVSTXRGUGExajY1TXZuUTNPT0JJN2xSd2d5ZDIzTnpadnd6Qi13cnI5Nlg1dVBSdlVuMUxEZGZ0WjdYV0lSUHptZ1VLZw?oc=5",
+        "pubDate": "Tue, 07 Jan 2025 08:00:00 GMT",
         "category": "Premium global"
       }
     ],
-    "Nexen Tire": [
+    "Bridgestone": [
       {
-        "title": "Nexen Tire opens Purple Snow testing facility in Finland - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90OGFwQ0FiWElVSHJPX1h4UF9nTDNyak9YRGhtZWpnX2w4U1ZkVHNEWmZPcC1COXI3M0U1LXVqc3lqbzhrdkN4U1FaaHIzSlZoNlkwMjZaWDlzeExlMWVGOTZHRV96M3hSNjA1OVMwY0RxWVluTGZxTW9WbnZsVUk?oc=5",
-        "pubDate": "Tue, 17 Feb 2026 08:00:00 GMT",
-        "category": "Korean"
+        "title": "Bridgestone extends tyre partnership with Lamborghini - Construction Week India",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjJvSkppUFN2anJRMUU2NzJSLTRSYmJya1dHVl90eE9uVEg1a2hBWG5RMm90Q0VNSHNXSUtnVzgtVUQ0R2hoLTJ4c0JOSHhmMllwRjJyamh5WUhVU1FjMzBzTmpPWlMxU2FINmx5UDJUZEZKTWFNd0ptaWtzeFRrQkZRcTZmbnlqZVdoSGd1ODlxX3prUXdnMEg4SW1OLXA3eWc?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 04:05:00 GMT",
+        "category": "Premium global"
       }
     ],
-    "Hankook": [
+    "Pirelli": [
       {
-        "title": "Hankook presents its city bus tyre SmartCity AU04+ with an even longer service life - Hankook Media Center",
-        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQkNNcWRMOW14aUNMa2RQOFhZVkF4YkZ1Uks5V2taQlNVR1Vza0RhTzlHVWFJdFMtYkJWckhLVmZBYk16ZEdtU3NIdW9QaUNQWTVHcXd5Z25tQno1Qk9xdnI1VndXWGlObGZxLXBfWC1rVzh4TUJnZldiSURtalpkNkpuRHBXSnAxaHYyZUQzYzlrWldGazBxYVk0S21Ta2xvY25uQzktRTIwb1pSMG5EZExFRmk3MWtNT3BIaVMtRGF6R1ZudlBTS2kzYU1rdUNXTlFhN2xUOURLdWJwanUxY3l3MkREQm4xX3N2cDQzVnhVMUhfeUlUREE3TG5CSEhYQmtGTk1rLXlpWGxwcG1OeFhPWUxCUjg5Wk9IZFp4ckduTkJpMVc3ZGljUUVlZERfdHZmMDRUajBTbTh6ZDNnMU1hWQ?oc=5",
-        "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT",
-        "category": "Korean"
+        "title": "Pirelli CEO Casaluci: Europe Set an EV Target Without an Industrial Policy — and Chinese Suppliers Are Shipping Prototypes While Europe Signs NDAs - finance.biggo.com",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVEpyS0pZZ0xVS1ZRYk1UcHM1TXIyYjlYWk8yYnU0NWRaNE41X0J3ZHVDeXc4dnF3SGxvLTJKTGw4b0ZTRXBHV3ZydFhJbU51Wk8wb3ZjbzZWUU0?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "category": "Premium global"
       }
     ],
     "Falken Tyres": [
       {
-        "title": "Falken Tyre AZENIS FK510 - Cision News",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzEyV2FwZXFua2tvSGdCMFltUEJaUG5Gd2dHQ09QMlZVSVFsNjJjbUczNlMtY0ZGMHhzTGNVVzRfbHBBeW5wV0FLc0RDdTkzdlRDT1RnTjY5dlhRYkgwY1UxWFBmNklpV2pCczlqM1FvbkF1dmVfamE0dWZ5Y05JczQ1X1I?oc=5",
-        "pubDate": "Mon, 29 Feb 2016 08:00:00 GMT",
+        "title": "Malcolm Bates Arranges a ‘Real Life’ Test: HANDS ON: Testing Time for Falken Tyres in the Waste Collection Sector - Waste Management World",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1RBaVhUVkR1bUQtUVhaTmtkTXVjTi1YY180a1p5UEhEQ3kzR1VxZlBZaWt4REgyWF9RQnJ0LWNEM2R6VGVDLVlYVlZKdkxYLWVXemJSenBJLWQwdmY3eUc2bUJ0OGI4YzVLVDF2dFBZQkNJMUNNQjRBdllxR25KNWZLY0t6VzlNRVcwOHBVMzdVLUxWYVd6Y3VXSVc1QVdETmlZYzRXU01nNDBKSGdMMkgzZw?oc=5",
+        "pubDate": "Tue, 09 Oct 2018 07:00:00 GMT",
         "category": "Japanese"
-      }
-    ],
-    "Sailun Tire": [
-      {
-        "title": "Sailun to invest $1.1 billion in Egyptian tire plant - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNTRkQVpnOHRuSGJDamxYbzNSY2hPNURLZ3JyVG51NV9zNEpOMWFxUDFMakp6emtUVFRlNldfLU1SRk5NRHJ5NlBNUnE2b09IWVo0Q1ctY29YcDVFNTFfZUFlMUFCWFI0Q2hfd0lUeUpQN0dkWEtPWWJQX3dBX2l1Q3VKZmFTejg?oc=5",
-        "pubDate": "Fri, 19 Jun 2026 07:00:00 GMT",
-        "category": "Chinese"
       }
     ]
   }
