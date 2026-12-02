@@ -1,7 +1,44 @@
 {
-  "runAt": "2026-11-30T18:44:50.406451+00:00",
-  "totalNew": 0,
+  "runAt": "2026-12-02T01:42:03.828697+00:00",
+  "totalNew": 4,
   "entitiesChecked": 118,
-  "entitiesWithNews": 0,
-  "newItemsByEntity": {}
+  "entitiesWithNews": 4,
+  "newItemsByEntity": {
+    "Interpneu": [
+      {
+        "title": "Interpneu looking to grow in Europe - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wLWdEU1NpdXczc2thcWcxa0JuNEhfeE1rVVlJNjVqXzYyWXZGQ0V1RVBxWlB0LU9WRWN5QVdCV182VGhoaHNEcGlKSU1SQWlLLW9wZ19XajVDUTEzUnlCRjdkNUpyVmlGY0RKRGFveThuZGU4MXdWUFVn?oc=5",
+        "pubDate": "Wed, 04 Jul 2018 07:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Reifen Müller": [
+      {
+        "title": "Noerr advises Hankook on takeover of Reifen-Müller - Private Equity Wire",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGhyUmlWTHp2NERmRkxXRXFKQjNwTk9hX095M05ZVFBsbm00VldENlRYQXJwS1k2VklESjFXNHNuRnBiSG5rcTFjX08tTlY5bmFZZ3JMUHphM3VZRlNVT3RXZHpZZktaZ3NaZDhTYi01eHVJeXJYUFJMU0RCWXRib1lnRk1ydw?oc=5",
+        "pubDate": "Mon, 23 Jul 2018 07:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Blackcircles": [
+      {
+        "title": "Blackcircles.com unveils first TV ad - Campaign UK",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFRuSDZ5bmtyQlQ0ZE5rRVUzd1VYWk1FbGo5czlCTjdRY0ZpN0h2QkZfYVk4TUtGRnBDeGowYzhza3gxU1ZQdXg3c2twZHRkdWtvTXZqRzBHd2xURm42VjRKN25qeEZ4SVhXTUR5QmdmMWJsbGYzRTlLZGNYYnF1Mk9OZlB4ek1ja0lFYkNVU0JlQVhOQkl5NTl6THVXUlYzOXFnXw?oc=5",
+        "pubDate": "Mon, 21 Sep 2026 17:39:43 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
+    "Genan Holding": [
+      {
+        "title": "Genan loss may be more than £100 million - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSmFWOTA5bDBDTDU0d3VpdU8xOUFrWGpKcW5zakdxR0dDR3BfUWJ0V0VLNVpEUjhwc0duMjlTdXJPR3BMWElONjBTS0pOaVBGUGNTX2l6VzRnV19JazJwM1FPd0ptbUMtU0tIT3Q3a2V4ZGxlTnV1b1lJSXFTQm8?oc=5",
+        "pubDate": "Mon, 01 Sep 2014 07:00:00 GMT",
+        "country": "Denmark",
+        "cluster": "Central"
+      }
+    ]
+  }
 }
