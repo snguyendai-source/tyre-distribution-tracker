@@ -1,31 +1,45 @@
 {
-  "runAt": "2026-12-02T01:42:03.828697+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-03T06:38:35.507915+00:00",
+  "totalNew": 5,
   "entitiesChecked": 26,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 4,
   "newItemsByEntity": {
-    "Double Coin": [
+    "Kumho Tire": [
       {
-        "title": "Leading Mountain Off-Road Tire Manufacturers in China 2026: Driving Off-Road Tire Innovation - The Des Moines Register",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMUJnY0lXV184ZERoZGRjaGM5NkVZRHpVWHFncDJ5blBUSkdTeExjeU1ScDdSTnRxcERpc2I5ZVVENTNpWm9XbnhLNGY1NDlaZXAxMGJrUkFYVXZKSkwxX0NMakdibFZlVEQ1dEV5V1ZRVHFfZlllWnFWV0J1OXdaNERSRDRnOE1pN3JLSzlKdXRFWTRiQUZKWTBnOWJHTFc3ZExXaHRuVVpFWGQtY0FvcjJHZjBCbXdRaXJseVp0cUhPak5BX094ejBNQi0tZ211RkNtTGYwZjYwRnR0VmNLSWF5SDJkSU8z?oc=5",
-        "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-        "category": "Chinese"
+        "title": "Wolf Fuder leaves Kumho; Kurban named Head of Marketing - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPRHlEOHYwTjJUeTY3c0pETUhGak1VdTJuM1QzNnJRYUhLUjBsZWp4MVdMVWh2TUZQTGlHSnp0MVM4VzhNT3JLaW1hTUZ5SmJ4TkdZOU5IOWVEazV6dWJrdDVwUGRUTXg4SXBV?oc=5",
+        "pubDate": "Wed, 23 Aug 2023 07:00:00 GMT",
+        "category": "Korean"
+      },
+      {
+        "title": "Tony Lee heading Kumho’s European business - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQk1leU1CNTRBNkZMLUtsWEdrSzljVnVrSjVqTzZtQ0tBMWxPaW10NkdibnA2T2tJUGdtTzY4UXhHa2FLSU1tSG9CTjRKclRJbVBtMF9saGsxWFFoQUREZVVaaTVOV0JhdlR4NzRmQm13eFdvaWNFaXZEazdXTkl3cTJ3?oc=5",
+        "pubDate": "Thu, 06 Oct 2022 07:00:00 GMT",
+        "category": "Korean"
       }
     ],
-    "Maxxis Tyres": [
+    "Yokohama Rubber": [
       {
-        "title": "Tested : Ben’s Maxxis Assegai Review. - Wideopen Magazine",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVlCWHBnaUxQS1pSc0V6QWI2dmRfX3k1MmFjQ3BjWWpRNnlVQ2liSVJGVkhmekVPdHV5dThjenVYN1U1SF9PTjFnRDIwekhoOVh0cnlpYWxnMm50TGFjYlhzQ1VOeEljOUdIVVNnZUxlanVVelFja0xUR3N4RFBsYm9GY2Y?oc=5",
-        "pubDate": "Thu, 03 Sep 2020 07:00:00 GMT",
-        "category": "Taiwanese"
+        "title": "Yokohama Rubber announces leadership changes in North America and OHT business - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjY2TVRqYzUwWTJMOXBzaU50WGpWNEpablgyNEIxMGNLbVZHM1JKZnlBd0N3U1Z0ZW15RC1wRXZxUVJ1bmtZZDlMNUZfcXZMTk1YTmRYSDd5WWxMQUpsUFJWTHFtaVhxcU5DLUdWMEpHVG95VVJTVG1uRDZITHEtMGNqWS1kbVFFMHZMaE5BMk1FWTFnR1h2ajNtYjhxQWdIR3YwakNtUDZGVnRhRFA0U01qVQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 17:10:21 GMT",
+        "category": "Japanese"
       }
     ],
-    "MRF Tyres": [
+    "Toyo Tires": [
       {
-        "title": "The next step for a title-winning program - DirtFish",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84TFo2cmNRWkxhaV9nU0V1T3BwYjd5Q0FvY25ITHNIdi1KdEpWMGpZU0d6bWg5RFI2aDY4Nnk3SlNnRG9RcWM2cVVtVWstcUtIajBjVEdZY1piTjVuNDE2Z2VXRm81NUNmUmR5VVRqczZkMjQtckFPQg?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "category": "Indian"
+        "title": "Toyo Tires appoints Ralf Gutena to drive growth in Europe - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVC0tNlBZeGlZWlp6aG1hY2t6Z3BhMUJPa0wtYjJ1bnhxNzFGaDVoZVBxTEU2TExOc3ZkNEFybnNPR3pKa1FsWGlqSXJQbEJqS3hfQXA4T0t3NFk0ckdTU0hWQlhOTHFZaWM2N3ZIRERWbzZhc19pdkxjWHBpcjVTSEVCY3IwWm9kRDg2MXVrS2VQeGZmM0NN?oc=5",
+        "pubDate": "Wed, 19 Jul 2023 07:00:00 GMT",
+        "category": "Japanese"
+      }
+    ],
+    "Michelin": [
+      {
+        "title": "Michelin closing another 2 plants in Europe - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVdzSFYxV3RGU29idjhseU1FcTRsc0hDd19UYUlqQV9xZlRzaDZSYVlpUFdZWWR2eU43RW5zNGlidjhkUlBrNUdLYW0wT0RVMy1GbmJQdW1ab1hpVmFRY0YzSnJwa2RfN0pHYkxzd0duVUxtM25fMk05RmNpcmJTN1ZiTTc?oc=5",
+        "pubDate": "Tue, 05 Nov 2024 08:00:00 GMT",
+        "category": "Premium global"
       }
     ]
   }

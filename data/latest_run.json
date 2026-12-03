@@ -1,43 +1,52 @@
 {
-  "runAt": "2026-12-02T01:42:03.828697+00:00",
-  "totalNew": 4,
+  "runAt": "2026-12-03T06:38:35.507915+00:00",
+  "totalNew": 5,
   "entitiesChecked": 118,
-  "entitiesWithNews": 4,
+  "entitiesWithNews": 5,
   "newItemsByEntity": {
-    "Interpneu": [
+    "Best4Tires": [
       {
-        "title": "Interpneu looking to grow in Europe - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wLWdEU1NpdXczc2thcWcxa0JuNEhfeE1rVVlJNjVqXzYyWXZGQ0V1RVBxWlB0LU9WRWN5QVdCV182VGhoaHNEcGlKSU1SQWlLLW9wZ19XajVDUTEzUnlCRjdkNUpyVmlGY0RKRGFveThuZGU4MXdWUFVn?oc=5",
-        "pubDate": "Wed, 04 Jul 2018 07:00:00 GMT",
+        "title": "Vertical Price Fixing in Distribution: Key Takeaways from the German Federal Cartel Office’s Maxxis Decision - Fieldfisher",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZDhGMkY3WTlEQ0VibFR0bkhXTzJ6WFJZcmVuS0ZqOW1pa3ZrOHhYZmVPMVJoQWhEWV94S19RLUVXU19ybkZQSzUtTHJsdU9Xajhka0I3Z0loOXAwQ2dGaDJncWVoQV82SEJ6Wmh3WkxZZWozYWNPZTJlamlVWFJZaURFMzFJZnNRQjB0bzhNZVVGTERaOTdCVDYtVEk2WmZHREtGMWdXYjlTN2c0OEVnYVcySzBfY19JUWpHamU1LVFxTjVjS0ZWM0FwdVFoUVI0bF9xOF9PZ252dTVzb1RobXVn?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 17:16:16 GMT",
         "country": "Germany",
         "cluster": "Central"
       }
     ],
-    "Reifen Müller": [
+    "Tirendo": [
       {
-        "title": "Noerr advises Hankook on takeover of Reifen-Müller - Private Equity Wire",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGhyUmlWTHp2NERmRkxXRXFKQjNwTk9hX095M05ZVFBsbm00VldENlRYQXJwS1k2VklESjFXNHNuRnBiSG5rcTFjX08tTlY5bmFZZ3JMUHphM3VZRlNVT3RXZHpZZktaZ3NaZDhTYi01eHVJeXJYUFJMU0RCWXRib1lnRk1ydw?oc=5",
-        "pubDate": "Mon, 23 Jul 2018 07:00:00 GMT",
+        "title": "Enduro FIM 2026 tyres: Comparative Prices and Performances - Freenduro",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrV0hFQlRoQ0NDWTNueGt6UEI3NFpVcTV4TG56b3k3cVhmY2daellrdGJqM2E0SExhU2czRzQ2bDVCSmFJd1dKQlpzWl9SbFBKdWtGamJ5T01lYkliaW5ZcTVqV1o?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
         "country": "Germany",
         "cluster": "Central"
       }
     ],
-    "Blackcircles": [
+    "Hedin Group": [
       {
-        "title": "Blackcircles.com unveils first TV ad - Campaign UK",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFRuSDZ5bmtyQlQ0ZE5rRVUzd1VYWk1FbGo5czlCTjdRY0ZpN0h2QkZfYVk4TUtGRnBDeGowYzhza3gxU1ZQdXg3c2twZHRkdWtvTXZqRzBHd2xURm42VjRKN25qeEZ4SVhXTUR5QmdmMWJsbGYzRTlLZGNYYnF1Mk9OZlB4ek1ja0lFYkNVU0JlQVhOQkl5NTl6THVXUlYzOXFnXw?oc=5",
-        "pubDate": "Mon, 21 Sep 2026 17:39:43 GMT",
+        "title": "Hedin Mobility Group publishes the Annual Report for 2022 - Cision News",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONldxeHNxNWVKaDFCQkxXUG5LWS0tSnF3OHpJM2RocDluenlobGhfdjFxVEVabDFwLVlvZHVYRG5OSHNVNEVCZGpPZmdBSGNCMUY1ZEk1NUVPbjZsZ1ZuQ1Ayb2FGM0NmcjBoMzdfcmktb2dFZ3Rmem8wVFpwSHU3SlVHeFdTU2wzTWpFNW9TYnd2VzQ0TENONmpjM181LVdiYUFqY0xieTVwZEEtN2JKM3B5OXo3MGI0dkg4WTgtQkU?oc=5",
+        "pubDate": "Fri, 28 Apr 2023 07:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Halfords Autocentres": [
+      {
+        "title": "Halfords investors respond positively to results, Avayler under review - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmhMc3JPVThvYzI1d0treUk1OFFCaXhyVmVZWm9DYVRQVTl1dHJ4U1Vnd0VRS0ZEeVBoTV9iQmlaX2lWd0FKLW5odVNNdnVzTklDQ29XRlZVUlVST0g3UG5VajRQMl9rd00xemx0TXVLOEFCZlVobEZtbGF6UVZPcFpQeTNydXRjNGhVckZidUtIN283dklBX0tLMmNMYnJjS2gxY19JOA?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 15:45:49 GMT",
         "country": "UK",
         "cluster": "North-West"
       }
     ],
-    "Genan Holding": [
+    "Kwik Fit": [
       {
-        "title": "Genan loss may be more than £100 million - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSmFWOTA5bDBDTDU0d3VpdU8xOUFrWGpKcW5zakdxR0dDR3BfUWJ0V0VLNVpEUjhwc0duMjlTdXJPR3BMWElONjBTS0pOaVBGUGNTX2l6VzRnV19JazJwM1FPd0ptbUMtU0tIT3Q3a2V4ZGxlTnV1b1lJSXFTQm8?oc=5",
-        "pubDate": "Mon, 01 Sep 2014 07:00:00 GMT",
-        "country": "Denmark",
-        "cluster": "Central"
+        "title": "Bridgestone Named Kwik Fit Supplier of the Year 2024/2025 - Bridgestone EMEA newsroom",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVdWLXg1SVpSUnVteFlEUklvR1JOZk4wcWx0MnJHOUQ1Sk40UVVYTURjTjJjem92bENtekZ0U2FYN2tkR2ZqeUc4S05yVENjR2lZbUFhQmtGZFFvQy1PZEFRVVBHRm16cGF1MTMyRUZFQTd6SWZzd2FXODd5MXlVXzFnQXl1ZjFoRnZiY3V5dG1XS3NjUmJPRjNvOA?oc=5",
+        "pubDate": "Tue, 13 May 2025 07:00:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
       }
     ]
   }
