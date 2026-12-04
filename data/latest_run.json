@@ -1,50 +1,21 @@
 {
-  "runAt": "2026-12-03T06:38:35.507915+00:00",
-  "totalNew": 5,
+  "runAt": "2026-12-04T14:31:02.510814+00:00",
+  "totalNew": 2,
   "entitiesChecked": 118,
-  "entitiesWithNews": 5,
+  "entitiesWithNews": 1,
   "newItemsByEntity": {
-    "Best4Tires": [
+    "Tructyre": [
       {
-        "title": "Vertical Price Fixing in Distribution: Key Takeaways from the German Federal Cartel Office’s Maxxis Decision - Fieldfisher",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZDhGMkY3WTlEQ0VibFR0bkhXTzJ6WFJZcmVuS0ZqOW1pa3ZrOHhYZmVPMVJoQWhEWV94S19RLUVXU19ybkZQSzUtTHJsdU9Xajhka0I3Z0loOXAwQ2dGaDJncWVoQV82SEJ6Wmh3WkxZZWozYWNPZTJlamlVWFJZaURFMzFJZnNRQjB0bzhNZVVGTERaOTdCVDYtVEk2WmZHREtGMWdXYjlTN2c0OEVnYVcySzBfY19JUWpHamU1LVFxTjVjS0ZWM0FwdVFoUVI0bF9xOF9PZ252dTVzb1RobXVn?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 17:16:16 GMT",
-        "country": "Germany",
-        "cluster": "Central"
-      }
-    ],
-    "Tirendo": [
-      {
-        "title": "Enduro FIM 2026 tyres: Comparative Prices and Performances - Freenduro",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrV0hFQlRoQ0NDWTNueGt6UEI3NFpVcTV4TG56b3k3cVhmY2daellrdGJqM2E0SExhU2czRzQ2bDVCSmFJd1dKQlpzWl9SbFBKdWtGamJ5T01lYkliaW5ZcTVqV1o?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "country": "Germany",
-        "cluster": "Central"
-      }
-    ],
-    "Hedin Group": [
-      {
-        "title": "Hedin Mobility Group publishes the Annual Report for 2022 - Cision News",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONldxeHNxNWVKaDFCQkxXUG5LWS0tSnF3OHpJM2RocDluenlobGhfdjFxVEVabDFwLVlvZHVYRG5OSHNVNEVCZGpPZmdBSGNCMUY1ZEk1NUVPbjZsZ1ZuQ1Ayb2FGM0NmcjBoMzdfcmktb2dFZ3Rmem8wVFpwSHU3SlVHeFdTU2wzTWpFNW9TYnd2VzQ0TENONmpjM181LVdiYUFqY0xieTVwZEEtN2JKM3B5OXo3MGI0dkg4WTgtQkU?oc=5",
-        "pubDate": "Fri, 28 Apr 2023 07:00:00 GMT",
-        "country": "Germany",
-        "cluster": "Central"
-      }
-    ],
-    "Halfords Autocentres": [
-      {
-        "title": "Halfords investors respond positively to results, Avayler under review - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmhMc3JPVThvYzI1d0treUk1OFFCaXhyVmVZWm9DYVRQVTl1dHJ4U1Vnd0VRS0ZEeVBoTV9iQmlaX2lWd0FKLW5odVNNdnVzTklDQ29XRlZVUlVST0g3UG5VajRQMl9rd00xemx0TXVLOEFCZlVobEZtbGF6UVZPcFpQeTNydXRjNGhVckZidUtIN283dklBX0tLMmNMYnJjS2gxY19JOA?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 15:45:49 GMT",
+        "title": "Tructyre appoints new regional sales managers - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONlhJelhJVjlLMXllaVBETG1FYVNmYy1hOUpLWkt4OUZ6LXVFN1ExNXFHWHpsSVhzeWFRdGh2TGpfQ1NaSEhKcXUybDU2dGRGNURWR005RVlCQ0N5UXY4WG0tV1VORzBwNmhSLUpXZDZRMWdISkVrYzY5Y3JTLTlELS1oQ29ldVE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 17:10:50 GMT",
         "country": "UK",
         "cluster": "North-West"
-      }
-    ],
-    "Kwik Fit": [
+      },
       {
-        "title": "Bridgestone Named Kwik Fit Supplier of the Year 2024/2025 - Bridgestone EMEA newsroom",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVdWLXg1SVpSUnVteFlEUklvR1JOZk4wcWx0MnJHOUQ1Sk40UVVYTURjTjJjem92bENtekZ0U2FYN2tkR2ZqeUc4S05yVENjR2lZbUFhQmtGZFFvQy1PZEFRVVBHRm16cGF1MTMyRUZFQTd6SWZzd2FXODd5MXlVXzFnQXl1ZjFoRnZiY3V5dG1XS3NjUmJPRjNvOA?oc=5",
-        "pubDate": "Tue, 13 May 2025 07:00:00 GMT",
+        "title": "Tructyre appoints regional sales managers in growth drive - Motor Transport",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFdOaWpqelhfTkljTU5ZREcybGNhN0x4Q0xSd1dwd0xoUGRXY090UFlKZHl5SHh0b2I2YzJNU2VjcC1jbTFSVGpGVkk3ODhmMHItaEdVUjFVc0ZwZ2VJamYtelZMUnk1ZEZCbzZVRVdrVktWOTlxLVF1Xzk1bmRCa3VvQ2xkcjdmYkxfYnpiTUJSb1BDOHpmZzJmV2hPOG9mZHRlT2JFMWFSQ2lYVE1MZkpKZEY?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 13:42:28 GMT",
         "country": "UK",
         "cluster": "North-West"
       }

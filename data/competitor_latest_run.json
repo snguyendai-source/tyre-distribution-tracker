@@ -1,45 +1,31 @@
 {
-  "runAt": "2026-12-03T06:38:35.507915+00:00",
-  "totalNew": 5,
+  "runAt": "2026-12-04T14:31:02.510814+00:00",
+  "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 4,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Kumho Tire": [
+    "Goodyear": [
       {
-        "title": "Wolf Fuder leaves Kumho; Kurban named Head of Marketing - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPRHlEOHYwTjJUeTY3c0pETUhGak1VdTJuM1QzNnJRYUhLUjBsZWp4MVdMVWh2TUZQTGlHSnp0MVM4VzhNT3JLaW1hTUZ5SmJ4TkdZOU5IOWVEazV6dWJrdDVwUGRUTXg4SXBV?oc=5",
-        "pubDate": "Wed, 23 Aug 2023 07:00:00 GMT",
-        "category": "Korean"
-      },
-      {
-        "title": "Tony Lee heading Kumho’s European business - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQk1leU1CNTRBNkZMLUtsWEdrSzljVnVrSjVqTzZtQ0tBMWxPaW10NkdibnA2T2tJUGdtTzY4UXhHa2FLSU1tSG9CTjRKclRJbVBtMF9saGsxWFFoQUREZVVaaTVOV0JhdlR4NzRmQm13eFdvaWNFaXZEazdXTkl3cTJ3?oc=5",
-        "pubDate": "Thu, 06 Oct 2022 07:00:00 GMT",
-        "category": "Korean"
-      }
-    ],
-    "Yokohama Rubber": [
-      {
-        "title": "Yokohama Rubber announces leadership changes in North America and OHT business - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjY2TVRqYzUwWTJMOXBzaU50WGpWNEpablgyNEIxMGNLbVZHM1JKZnlBd0N3U1Z0ZW15RC1wRXZxUVJ1bmtZZDlMNUZfcXZMTk1YTmRYSDd5WWxMQUpsUFJWTHFtaVhxcU5DLUdWMEpHVG95VVJTVG1uRDZITHEtMGNqWS1kbVFFMHZMaE5BMk1FWTFnR1h2ajNtYjhxQWdIR3YwakNtUDZGVnRhRFA0U01qVQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 17:10:21 GMT",
-        "category": "Japanese"
-      }
-    ],
-    "Toyo Tires": [
-      {
-        "title": "Toyo Tires appoints Ralf Gutena to drive growth in Europe - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVC0tNlBZeGlZWlp6aG1hY2t6Z3BhMUJPa0wtYjJ1bnhxNzFGaDVoZVBxTEU2TExOc3ZkNEFybnNPR3pKa1FsWGlqSXJQbEJqS3hfQXA4T0t3NFk0ckdTU0hWQlhOTHFZaWM2N3ZIRERWbzZhc19pdkxjWHBpcjVTSEVCY3IwWm9kRDg2MXVrS2VQeGZmM0NN?oc=5",
-        "pubDate": "Wed, 19 Jul 2023 07:00:00 GMT",
-        "category": "Japanese"
-      }
-    ],
-    "Michelin": [
-      {
-        "title": "Michelin closing another 2 plants in Europe - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVdzSFYxV3RGU29idjhseU1FcTRsc0hDd19UYUlqQV9xZlRzaDZSYVlpUFdZWWR2eU43RW5zNGlidjhkUlBrNUdLYW0wT0RVMy1GbmJQdW1ab1hpVmFRY0YzSnJwa2RfN0pHYkxzd0duVUxtM25fMk05RmNpcmJTN1ZiTTc?oc=5",
-        "pubDate": "Tue, 05 Nov 2024 08:00:00 GMT",
+        "title": "Goodyear delivers another strong year of winter tire test performance - https://news.goodyear.eu/",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkJJYVBORExSTHRsYUZORWM0SUhONkF6XzdwVHY0Z3RyRmZuSzBVV0UtTURsSnQyUE9tRlNLZC1zNmdubGg4LXVkaHVMQUZoVUduY0gwU041QmhiRGxSRHFMNFNMTWNYcDM1Q1ZQX2tNNk9TMG5Xc1JhYXMzOTJKMk5HU0xkQ25jclFNdFJ0M01oZWNyOFc4N2c4MA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 09:00:00 GMT",
         "category": "Premium global"
+      }
+    ],
+    "Pirelli": [
+      {
+        "title": "Pirelli sets early 2027 launch for 32-inch MTB tyres - Bike Europe",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80SlJKc04xQk1YbkxJN0tQeWNxWGloQVJuUDFWYVA1czRSMmZYSHlIMDlSajRzVDVEWEJtU3Y5YjhXbWxLZVFkLWpIWnRXQ0R2RU9GdlJwR2hmVG83NVZ6YTRfT1Q1MHA5dG9oYg?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 09:54:20 GMT",
+        "category": "Premium global"
+      }
+    ],
+    "Hankook": [
+      {
+        "title": "Hankook presents e-SMART City AU56 for all-electric city buses - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOWU5zbU13VlZhdEJlajlmblJuLVNDMXhZWGtDdXJzWXBscEdFT3kwcVpFWF9nalIxd1NEZGV3Wk1zMGUxeUJWQllUc0J6aV8yTGFzUkhLYm9iSEpQZWRFUlA1dXlJY3Naa0hqT3poOVMxTWhJSmxxMW1BVHAweVVUV2xxVDhFYXV0R0M1U2hZbGx0OVBJTmxZejVFWU1aOE5vdHh2dDAzeWtzR01ydUxBRFJXUkZzeGNRaE5fcXJBZHpDQkt2d3Zib21CNTFZMkRzYTNkRllIVUJIbUxrUUhPOWFLVlpROU5TZ0h2aTRZTFdpenc1MnRfYTJ0a2NlcENOZlFMeWRkZUFRSlRfcFIwNm1LN3VWRTMxRmFGTGY0SzRCVmRBUWxyX2UzcWw0MG5CYmFPYkpidG9YMGdPUmwyQnBJajlsOTdxN2ZqVWszT3VZY2VCNlpISDBMMWh1YlYzY3VGRQ?oc=5",
+        "pubDate": "Mon, 14 Sep 2026 07:00:00 GMT",
+        "category": "Korean"
       }
     ]
   }
