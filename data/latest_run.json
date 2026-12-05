@@ -1,23 +1,43 @@
 {
-  "runAt": "2026-12-04T14:31:02.510814+00:00",
-  "totalNew": 2,
+  "runAt": "2026-12-05T15:22:42.463942+00:00",
+  "totalNew": 4,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
+  "entitiesWithNews": 4,
   "newItemsByEntity": {
+    "Emil Frey": [
+      {
+        "title": "Jack Aitken discusses puncture that derailed DTM 2025 title bid - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEgtXy1lNzNJZlc5RXJ3VkF3S3JtS2RvSTNSc1Mtc21zaUs3TlRwMzJPUTdPQ1hfdEJTSERmb1ZvREthbC1kbWhYdEpNMFBEbzdDX2t0Mnhxc0J2emNpMDJLQ2VTUkhYS3BYbjdoaFZSYWJGbHFoc080Z1JWYWVlanZ4MjE2R0NZRnM5S2J2TE4?oc=5",
+        "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Blackcircles": [
+      {
+        "title": "Growing Edinburgh-based tyre retailer officially opens its first hometown PitStop - Edinburgh News",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWkFKMWZOM2VMZTEwcFRkN21LMHgyZU1tcHRkdld0UnREV0hiRkRzYk9ZR3RUNkdGY2Nwblp0SUNXcXJZbHlIYWw3N1BLMko0SXU4eDB5bzZqVDdMbmtVcVMyS1JuSDVUMTlxSDREckc5T0tNeHNsUXpRN2ZnNzZqUnZPQ3h3VTdZUDg0bFpFajZ0aS1haVhmbWpuOFZNRXBUaDZhdms4NURMaERyR3otU09aODZ0YU8wU3RCTTZQeEY3bzQ1MERTdk5leEdIV09IMGE1LUlXTlhOTnhFTW1DUlRB?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 10:41:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
     "Tructyre": [
       {
-        "title": "Tructyre appoints new regional sales managers - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONlhJelhJVjlLMXllaVBETG1FYVNmYy1hOUpLWkt4OUZ6LXVFN1ExNXFHWHpsSVhzeWFRdGh2TGpfQ1NaSEhKcXUybDU2dGRGNURWR005RVlCQ0N5UXY4WG0tV1VORzBwNmhSLUpXZDZRMWdISkVrYzY5Y3JTLTlELS1oQ29ldVE?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 17:10:50 GMT",
+        "title": "Tructyre appoints two new regional sales managers - Commercial Motor",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmRwaHZkeU9MajFwLTJGR2FUZjlLMU1GQVBpWGUwdGZKSWFQc3NobkpiZWI0cTVtYmNZd010aXIxOFdlS1gtTDNJMmtHb2F2RWJQV0NwbnR4cEFxVC1sTkQ2SFR0dzQ3b01GR21OdXRxME1HY3ZRa1FWUDNZZW1mT0ZsYVRmcmJmX3ktLXVKSnQ5VTF6UGQtSGVzdkk?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 15:04:13 GMT",
         "country": "UK",
         "cluster": "North-West"
-      },
+      }
+    ],
+    "Genan Holding": [
       {
-        "title": "Tructyre appoints regional sales managers in growth drive - Motor Transport",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFdOaWpqelhfTkljTU5ZREcybGNhN0x4Q0xSd1dwd0xoUGRXY090UFlKZHl5SHh0b2I2YzJNU2VjcC1jbTFSVGpGVkk3ODhmMHItaEdVUjFVc0ZwZ2VJamYtelZMUnk1ZEZCbzZVRVdrVktWOTlxLVF1Xzk1bmRCa3VvQ2xkcjdmYkxfYnpiTUJSb1BDOHpmZzJmV2hPOG9mZHRlT2JFMWFSQ2lYVE1MZkpKZEY?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 13:42:28 GMT",
-        "country": "UK",
-        "cluster": "North-West"
+        "title": "Philippines Tire Industry Research Report 2025: Market Set for Growth, Expected to Reach $1.39 Billion by 2030 - Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZWRydzhpX1VZbW05QUpiZVBuY2ZjQmdHZ0ZRczZWVHdvSzJmT1lxbi10cHhkQnVXR3NBMHNBMkVTR3ZIY1VBTnRCUWt4V2lUcG5qUkxKTHVUaS1UcUJCclQ1WkhjeVBVTEp3U0hneHJqd3dTUTdDWmRjUG14SU1XdFF1eXVhdVhqRWt1QjhVS3RselR6?oc=5",
+        "pubDate": "Wed, 12 Mar 2025 07:00:00 GMT",
+        "country": "Denmark",
+        "cluster": "Central"
       }
     ]
   }
