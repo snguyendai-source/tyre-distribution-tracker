@@ -1,7 +1,48 @@
 {
-  "runAt": "2026-12-05T15:22:42.463942+00:00",
-  "totalNew": 0,
+  "runAt": "2026-12-06T15:25:21.952994+00:00",
+  "totalNew": 5,
   "entitiesChecked": 26,
-  "entitiesWithNews": 0,
-  "newItemsByEntity": {}
+  "entitiesWithNews": 5,
+  "newItemsByEntity": {
+    "Bridgestone": [
+      {
+        "title": "Bekaert completes acquisition of Bridgestone tire cord units - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2JTTXBXZ2tYcmZGWFR0cGppZU9ldWVkSlJRSFR5MnFFaGc4YWg2UjVTd0RHWjFxVXpBUlRXakRQUzEybGlxMThwWC1pNTlwS21Hdldib1V3bFZGMHlXYTFQeXc1Qi05RW04ME8zUURmMFp6Rkwtc1gtUWdadFQxc0xEZmlVdWN3bGtJcmxiMGtqeDV4bkM0QnBqbWRtU0VEbVdpd0FpVmdUYkpudkZhdUEyVjNrM1k?oc=5",
+        "pubDate": "Wed, 06 May 2026 07:00:00 GMT",
+        "category": "Premium global"
+      }
+    ],
+    "Nexen Tire": [
+      {
+        "title": "NEXEN TIRE Supplies OE Tires for Hyundai's All-New TUCSON - Traction News",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUk55eDBzNzZzd2hXQ09iWVpDVkJnZjhJamF5dUM3VkJwYjZjRUZ5bmNzSnZVZ19GVkZlYjBoMkZVVktudFRERzZGWTZhT1JPSDJoMnRnaUZhNjhaSVNtM3ExWlJ0b282LVRSek9vbzRwbGdBX1g3TGt6UVNSamJZTGYzQzFvTFVVQV9jTnB3?oc=5",
+        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
+        "category": "Korean"
+      }
+    ],
+    "Hankook": [
+      {
+        "title": "Greater efficiency and comfort during the winter season: the new Hankook Winter i*cept evo 4 sets new standards - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc21lbTZZaGZqT1hJMnh1SmR2VzVlZXZWdmpjUnJKb1JaMW15cDhQUUtYZjJEUFN1cVdTLXpGRkVOMVp0YnNPeEZvY1IxSk05TGNqY2hmYVVOV2lzazZCWHpXSXB6NlJKc1gtUHdKVG53dlN2dGxHWnU4bXJxSjV4SDd1ekRiV2pOekxXS1BpVW8tampyaC1HYy1KaEVlWkdOM2JiM19yTHE3SVd1Y1BUMEw1YjJFdV96U21jcHNNbWt2REtYWXpOdmlicVNBSkpCTmNRQ1FMWFZMMHhQd1puaHNEeTJZSjdjZmZaeW5DUVJKMDZlNlJrajJXZzJRaUFaM0FnSUFrT0dLZFZOOFlMaXFpNXVFT1JXcWV6bGV1MThQcXM2OHo3N1pYVFJBZTFWalNFc2N5Uk1IQU50b3kzWmN0aUgzTHp2QV93WQ?oc=5",
+        "pubDate": "Tue, 23 Jun 2026 07:00:00 GMT",
+        "category": "Korean"
+      }
+    ],
+    "Double Coin": [
+      {
+        "title": "Double Coin switching to OTR production at Chinese site - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXVNNFVVNHNEZHFSTUJzaHdTSDhmUGFOYnpwZHZsZ3o5TXFXdjV4TjdCNXpvQVBodUh1aUJaMzNxU1RyOG4zV005aTNQV0gyZHg5LUsxX2wtZmdhWG1tRzdkN1FWX0VYRDNqbzBxZ1dpb1BhTGFyUW5RWGJkZ2JpMHljWFVGZlBLd0RtUVlWSUhFeWdaTU5lNXgxSzZsRFBUaUxrUmIxTm1IUQ?oc=5",
+        "pubDate": "Mon, 24 Jul 2023 07:00:00 GMT",
+        "category": "Chinese"
+      }
+    ],
+    "Aeolus Tyre": [
+      {
+        "title": "T&A talks with Hubtrac Tyres general manager, Ali Guo - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEZKeFljdm8zQl9qaFhkX080elJ4Y3BMQ2ZlcmNGOEpEMk5heHpBZENkOWRKcnlvR25SaXRNc0RkU3YwMjlxV1IxZkl1aUxfLXM4eEc5VmFic05BQzljd0ZFYjlDbVdWRkI4ZERDUXNHOVlRS2xia3JoekxHTGpYU2ZfR2FnbzlZYUxFbi1wOA?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 16:41:14 GMT",
+        "category": "Chinese"
+      }
+    ]
+  }
 }
