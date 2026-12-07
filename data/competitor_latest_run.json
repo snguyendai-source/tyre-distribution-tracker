@@ -1,47 +1,31 @@
 {
-  "runAt": "2026-12-06T15:25:21.952994+00:00",
-  "totalNew": 5,
+  "runAt": "2026-12-07T18:49:09.374958+00:00",
+  "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 5,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Bridgestone": [
+    "Goodyear": [
       {
-        "title": "Bekaert completes acquisition of Bridgestone tire cord units - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2JTTXBXZ2tYcmZGWFR0cGppZU9ldWVkSlJRSFR5MnFFaGc4YWg2UjVTd0RHWjFxVXpBUlRXakRQUzEybGlxMThwWC1pNTlwS21Hdldib1V3bFZGMHlXYTFQeXc1Qi05RW04ME8zUURmMFp6Rkwtc1gtUWdadFQxc0xEZmlVdWN3bGtJcmxiMGtqeDV4bkM0QnBqbWRtU0VEbVdpd0FpVmdUYkpudkZhdUEyVjNrM1k?oc=5",
-        "pubDate": "Wed, 06 May 2026 07:00:00 GMT",
+        "title": "Auto Bild names Goodyear “Manufacturer Of The Year 2026” for all-season tires as the Vector All Season 4 claims hat-trick in debut year - https://news.goodyear.eu/",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaE1HVGVZUEw4VC04MVJVMkpZZWxUbWxjNEttZUZDM0pzcU9neXJUc2pnRmJody1sS2RQQW1fcXY2YW43NFJYeGVnWkgxY1J3UGNpM3p3dWhOeTI1YnVyaVFsQjliSU9nZFhsdWxiOVZJWDE0a3gzeE1qeUF1ZW92bjZXYmo2cEh6SElfMmFqMjYzaHR5SjVwS3hKVzFBS0tzX1lwU0xfU0pzN2lTLTF4aWIxRGFPZzRFSE1mLWt4cEFWUTBfVjZFVUFta1pSZWl0VXdsRlNaYlZpMU0zRU1LWl9BUmkxMU5PTWNCMkNkRko?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 11:30:00 GMT",
         "category": "Premium global"
-      }
-    ],
-    "Nexen Tire": [
-      {
-        "title": "NEXEN TIRE Supplies OE Tires for Hyundai's All-New TUCSON - Traction News",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUk55eDBzNzZzd2hXQ09iWVpDVkJnZjhJamF5dUM3VkJwYjZjRUZ5bmNzSnZVZ19GVkZlYjBoMkZVVktudFRERzZGWTZhT1JPSDJoMnRnaUZhNjhaSVNtM3ExWlJ0b282LVRSek9vbzRwbGdBX1g3TGt6UVNSamJZTGYzQzFvTFVVQV9jTnB3?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
-        "category": "Korean"
-      }
-    ],
-    "Hankook": [
-      {
-        "title": "Greater efficiency and comfort during the winter season: the new Hankook Winter i*cept evo 4 sets new standards - Hankook Media Center",
-        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc21lbTZZaGZqT1hJMnh1SmR2VzVlZXZWdmpjUnJKb1JaMW15cDhQUUtYZjJEUFN1cVdTLXpGRkVOMVp0YnNPeEZvY1IxSk05TGNqY2hmYVVOV2lzazZCWHpXSXB6NlJKc1gtUHdKVG53dlN2dGxHWnU4bXJxSjV4SDd1ekRiV2pOekxXS1BpVW8tampyaC1HYy1KaEVlWkdOM2JiM19yTHE3SVd1Y1BUMEw1YjJFdV96U21jcHNNbWt2REtYWXpOdmlicVNBSkpCTmNRQ1FMWFZMMHhQd1puaHNEeTJZSjdjZmZaeW5DUVJKMDZlNlJrajJXZzJRaUFaM0FnSUFrT0dLZFZOOFlMaXFpNXVFT1JXcWV6bGV1MThQcXM2OHo3N1pYVFJBZTFWalNFc2N5Uk1IQU50b3kzWmN0aUgzTHp2QV93WQ?oc=5",
-        "pubDate": "Tue, 23 Jun 2026 07:00:00 GMT",
-        "category": "Korean"
       }
     ],
     "Double Coin": [
       {
-        "title": "Double Coin switching to OTR production at Chinese site - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXVNNFVVNHNEZHFSTUJzaHdTSDhmUGFOYnpwZHZsZ3o5TXFXdjV4TjdCNXpvQVBodUh1aUJaMzNxU1RyOG4zV005aTNQV0gyZHg5LUsxX2wtZmdhWG1tRzdkN1FWX0VYRDNqbzBxZ1dpb1BhTGFyUW5RWGJkZ2JpMHljWFVGZlBLd0RtUVlWSUhFeWdaTU5lNXgxSzZsRFBUaUxrUmIxTm1IUQ?oc=5",
-        "pubDate": "Mon, 24 Jul 2023 07:00:00 GMT",
+        "title": "Double Coin investing in smart TBR tire factory in China - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVHRiSk9tZzJyZ0JMMWV4MHNPTVNyS3E2UU9QdVpXaHhyZDU2TGlNS2pqWThlUXhCMnMxdFNfVmZxSmhNV0Nxc0g2bnFGSHBWaGoyTjMxVGVjTkJsMEVFZ1M5TmtTcVZaUE9uVjc4eWtrYkxNX2R5SlI4SFF5aHZmN05WLVZ6UE9pWDRXUFdOQUY3SERqZ1F0WFlNZ3k1SXpya01LZHFpNndGR0JkNmlnYlNR?oc=5",
+        "pubDate": "Wed, 27 Sep 2023 07:00:00 GMT",
         "category": "Chinese"
       }
     ],
-    "Aeolus Tyre": [
+    "MRF Tyres": [
       {
-        "title": "T&A talks with Hubtrac Tyres general manager, Ali Guo - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEZKeFljdm8zQl9qaFhkX080elJ4Y3BMQ2ZlcmNGOEpEMk5heHpBZENkOWRKcnlvR25SaXRNc0RkU3YwMjlxV1IxZkl1aUxfLXM4eEc5VmFic05BQzljd0ZFYjlDbVdWRkI4ZERDUXNHOVlRS2xia3JoekxHTGpYU2ZfR2FnbzlZYUxFbi1wOA?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 16:41:14 GMT",
-        "category": "Chinese"
+        "title": "From party balloons to beating rallying’s giants - DirtFish",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQam9Md3VnQVJVRG5HSGdsbWk2TXFpQm1HN1k5UmNkRzVPSEtLdWpXTmF4V2hBbFgwSUxfODBiZXM0NXNsRHF6WXdXaTFFSC1pSFBBV0hRLUd1RnRkdm9tMWJJMldVRmdjMFpzd19mdFhFRFVMMHhKanBXMXpiYVVSSmhmbmRlQQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 09:17:22 GMT",
+        "category": "Indian"
       }
     ]
   }

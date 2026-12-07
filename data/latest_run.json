@@ -1,15 +1,15 @@
 {
-  "runAt": "2026-12-06T15:25:21.952994+00:00",
+  "runAt": "2026-12-07T18:49:09.374958+00:00",
   "totalNew": 1,
   "entitiesChecked": 118,
   "entitiesWithNews": 1,
   "newItemsByEntity": {
-    "Premio": [
+    "Super Dæk Service": [
       {
-        "title": "Pirelli brings back C6 compound as F1 prepares revised tyre range for 2027 - Grande Prêmio",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVU3clhVU0pkRmdoUVJVYjVNVFNPS1FyQmRaTUZHd3hRVGhZNDdXM1piRjJGMGtFN1hNeG9PblpWMXVrYlRaSjBNdTRaa3JGa3hycDJoM0d6UzN2Wjlrdkc3aGlUckplQ1BRcmVRSVJNcDlKU0hYSldhUW9ncFVfMW1yRFh2S1dfZUNMRFFGSGVzWkR5VHBFVW00NTFzQ2s0R1VLcldZNVZlQQ?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 09:44:23 GMT",
-        "country": "Germany",
+        "title": "NDI Group continues sales growth, invests in digital solutions - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON3A2OWxmLVE0YmVVU0lEU0NtcHd6Yms4S0JUY2hfd05xOGpPWXRNX2FJSExpc2dEMUxnQWJYQ0l3YW12TkdjTkNCdHBXVlBxQmR0QVNkZDI5WHM5NWlMTXNoMEl1cTY0UHpIR2ZrMkNqX3MzbUtqU0RiT181LUpmQ2UyUkl1NlQzV0c3dU5GNmgySUdQakkyS2haM0g?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 15:47:51 GMT",
+        "country": "Denmark",
         "cluster": "Central"
       }
     ]
