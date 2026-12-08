@@ -1,16 +1,52 @@
 {
-  "runAt": "2026-12-07T18:49:09.374958+00:00",
-  "totalNew": 1,
+  "runAt": "2026-12-08T17:53:57.121912+00:00",
+  "totalNew": 5,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
+  "entitiesWithNews": 5,
   "newItemsByEntity": {
-    "Super Dæk Service": [
+    "Hedin Group": [
       {
-        "title": "NDI Group continues sales growth, invests in digital solutions - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON3A2OWxmLVE0YmVVU0lEU0NtcHd6Yms4S0JUY2hfd05xOGpPWXRNX2FJSExpc2dEMUxnQWJYQ0l3YW12TkdjTkNCdHBXVlBxQmR0QVNkZDI5WHM5NWlMTXNoMEl1cTY0UHpIR2ZrMkNqX3MzbUtqU0RiT181LUpmQ2UyUkl1NlQzV0c3dU5GNmgySUdQakkyS2haM0g?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 15:47:51 GMT",
-        "country": "Denmark",
+        "title": "Former Pendragon CEO Trevor Finn joins Ford ‘super dealer’ Hedin Group - AM-online",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNktEUG9YekJZR29TTnlVa1NLa0RadWNWaTBWUXYwMk1mU3lZWU1xWml0Mmw4UnFUVlZhalN6aDh0eVVvWEZhVmdaNzhUUlFsUWVVemd5V3hGUVhmYXBwOEF6YTJ6TGFicmVwenVXc094RE56OGdkTU1tbzFzWmgyLWRTUEs2eGZhRUNNMGJmZHl0ME1DU3Z6NDc3SEp6WFBBM3VmSjZxc2hVMG1TQVptb0lVdmZ6Sk5RdUNQMFo3cw?oc=5",
+        "pubDate": "Tue, 19 Jan 2021 08:00:00 GMT",
+        "country": "Germany",
         "cluster": "Central"
+      }
+    ],
+    "Point S France": [
+      {
+        "title": "Point S expands French dealer network with 49-branch Etape Auto acquisition - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0VkTTgzcTVOYWJqa0pLZ182NDJPazVmbGxuOEdmaTlyd1JyZW5aWEhIZGQtbUUxZV9IajV6MzlSai1oRzdQMmZwMm91MnR4U1F0X0NTSWFka3QyU3dQc1praHliSFJaSENsczZXT0wzZmdva1lCSzJhVzBsTWNTbVNLVW5SYjVzVWFtdFE4bkR5R0J1cTFjcW9HNEJSTVlCdVdoSkxqVmFJLWN4MzlV?oc=5",
+        "pubDate": "Tue, 23 Jan 2024 08:00:00 GMT",
+        "country": "France",
+        "cluster": "South-West"
+      }
+    ],
+    "HiQ Tyres": [
+      {
+        "title": "Major £250,000 investment brings new HiQ Tyres & Autocare centre to Huntingdon - Peterborough Telegraph",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjNCNFRLNGFjeDZkWXYxUTJOejB5RGtxVTlTa0VzdVladTBRbm5sZjFUUmJ2N21fUVlqNmJ1MGoyaElJcG9jOE9MMFloUGJvSUF2VnFBNDZzWUxWel9pakczV09rV05zZkhpY3lGMy1WaVp0Nk9hc3c0dHlqMUVjdTJQNjU3YmVscmZTelNYd1dxUmhPeDV6YVUwMUlRTWR3Sks1MzNQbklPNG9LV2J6VlE2OWI3QVpOTnY3d0dyWW9NRlMyZHZtTGxfcw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 11:35:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
+    "Point S UK": [
+      {
+        "title": "MoT Tyre Failure Rates Are on The Rise, Says Point S - - Insurance Edge",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9ObXhaeU1IamlBYVhrNVFTWGZ1bTJCRkM5UW5fWi1XbnB6cDlPS2FEeG9XVGVsdnAzQzZiU1k2cDRwX3FjZUM1MmJVNjNtaW5LRjNqeDF2SGZKUThiZFowU0JhQnJjSmZxR1lxdDdNQ2k0WmN2WEFyMXZMVFVEMXFHR04yNnY2SWYyUmxvYThwQXlv?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 11:37:03 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
+    "Marangoni": [
+      {
+        "title": "Marangoni Celebrates Anniversary of Italian HQ - Tire Review Magazine",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80bDVaclpnZzVqVm1GTGdGelNxY2lGQlAyN3YwRDFTamlZUWtkQXJxNVl5eFgtMklENDBCZG5DNHFfajlxVWZrbXlSV3IyejZFbnVmbXBXd0NuTXdNVHhfUlpaVG9UVkxTb3dncmg3RUVXSzRXZVBWUi1xaE1UemM?oc=5",
+        "pubDate": "Thu, 26 Apr 2018 07:00:00 GMT",
+        "country": "Italy",
+        "cluster": "South-West"
       }
     ]
   }
