@@ -1,47 +1,53 @@
 {
-  "runAt": "2026-12-08T17:53:57.121912+00:00",
-  "totalNew": 5,
+  "runAt": "2026-12-09T20:15:51.401782+00:00",
+  "totalNew": 6,
   "entitiesChecked": 26,
   "entitiesWithNews": 5,
   "newItemsByEntity": {
-    "Michelin": [
+    "Goodyear": [
       {
-        "title": "Michelin Recalls About 473 Pilot Alpin 5 SUV Tires Over Missing DOT Marking - Traction News",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlhMZ19QbkF4djllYnVaNGhvdUx0LXl0Q3ludGx6Nk5pY0dNRm5Pcmx3SjBXd3FiRlFzZ2Y5TlNuWUh2bmdQaENYUHRTY3pZMFVQVlk0UE9wejdBTWJITDFYVE9mand0YzF0UTFtLVoxWHZqMDFmN1NnaXdKTGxHUXRyS0dhcVEzNXRxOXRUU1FCcGlx?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 00:46:31 GMT",
+        "title": "Goodyear delivers another strong year of winter tire test performance - WebWire",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeV9SbEkwSGZ0Mi16RDllZEZBMGRMRXlabWNkYWpXYTBFVjN0bHNIQUxzb0ZNYVZtRGUxbUZIeVZEbS1CU1czQkRETkUtU1Qwc3JqaGJwLVhsNWVTWWluWA?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 21:41:28 GMT",
         "category": "Premium global"
       }
     ],
     "Hankook": [
       {
-        "title": "EU Finalizes Countervailing Duties on Chinese Tires: South Korea's Hankook Tire Faces 5.6x Hike; Kumho, Nexen Hit With 33% - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTV9xbGlNeVFVVUJRLV9ObFBkeEREUlFpZGF1azJwV0I3b19DMmw0aTl6RENST3Jydzc3TEVpV3lVdHh1WEJmM1hROUxHcjY5cW1UcHlNN3lGY3ZfUUEwMEJDa2RtWTBHSS10VjcyMmhOdG15Z3c?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 00:25:00 GMT",
+        "title": "Hankook Continues Changing The Tire Marketing Tropes In Latest Outing For Retired Mechanic Hank - Roastbrief US",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2FMRl9icnN3RHNvcWhSSmttT1NBLUdIQm5hWTBDeDh6Q3B5c0ZGc2c1d1dvTVhpNHdNUWVlMDhNUkFfdTB0TG0ycWN1ejlQRmxXdmhUN0QtVHdJbktRWEtmejFicDFsOHgxd3l0Y2QtUVlEZjdTZnR1WktDSm5MWE5JWFBjZXI5aFNYZk9VWHRoMWNIZTl5Ukc4ZnBnbjRoR1B3Q25oYURJQmhWcFJqTkZuNDQtQ2tScnc?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 17:56:05 GMT",
+        "category": "Korean"
+      },
+      {
+        "title": "Hankook Tyre UK to exclusively sponsor Transport Association Traffic Managers’ & Engineers’ Conference 2026 - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVEpxVGlpVXc2U29xN3dxRUxJMWFyblhyOVoxWC1MRFFhamFjTUdkXzNHRGVCbGVmUy1hVk45eGNJdkZBaHBBRTBCR3NfaUt3Zm52VllfeU5KOUF4SEZ1TXgtRnd6djBZRGV0bm5hNzg5WFpYMXhjaTMyb1gwMkFjenVBeFVleXFGVXJBRU11MzhvNlJtZlBvRm5RbE5QbDFnX0dMSnVPdVJySDd3b2FjRjhodGpabHgyemE0b0hSMXQ0V2JEV1ZpQzJGSm9DSTBqaEx2WVBZZmRtMzFkejlLQlJNZXJBTGdTZThja2RYdFVLdk1XaFlWa1MwRmRQZ0VQaWVyZmRLTzF6QVBkU2k3TGFJWHZUc1o2TjRLMVlaOGtuNkgzMU15OXE1Qjc1bWFWWlQ1V1U0cHdhY29TWUNMU0tDdHI3RzdfNTI5OUtRZjRsME1DMlRKTExzdHJyamFHN1E4ajdOWXozUQ?oc=5",
+        "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
         "category": "Korean"
       }
     ],
-    "Yokohama Rubber": [
+    "Falken Tyres": [
       {
-        "title": "Japanese tyre maker Yokohama plans to invest close to $ 100 million, (around Rs 950 crore), in India over the next 1 to 3 years, as it expects higher demand for SUV tyres amid the ongoing boom in passenger car sales, especially after last year's GST reforms. - Instagram",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BLWJ5MzVtdVMwLTNFU2xTSWFWM0ljTmlyOWd0Y0tGdDRybGxib1oxc3pZU2RoVW9vNDhyM0FuRk5Kb3dydFVGTDl6Vk5ZZWpEM3c?oc=5",
-        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+        "title": "Falken-Tyre-reshuffles-European-management - Rubber News",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXlZUTJBQ2FGekMxdWtZMkZJMlRiUkVNUFdzTU9mbkNlMzNreDhXTWw4dEdtWUVLQ1J3Nm1mRkwwdGJqU3huYTVwTkFlOUFuZ19uVElXUDdvY0g5M3pqSTdDMDZ3NUxSRnpFWExfQXZwSE9uWlZwNTR2MlE3b1FtdUt6S3lpVWVIM2lvdmFKblFmVm5fVDZ0ZXdiajBzc1BRbFlSRA?oc=5",
+        "pubDate": "Wed, 20 Mar 2019 07:00:00 GMT",
         "category": "Japanese"
       }
     ],
-    "Aeolus Tyre": [
+    "Sailun Tire": [
       {
-        "title": "Aeolus details plans to upgrade Chinese tire production facility - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRG1XU3htc0RUTGtIZzZlOVZDRVRWMGt1a0JhZVZiQmc5dVNOOGxnQmFfbGRYRmFBSnZXV1V6OG5xVDVscTc5S3NCX3dCd3lUVVo4Mk8tSHJCOTh2YUQxdjYzM0VLR1ZVa3hxSWQxbmFKZkZjOTI1QUFISWZWYTRSS1k0Z2h5dnI4anNGRkpKOURaZmFldmtpR3dHaEpQT1lnUDg1VVBHZEtGd0xPWm14LTc5NE8xTjh2YWd2eVNlYw?oc=5",
-        "pubDate": "Fri, 05 Apr 2024 07:00:00 GMT",
+        "title": "Sailun Hosts European Dealers at Audi Neuburg Driving Event - Traction News",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1zWHdZRmtPZnJFOGZQYmhLRTN4V3U3Qkh2M3VWSHREQXp0QVVDRlBTbzBtdGRkaDF1OV9CenVhUGNmVGJBYWhIVk5wLVJ5SGlub1dzc1RsUEljVW5uS25IazMtYzQ2VU5DanQ5cU5mRTdEbkhYOFBXa2pYZTQ4RnZuMjNPWW1Oemhtb1lRdWNnTjBZc0JjdkNDVQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:41:00 GMT",
         "category": "Chinese"
       }
     ],
-    "CEAT": [
+    "Prometeon Tyre Group": [
       {
-        "title": "CEAT expands Chennai plant to boost premium tyre production - The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamNpWjNTTV8wWWYwNlRLWGF6d0xXTTdQcC0zM0NSVF9rQ0ZIbVEwdU9aSTctem51ZHVWWHFNR0JKZzFHVUh6VW4yNy1MQ19YdEM4QXFBR1NCS2ZKRExkeHhQU0F4bU1xbmJoZGYwUjJkS1MzNlhuUkN5NkdSZWFoRURINTFral93cDhpQWNJbmFaNXh0SlBiY0Q2WTV1bWwyUWpJdlJBYnBXMnlkN2VEZkhMd203M1I4b0tN0gHCAUFVX3lxTE1pQTAtZmJWMDJTZ1R1dTRZd2w3WVVMUkpla2dMZVBWZ2ktc29mcTNBdWRCRldvNmwyTG5lNy1ON3h6czZYcUhSR3YwMTRkLXVmMWgweEhaMmN2SFBrSTZTRzhka2w0Z1lzTkxfdEhkMEhjcV8xZ0NxTWZyT2VZWUF0bHU2VDZRVzlTUnk5b2dhOUtmbG5aZEdxWVl0QUNfNjluSjBnVmtLQ2gwaldMYVVyVXJmTElnMVhWa1FFSjZkQUR3?oc=5",
-        "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
-        "category": "Indian"
+        "title": "Prometeon-revamps-global-structure-executive-team - Rubber News",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWxkRGkya2d0Y0VZeld6c29YQ0tpRDFNVTNxTDFfMFRVZkYtNTNCbkVDdE9ld3lEOGtCLVNuN1FZQV9wSnktSEZYdXplVEtrdnJXTEw4cFBKdk9jekpZWmNvamFhNWpaNHZaQ0Q0QWo3akFGQzlRSzhPNXBZdFhNRW5wNkN4dVVSdGJQS3ZHSmJnTXJfMmp3cjhSMHo5dU5tSE04eGdxbFZCVmdvYmc?oc=5",
+        "pubDate": "Tue, 13 Feb 2018 08:00:00 GMT",
+        "category": "Industrial/TBR"
       }
     ]
   }
