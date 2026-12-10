@@ -1,53 +1,31 @@
 {
-  "runAt": "2026-12-09T20:15:51.401782+00:00",
-  "totalNew": 6,
+  "runAt": "2026-12-10T22:10:57.145029+00:00",
+  "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 5,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Goodyear": [
+    "Bridgestone": [
       {
-        "title": "Goodyear delivers another strong year of winter tire test performance - WebWire",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeV9SbEkwSGZ0Mi16RDllZEZBMGRMRXlabWNkYWpXYTBFVjN0bHNIQUxzb0ZNYVZtRGUxbUZIeVZEbS1CU1czQkRETkUtU1Qwc3JqaGJwLVhsNWVTWWluWA?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 21:41:28 GMT",
+        "title": "Bridgestone Launches BATTLAX ADVENTURE A42 Motorcycle Tire - Traction News",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHZ3ZVkwMS1zWVg0VGZ1cWFPLU5MZHg0eDFPYWd6eFYyc0xnczFEWkJJNER3QWVRbThaMGJ5aFp0NVlGSGxWZjB5WHJVZ1lZajlxbkpjNWwtSTJscVlidHBiZFNfTTlrSGNhWFl6VkZydGNOb2RGNzVNNXlPVFl0VWRxcWdYeG9nQ2NfSWNmRlprdw?oc=5",
+        "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
         "category": "Premium global"
       }
     ],
-    "Hankook": [
+    "Michelin": [
       {
-        "title": "Hankook Continues Changing The Tire Marketing Tropes In Latest Outing For Retired Mechanic Hank - Roastbrief US",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2FMRl9icnN3RHNvcWhSSmttT1NBLUdIQm5hWTBDeDh6Q3B5c0ZGc2c1d1dvTVhpNHdNUWVlMDhNUkFfdTB0TG0ycWN1ejlQRmxXdmhUN0QtVHdJbktRWEtmejFicDFsOHgxd3l0Y2QtUVlEZjdTZnR1WktDSm5MWE5JWFBjZXI5aFNYZk9VWHRoMWNIZTl5Ukc4ZnBnbjRoR1B3Q25oYURJQmhWcFJqTkZuNDQtQ2tScnc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 17:56:05 GMT",
-        "category": "Korean"
-      },
-      {
-        "title": "Hankook Tyre UK to exclusively sponsor Transport Association Traffic Managers’ & Engineers’ Conference 2026 - Hankook Media Center",
-        "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVEpxVGlpVXc2U29xN3dxRUxJMWFyblhyOVoxWC1MRFFhamFjTUdkXzNHRGVCbGVmUy1hVk45eGNJdkZBaHBBRTBCR3NfaUt3Zm52VllfeU5KOUF4SEZ1TXgtRnd6djBZRGV0bm5hNzg5WFpYMXhjaTMyb1gwMkFjenVBeFVleXFGVXJBRU11MzhvNlJtZlBvRm5RbE5QbDFnX0dMSnVPdVJySDd3b2FjRjhodGpabHgyemE0b0hSMXQ0V2JEV1ZpQzJGSm9DSTBqaEx2WVBZZmRtMzFkejlLQlJNZXJBTGdTZThja2RYdFVLdk1XaFlWa1MwRmRQZ0VQaWVyZmRLTzF6QVBkU2k3TGFJWHZUc1o2TjRLMVlaOGtuNkgzMU15OXE1Qjc1bWFWWlQ1V1U0cHdhY29TWUNMU0tDdHI3RzdfNTI5OUtRZjRsME1DMlRKTExzdHJyamFHN1E4ajdOWXozUQ?oc=5",
-        "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
-        "category": "Korean"
+        "title": "Michelin launches Pilot Sport S 6 supersport tyre - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmFpR0VRSlowQWdNTzNMVTUyV3dSaWpuLVIxVUdfRjFISXRlSERKb1F3TzVnOUItR053Y3VKc2dRNVBpdUZaSlBDcWxwRGlIUjFyN2NPMkdaVXdUMHpLMHZWTGxQaktjYzNIdWhSSDlIZm9nNy1JNmlVRGlqc0V1SkxtX3B6SjNiSVhyZw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 10:28:39 GMT",
+        "category": "Premium global"
       }
     ],
-    "Falken Tyres": [
+    "Double Coin": [
       {
-        "title": "Falken-Tyre-reshuffles-European-management - Rubber News",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXlZUTJBQ2FGekMxdWtZMkZJMlRiUkVNUFdzTU9mbkNlMzNreDhXTWw4dEdtWUVLQ1J3Nm1mRkwwdGJqU3huYTVwTkFlOUFuZ19uVElXUDdvY0g5M3pqSTdDMDZ3NUxSRnpFWExfQXZwSE9uWlZwNTR2MlE3b1FtdUt6S3lpVWVIM2lvdmFKblFmVm5fVDZ0ZXdiajBzc1BRbFlSRA?oc=5",
-        "pubDate": "Wed, 20 Mar 2019 07:00:00 GMT",
-        "category": "Japanese"
-      }
-    ],
-    "Sailun Tire": [
-      {
-        "title": "Sailun Hosts European Dealers at Audi Neuburg Driving Event - Traction News",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW1zWHdZRmtPZnJFOGZQYmhLRTN4V3U3Qkh2M3VWSHREQXp0QVVDRlBTbzBtdGRkaDF1OV9CenVhUGNmVGJBYWhIVk5wLVJ5SGlub1dzc1RsUEljVW5uS25IazMtYzQ2VU5DanQ5cU5mRTdEbkhYOFBXa2pYZTQ4RnZuMjNPWW1Oemhtb1lRdWNnTjBZc0JjdkNDVQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 08:41:00 GMT",
+        "title": "Eastman develops ‘next-generation’ insoluble sulphur for tire industry - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2VodjRCR2h3ZXBYaGVIRjV5blJuMTN2WG1zZVdIc25YbTZqaTNuOUxWS3hnOXZhSHNCbVV0R0ViWktrRFNqTER6QnRkb3dETXU3clR6SHdpUmxGTW1xaFA4aFpfZ3FRRUZtUi1HT3ZKLUZqY3VneHdNSXdsVG14T2FRNThKc3dJc3JJVlhBUFZHMDdyQjlCNExsMEZJSDBJR0FpczI3V2ZCX284bmNfQkZrcFR3Q2VVdldRWDN4ZnkyUQ?oc=5",
+        "pubDate": "Wed, 16 Sep 2020 07:00:00 GMT",
         "category": "Chinese"
-      }
-    ],
-    "Prometeon Tyre Group": [
-      {
-        "title": "Prometeon-revamps-global-structure-executive-team - Rubber News",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWxkRGkya2d0Y0VZeld6c29YQ0tpRDFNVTNxTDFfMFRVZkYtNTNCbkVDdE9ld3lEOGtCLVNuN1FZQV9wSnktSEZYdXplVEtrdnJXTEw4cFBKdk9jekpZWmNvamFhNWpaNHZaQ0Q0QWo3akFGQzlRSzhPNXBZdFhNRW5wNkN4dVVSdGJQS3ZHSmJnTXJfMmp3cjhSMHo5dU5tSE04eGdxbFZCVmdvYmc?oc=5",
-        "pubDate": "Tue, 13 Feb 2018 08:00:00 GMT",
-        "category": "Industrial/TBR"
       }
     ]
   }
