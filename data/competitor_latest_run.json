@@ -1,31 +1,45 @@
 {
-  "runAt": "2026-12-10T22:10:57.145029+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-11T23:02:16.224843+00:00",
+  "totalNew": 5,
   "entitiesChecked": 26,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 4,
   "newItemsByEntity": {
-    "Bridgestone": [
+    "Hankook": [
       {
-        "title": "Bridgestone Launches BATTLAX ADVENTURE A42 Motorcycle Tire - Traction News",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHZ3ZVkwMS1zWVg0VGZ1cWFPLU5MZHg0eDFPYWd6eFYyc0xnczFEWkJJNER3QWVRbThaMGJ5aFp0NVlGSGxWZjB5WHJVZ1lZajlxbkpjNWwtSTJscVlidHBiZFNfTTlrSGNhWFl6VkZydGNOb2RGNzVNNXlPVFl0VWRxcWdYeG9nQ2NfSWNmRlprdw?oc=5",
-        "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
-        "category": "Premium global"
+        "title": "Hankook Tyre UK brings its latest commercial tyre innovations to RTX Scotland 2026 - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxON3NtV1A1NkV3SmUyaTRsSGJ3SVZVN2xqQlBURzlZQVdIejhySzhqNEFubDBGNTlPOGVlOVY5RkxJNm0wbEhFczU4dm1ScmlQZDllMTRFX1l6aFd3b1NyV3R3Yl94OWJJX2VrM0F0VWRqM3RJX25fWHY5VWtpalpGS3BZZzQ4eXNBanlZMTJ5ME5ZMWo5T05zcEtUZlZMYWtPWkRlQmFUUW9EV2stc1RhVHRoM0YzeWZsMHd3M3cyX2FGNXBWMGQ5YzdzekJHVzE2SU9haWZjVWpWNXhtdWNDblBaYVlJRTRxNUpYRHVUNzdobFFwQVhicEtHRjUyTU40MkJoRXN5ZHRKbi1leHNBUHNzREV3cTd5ZU96NTQ5d2c5YUFZa05PSnJGcVdfTV9GOFNoRmgyeWRvdVpuZWc2MjhvR2NiZzVzVkFvYnd3?oc=5",
+        "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
+        "category": "Korean"
       }
     ],
-    "Michelin": [
+    "Aeolus Tyre": [
       {
-        "title": "Michelin launches Pilot Sport S 6 supersport tyre - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmFpR0VRSlowQWdNTzNMVTUyV3dSaWpuLVIxVUdfRjFISXRlSERKb1F3TzVnOUItR053Y3VKc2dRNVBpdUZaSlBDcWxwRGlIUjFyN2NPMkdaVXdUMHpLMHZWTGxQaktjYzNIdWhSSDlIZm9nNy1JNmlVRGlqc0V1SkxtX3B6SjNiSVhyZw?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 10:28:39 GMT",
-        "category": "Premium global"
-      }
-    ],
-    "Double Coin": [
-      {
-        "title": "Eastman develops ‘next-generation’ insoluble sulphur for tire industry - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2VodjRCR2h3ZXBYaGVIRjV5blJuMTN2WG1zZVdIc25YbTZqaTNuOUxWS3hnOXZhSHNCbVV0R0ViWktrRFNqTER6QnRkb3dETXU3clR6SHdpUmxGTW1xaFA4aFpfZ3FRRUZtUi1HT3ZKLUZqY3VneHdNSXdsVG14T2FRNThKc3dJc3JJVlhBUFZHMDdyQjlCNExsMEZJSDBJR0FpczI3V2ZCX284bmNfQkZrcFR3Q2VVdldRWDN4ZnkyUQ?oc=5",
-        "pubDate": "Wed, 16 Sep 2020 07:00:00 GMT",
+        "title": "Aeolus buys 38% stake in Prometeon Tyre - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdlNyNWNRUkVDLUptWG9RQWJqTUJJdms5QVZCNlJPWWpKWWd5cGZuVjFUZHRnM1RiLWpYMnI0SGs5ekFPVmtPV2h5bmhub1BuTHdxUFZuc19tcXg1YlBVaWNKZ0pPYmpyaXlNOUx0ZzV5emhYYXl1MURn?oc=5",
+        "pubDate": "Wed, 06 Jul 2022 07:00:00 GMT",
         "category": "Chinese"
+      }
+    ],
+    "Nankang Rubber": [
+      {
+        "title": "Federal closes plant; Nankang takes minority stake - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0YzNGxWcGV2bnVlOGoyMVJPLVVZNWxKOEZ4OWRqSFhpMGhhbDNpZlFZUTBOYVBTcG1uYXgtQUdjbGN0X1pEUXF0OGh4ajZBMmhuNTIwejJfVWJiUE9iQ3JRTkczMEJwTkItRVgzUlhLQzc2R21ZQ2NyUndkajVZVGlhOVplMHdJS2g3czlTcFFZN1BTRFlrSA?oc=5",
+        "pubDate": "Tue, 30 Aug 2022 07:00:00 GMT",
+        "category": "Taiwanese"
+      },
+      {
+        "title": "Michelin, Bridgestone, Goodyear top global tire makers - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXFycW51d0tKTmJKaWNsREZ0Wk5FcUNiWDJPU0hTQWlHbDBWdG9kM0JvS3V6aENhMEJ0X24xZFh4Q1o2ZGtYSXl3X3UySHRKZXVYamkxSVpUblJQNVhGT3F6SGlpRGRyRnBWblFhRnJpRHFFMXRPLVVpZGFINWUzOVNGbXIteFFadlhqQ200THdsLVRuQm85R0pzeFM?oc=5",
+        "pubDate": "Thu, 01 Sep 2022 07:00:00 GMT",
+        "category": "Taiwanese"
+      }
+    ],
+    "JK Tyre": [
+      {
+        "title": "JK Tyre signs 11-year-old Karting sensation Atiqa Mir - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2NIQTVqbHdsTmx2MmR3RFU5ZlZwT2xWeWxGOEsxbzhDOFdJZHVaWkh3dXBRMS1ZV3Rlbmd4QTRnSlFUZmxFRV9VMlhjeVdLNkttSjRQc2x1UHFhZ0ZIQXd4Yml6RG1lenl6UldpOTdORHFxVWVxZVdVTmJxYWtzdHUwcVRKYkU4anJySFlWeFg5UlNOcE0zQmFTY0FtNHkwclRXWlk0UEtRTVItckdZ?oc=5",
+        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "category": "Indian"
       }
     ]
   }
