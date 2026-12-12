@@ -1,34 +1,25 @@
 {
-  "runAt": "2026-12-11T23:02:16.224843+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-12T21:48:56.357602+00:00",
+  "totalNew": 2,
   "entitiesChecked": 118,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Premio": [
+    "HiQ Tyres": [
       {
-        "title": "IndyCar moves closer to Kansas return after O'Ward and Power complete crucial oval test - Grande Prêmio",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnQ0RU9mRTV6Z2sxWVBSM2psdm5OaTVlNm4ycW1temRINm1fZkVVVC0xZ0ZPOVdJLWxYOEtMWmxMTGMzQXYyMUx6Y1FPX1ZvdjJ0RmNfb09PZENITTlfWG9KTjg3QzVhdVdxZU1ZcEVZcEU3UGRXYXpmZTZ5bWV2VmQzdzBZTnI3WlZYUXVILXdhdHYwX3Q5azkxX0h1dEFoVjZxNHdKRGNPN24zN3VSU2cyQVo?oc=5",
-        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "country": "Germany",
-        "cluster": "Central"
-      }
-    ],
-    "Emil Frey": [
-      {
-        "title": "Mitsubishi Fuso names Emil Frey as main Europe distributor - Just Auto",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRlh1dEZ1QTIweHRIekN3ZG9tVUljRi1kZ21iVjNQVFNlSnpUQ2I1TTMxenlFTVB1eFBkczZ1V214d1JXbG5nMVBvV3hhT0pRUWxBOU0zOXNhUUw1Rno3LWhSS1ZfNWpWeHdaN3pzbE1FOWhmek84N1FRdW45SGZudGFHbFczWHZfaHgzTHVXWkdDa09Tdm9HdmczdmhSZw?oc=5",
-        "pubDate": "Tue, 20 Jan 2026 08:00:00 GMT",
-        "country": "Germany",
-        "cluster": "Central"
-      }
-    ],
-    "D'Ieteren": [
-      {
-        "title": "D'Ieteren Group Cuts 2026 Profit Outlook as Automotive Unit Deteriorates Faster Than Expected - Wisevoter",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNblM3YXI3MEt1bU5LazRUYXN6cl9uMjRuS3NiTndxbEFBOVVYbzJKTDVDTE4zYjhqWEtrVnkwZGhPRWYtOTdTZ29aWFZOSDFPbVNCVFVJcW5zM1RSZkxLdHl2N0lDdWkxWExrcUVkTWUzd2xncXVCdzAwWTlmV05laXk4Z0w?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 14:21:00 GMT",
-        "country": "Belgium",
+        "title": "HiQ and Carsa expand partnership with 2 new locations - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkg0ZmxjU0gyYzBtVkphbWtUejl6cmFtRGFhUlNRR0x4Mk8zVkN6MkdndHBtYUtMLTJaOHFaTnJKYVFnd2Y2YTJUTGkzTlJPeVZqTVZKMEo5aFpfX19OYThFSmplMDNRS0pGS25vQzJSZDRxNWw4c2IxeFJob1NYbjBUMlN4UFhFbUJOR1dRblI0QQ?oc=5",
+        "pubDate": "Fri, 21 Feb 2025 08:00:00 GMT",
+        "country": "UK",
         "cluster": "North-West"
+      }
+    ],
+    "Genan Holding": [
+      {
+        "title": "Aniline Market Outlook 2026-2030: Increasing Demand for High-Performance Rubber Chemicals in EV Tires and Industrial Belts Presents Opportunities - Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDJXbXVCTFpUSVpYbGRxRGNRb081eDNIeDRWSHZzd1dHb0VsVFhCVExuR0VlZExELWdlZjhxZHh2UVVVbk81ellVc3VGN2FJWDNLWFFxZGVfS3BqWF9GTzMzQkUtM3BNSk9PVV9uUGpneVBxRlpvZ25rTFNNWnpuMGNWcDhVVVBM?oc=5",
+        "pubDate": "Mon, 29 Jun 2026 07:00:00 GMT",
+        "country": "Denmark",
+        "cluster": "Central"
       }
     ]
   }

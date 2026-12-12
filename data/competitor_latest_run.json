@@ -1,45 +1,55 @@
 {
-  "runAt": "2026-12-11T23:02:16.224843+00:00",
-  "totalNew": 5,
+  "runAt": "2026-12-12T21:48:56.357602+00:00",
+  "totalNew": 6,
   "entitiesChecked": 26,
-  "entitiesWithNews": 4,
+  "entitiesWithNews": 6,
   "newItemsByEntity": {
+    "Bridgestone": [
+      {
+        "title": "Fire damages Bridgestone tire plant in Japan - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbl93YWNhUVdsZXFMTTd2LXd4NDBjUm5RWi00S1NmV3RRRU5ia1NlbWtpTE9KN3JyUEVKWGlyYkM4bG9mNHdkRDdYaWRFMmpCTFlpQThacTBaeG5DSjB5dkpiQ2czR2VuRDlWTndEVTREWVROYV8xbVR4THFiSnJBTlgtaHlpQ1U2bmFyLWprMHkxalJIeXhNQnVYYy1KOV8tZlE?oc=5",
+        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
+        "category": "Premium global"
+      }
+    ],
     "Hankook": [
       {
-        "title": "Hankook Tyre UK brings its latest commercial tyre innovations to RTX Scotland 2026 - Hankook Media Center",
-        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxON3NtV1A1NkV3SmUyaTRsSGJ3SVZVN2xqQlBURzlZQVdIejhySzhqNEFubDBGNTlPOGVlOVY5RkxJNm0wbEhFczU4dm1ScmlQZDllMTRFX1l6aFd3b1NyV3R3Yl94OWJJX2VrM0F0VWRqM3RJX25fWHY5VWtpalpGS3BZZzQ4eXNBanlZMTJ5ME5ZMWo5T05zcEtUZlZMYWtPWkRlQmFUUW9EV2stc1RhVHRoM0YzeWZsMHd3M3cyX2FGNXBWMGQ5YzdzekJHVzE2SU9haWZjVWpWNXhtdWNDblBaYVlJRTRxNUpYRHVUNzdobFFwQVhicEtHRjUyTU40MkJoRXN5ZHRKbi1leHNBUHNzREV3cTd5ZU96NTQ5d2c5YUFZa05PSnJGcVdfTV9GOFNoRmgyeWRvdVpuZWc2MjhvR2NiZzVzVkFvYnd3?oc=5",
-        "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
+        "title": "Hankook strikes a new chord with humorous tyre campaign - Mediashotz",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXJoN1p5WG5qU1JEYWRSb1doQzRxN2M0ZkwwYUQ4R0tTeVR3ajNvWlpKYkNER1RsaWlfZWhTdGIxTHZNVDZGaDBYUFZOdnZqbjlpRmNsUmZYMmVWR1V1aGF4cG9wRHhzaU8yb1E5M3FrUnNBMEFwRkdIdWhqTkJWbDlhY095RTE20gGQAUFVX3lxTE1ITENmUUhpRmxfc0xvSnIyam5ILUZKY2RtdjZHb3UtM0FBTUlqLTNKT1JtMFQ0S2Z1YkFmcHlaanNZd3pxcVYxT29YWVJ4TklaUnhtSlJaOXBrQkhXT2tuTUl0SUdjSGNvU2Y3R0dVU3Y5TzNnc1lyN2pPby01QUF4UnNydUZDeTAtbW84a1c3TA?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 09:35:33 GMT",
         "category": "Korean"
+      }
+    ],
+    "Nokian Tyres": [
+      {
+        "title": "ETRMA rebrands with tire focus - Rubber News",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQXZtd2Uwd3lzanhGMHB2S0M0ZWhuLWVkT3Qzd3pCNjNERlltdkRpRFMxN3JSVGw5R2F6bWVXT2k3ZThic3U3Z2t0OEtHOWVFd0hlcklSTWhFSi1DUkNNd2lNbFluUDZiTmlTT21CVQ?oc=5",
+        "pubDate": "Tue, 28 Oct 2025 07:00:00 GMT",
+        "category": "Nordic"
+      }
+    ],
+    "Triangle Tyre": [
+      {
+        "title": "Triangle EffeXSport UHP tyre achieves labelling ‘milestone’ for manufacturer - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFhYSFp4ZkJuUjdsaXBzOTl0cXNjTnVqUnE4WnFmZlpMTWtlUHVtTnlGdE8tcldCZDJ3YUM2M2xOZkViMGFvTWhnWkl5VmF2d3d1UkNXLTN2UUtZU0ZqdmJpUFlFYS04bnV6eFhMZVozUXpnemViZHZzVmtlcGU2Y1F1QmZWMDRXYVFJTWR4RGk5elRGRTFSMWtDV1NGeFdTQTJBR1ZuZ1NDamh4M2c?oc=5",
+        "pubDate": "Thu, 02 Mar 2023 08:00:00 GMT",
+        "category": "Chinese"
       }
     ],
     "Aeolus Tyre": [
       {
-        "title": "Aeolus buys 38% stake in Prometeon Tyre - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdlNyNWNRUkVDLUptWG9RQWJqTUJJdms5QVZCNlJPWWpKWWd5cGZuVjFUZHRnM1RiLWpYMnI0SGs5ekFPVmtPV2h5bmhub1BuTHdxUFZuc19tcXg1YlBVaWNKZ0pPYmpyaXlNOUx0ZzV5emhYYXl1MURn?oc=5",
-        "pubDate": "Wed, 06 Jul 2022 07:00:00 GMT",
+        "title": "Two Chinese investment funds join $550 million tyre expansion in North African nation as manufacturer targets more than double its output - Business Insider Africa",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlBJSnloNzN1ZGVvRlhtZk1NSk8zWVdIX0RqT09Bc1JiOEtYb05kbUxZNFBIUVZzMHd2bGNQblZzVHVqX21xUEExZ0E2bjlWTVNMYnNlOFpEQ1c1ZHVoSmZLakwyY0ZUSm9KQlJ1a1NmcDVGZ2Jxczd0UGNSdk4yZ25xT0hQS2FwZkliN29McnB6MDdJN05BQ1RjWklTUVczcndLLUppZ0tpV242R3lUajFCbFRHd2Z1R2J3aE5DOEV4UWJqRTVpUTlJVWJKd2VmM19rdDg0MA?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:46:57 GMT",
         "category": "Chinese"
       }
     ],
-    "Nankang Rubber": [
+    "Prometeon Tyre Group": [
       {
-        "title": "Federal closes plant; Nankang takes minority stake - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0YzNGxWcGV2bnVlOGoyMVJPLVVZNWxKOEZ4OWRqSFhpMGhhbDNpZlFZUTBOYVBTcG1uYXgtQUdjbGN0X1pEUXF0OGh4ajZBMmhuNTIwejJfVWJiUE9iQ3JRTkczMEJwTkItRVgzUlhLQzc2R21ZQ2NyUndkajVZVGlhOVplMHdJS2g3czlTcFFZN1BTRFlrSA?oc=5",
-        "pubDate": "Tue, 30 Aug 2022 07:00:00 GMT",
-        "category": "Taiwanese"
-      },
-      {
-        "title": "Michelin, Bridgestone, Goodyear top global tire makers - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXFycW51d0tKTmJKaWNsREZ0Wk5FcUNiWDJPU0hTQWlHbDBWdG9kM0JvS3V6aENhMEJ0X24xZFh4Q1o2ZGtYSXl3X3UySHRKZXVYamkxSVpUblJQNVhGT3F6SGlpRGRyRnBWblFhRnJpRHFFMXRPLVVpZGFINWUzOVNGbXIteFFadlhqQ200THdsLVRuQm85R0pzeFM?oc=5",
-        "pubDate": "Thu, 01 Sep 2022 07:00:00 GMT",
-        "category": "Taiwanese"
-      }
-    ],
-    "JK Tyre": [
-      {
-        "title": "JK Tyre signs 11-year-old Karting sensation Atiqa Mir - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2NIQTVqbHdsTmx2MmR3RFU5ZlZwT2xWeWxGOEsxbzhDOFdJZHVaWkh3dXBRMS1ZV3Rlbmd4QTRnSlFUZmxFRV9VMlhjeVdLNkttSjRQc2x1UHFhZ0ZIQXd4Yml6RG1lenl6UldpOTdORHFxVWVxZVdVTmJxYWtzdHUwcVRKYkU4anJySFlWeFg5UlNOcE0zQmFTY0FtNHkwclRXWlk0UEtRTVItckdZ?oc=5",
-        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "category": "Indian"
+        "title": "Prometeon Heads to Tire Cologne With Truck and Farm Tires - Modern Tire Dealer",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd3BTSFJrM3JfXzFrS0RKWU83YkExeVRCV2xGdzVDRGZxckx5NUwtSXlVd1hKQjJ2TnRkcF82SGNOZXBGQXo2NjNMWVJNcFBTTV9mUUZnemU5aUQyVk5ITnAzYXpZLVp1ckFxRmlIOWRiQ0lNSjZSekp5aEdQREZ6SFYyczhyeFBuc3l5RklPNEpVU29NX2c4YXBZcm5ndTVYNWpwcHdNLTZXMDZKRGlVa3V4dEtqeHdFTERTUlZMX1JiMXh6OUpiRzJYaFVjal9ETWRpNnd2d0xpbFI5ZE85R1lxQ0RrbFk?oc=5",
+        "pubDate": "Tue, 22 May 2018 07:00:00 GMT",
+        "category": "Industrial/TBR"
       }
     ]
   }
