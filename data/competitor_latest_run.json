@@ -1,55 +1,23 @@
 {
-  "runAt": "2026-12-12T21:48:56.357602+00:00",
-  "totalNew": 6,
+  "runAt": "2026-12-13T21:05:42.480806+00:00",
+  "totalNew": 2,
   "entitiesChecked": 26,
-  "entitiesWithNews": 6,
+  "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Bridgestone": [
+    "Falken Tyres": [
       {
-        "title": "Fire damages Bridgestone tire plant in Japan - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbl93YWNhUVdsZXFMTTd2LXd4NDBjUm5RWi00S1NmV3RRRU5ia1NlbWtpTE9KN3JyUEVKWGlyYkM4bG9mNHdkRDdYaWRFMmpCTFlpQThacTBaeG5DSjB5dkpiQ2czR2VuRDlWTndEVTREWVROYV8xbVR4THFiSnJBTlgtaHlpQ1U2bmFyLWprMHkxalJIeXhNQnVYYy1KOV8tZlE?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
-        "category": "Premium global"
-      }
-    ],
-    "Hankook": [
-      {
-        "title": "Hankook strikes a new chord with humorous tyre campaign - Mediashotz",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXJoN1p5WG5qU1JEYWRSb1doQzRxN2M0ZkwwYUQ4R0tTeVR3ajNvWlpKYkNER1RsaWlfZWhTdGIxTHZNVDZGaDBYUFZOdnZqbjlpRmNsUmZYMmVWR1V1aGF4cG9wRHhzaU8yb1E5M3FrUnNBMEFwRkdIdWhqTkJWbDlhY095RTE20gGQAUFVX3lxTE1ITENmUUhpRmxfc0xvSnIyam5ILUZKY2RtdjZHb3UtM0FBTUlqLTNKT1JtMFQ0S2Z1YkFmcHlaanNZd3pxcVYxT29YWVJ4TklaUnhtSlJaOXBrQkhXT2tuTUl0SUdjSGNvU2Y3R0dVU3Y5TzNnc1lyN2pPby01QUF4UnNydUZDeTAtbW84a1c3TA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 09:35:33 GMT",
-        "category": "Korean"
-      }
-    ],
-    "Nokian Tyres": [
-      {
-        "title": "ETRMA rebrands with tire focus - Rubber News",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQXZtd2Uwd3lzanhGMHB2S0M0ZWhuLWVkT3Qzd3pCNjNERlltdkRpRFMxN3JSVGw5R2F6bWVXT2k3ZThic3U3Z2t0OEtHOWVFd0hlcklSTWhFSi1DUkNNd2lNbFluUDZiTmlTT21CVQ?oc=5",
-        "pubDate": "Tue, 28 Oct 2025 07:00:00 GMT",
-        "category": "Nordic"
-      }
-    ],
-    "Triangle Tyre": [
-      {
-        "title": "Triangle EffeXSport UHP tyre achieves labelling ‘milestone’ for manufacturer - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFhYSFp4ZkJuUjdsaXBzOTl0cXNjTnVqUnE4WnFmZlpMTWtlUHVtTnlGdE8tcldCZDJ3YUM2M2xOZkViMGFvTWhnWkl5VmF2d3d1UkNXLTN2UUtZU0ZqdmJpUFlFYS04bnV6eFhMZVozUXpnemViZHZzVmtlcGU2Y1F1QmZWMDRXYVFJTWR4RGk5elRGRTFSMWtDV1NGeFdTQTJBR1ZuZ1NDamh4M2c?oc=5",
-        "pubDate": "Thu, 02 Mar 2023 08:00:00 GMT",
-        "category": "Chinese"
+        "title": "Falken Tyres forms partnership with Men's EHF EURO 2022 - EHF Champions League",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUVXNTRwY0FkdUlPOGhYM0V0MmtpRmtfbjE1NGlvT0w2VDQ4RnhhMk1VR0NpNTlWRDZ0YUY3SzBFNnJQV2ZTeVVDWlFPSkFacUlsa2pCSk1rQnlpRVBta3NkbFhTLXBBR2Zad2pRbDItd2FCSVB1RW5rVENHcU15dk45dDlCZTVzODdyQko0LUZiX3BrRTJLWXQ5UGFQRTEyQmt0eHdCT1VKdw?oc=5",
+        "pubDate": "Wed, 15 Dec 2021 08:00:00 GMT",
+        "category": "Japanese"
       }
     ],
     "Aeolus Tyre": [
       {
-        "title": "Two Chinese investment funds join $550 million tyre expansion in North African nation as manufacturer targets more than double its output - Business Insider Africa",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlBJSnloNzN1ZGVvRlhtZk1NSk8zWVdIX0RqT09Bc1JiOEtYb05kbUxZNFBIUVZzMHd2bGNQblZzVHVqX21xUEExZ0E2bjlWTVNMYnNlOFpEQ1c1ZHVoSmZLakwyY0ZUSm9KQlJ1a1NmcDVGZ2Jxczd0UGNSdk4yZ25xT0hQS2FwZkliN29McnB6MDdJN05BQ1RjWklTUVczcndLLUppZ0tpV242R3lUajFCbFRHd2Z1R2J3aE5DOEV4UWJqRTVpUTlJVWJKd2VmM19rdDg0MA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 08:46:57 GMT",
+        "title": "Aeolus, Onyx discussing TBR joint venture in Sri Lanka - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUdnN3V5UWQ4VnI1LUFEMTJCMnJ5cEFqV196WGlaSF9CNXpvdThIa3htYkRuUHY4TUpTZmRUZFkxSHlzWnlUODRNTGhBRmlxellTYUN0TUZPM2NwUTJZcXkwYlNnZExVTDhsQmdmVWVQTmg0aE1WcUZ2QVpUX2l5a0dFMW1rMC0zNWRaOXgxUmZ5azRx?oc=5",
+        "pubDate": "Mon, 02 Dec 2019 08:00:00 GMT",
         "category": "Chinese"
-      }
-    ],
-    "Prometeon Tyre Group": [
-      {
-        "title": "Prometeon Heads to Tire Cologne With Truck and Farm Tires - Modern Tire Dealer",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd3BTSFJrM3JfXzFrS0RKWU83YkExeVRCV2xGdzVDRGZxckx5NUwtSXlVd1hKQjJ2TnRkcF82SGNOZXBGQXo2NjNMWVJNcFBTTV9mUUZnemU5aUQyVk5ITnAzYXpZLVp1ckFxRmlIOWRiQ0lNSjZSekp5aEdQREZ6SFYyczhyeFBuc3l5RklPNEpVU29NX2c4YXBZcm5ndTVYNWpwcHdNLTZXMDZKRGlVa3V4dEtqeHdFTERTUlZMX1JiMXh6OUpiRzJYaFVjal9ETWRpNnd2d0xpbFI5ZE85R1lxQ0RrbFk?oc=5",
-        "pubDate": "Tue, 22 May 2018 07:00:00 GMT",
-        "category": "Industrial/TBR"
       }
     ]
   }
