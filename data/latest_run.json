@@ -1,16 +1,34 @@
 {
-  "runAt": "2026-12-16T02:02:56.686011+00:00",
-  "totalNew": 1,
+  "runAt": "2026-12-16T16:52:40.395605+00:00",
+  "totalNew": 3,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Feu Vert": [
+    "Hedin Group": [
       {
-        "title": "More funds for green prime after cash ran out - connexionfrance",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDI1bVVnU3hKS3otRmRmS2hRNVVUUUktVjNvRnMzcVg1TTNYTjFqRmdKc3VobHdITkZmY1hCb0lFSGNLM0NSWmsxNzBvM3NiMU4xaV8yTGJNUzFvdUN1TWZ3ckJ1emUtSjNNblVOM2JHdHBWaHRDT2wtdHZjSTRGQ2NINmdpcEc0RWRFZ2lHLUFnZUZEcFhLQ193?oc=5",
-        "pubDate": "Mon, 29 Oct 2018 07:00:00 GMT",
-        "country": "France",
-        "cluster": "South-West"
+        "title": "Hedin Bil acquires a Ford dealership in Enköping - Cision News",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGxkaWFSdUlqMjcycHdQWk51N0VqYXFjS3pEUXRud1ZHYXBlb0N3dWFTcjR2WVVreENoLXAyczRsSXpKOHFheGRKYktDdEVLVHRNRWJEY044WHlabUladVBac3pCRXZ2WGh6NjhiOTh6Z2VUNEFZRmd2bVdKanpDRkVoS3Yxd0x3R1h3eDdQN1JBNjhtSEgwUnhnUDVCMWxlbVZDT2JQNWZPQzVidEkzN1VmT1Q?oc=5",
+        "pubDate": "Tue, 22 Jun 2021 07:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Halfords Autocentres": [
+      {
+        "title": "Halfords buys Tyres on the Drive for £746,000 - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGpFU2FGNHRzTVJEa0pVaEFSQjdsSmxXZmlfQmt4X2JfSVViQjJZeTVuZ1U3V1JwSE9KTUlzSzljWXBsZjB6amtnNmdrTV9VTzBEYXN1X2dYWVIxOU9DRjhCcWVSWHptMWtjMFJjbmM4N0oxeVc4VzEwSHF0X0ZvUUFXWFY?oc=5",
+        "pubDate": "Wed, 13 Nov 2019 08:00:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
+    "Protyre": [
+      {
+        "title": "Mechanic, 33, dies in 'industrial incident' at tyre shop as family pay tribute to 'much-loved brother and son - The Sun",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlNEY21wTGdLcVkwaUhtejNZMGQ4NlFGNTRBTFFySU1jenQ1TjVLeV9URjdMbmtpOGFXOXp6Um5OMTZxR2gxRVBmTE5KVXZUX3Y5Y0JlYTBfQzNtZmlfalN3dS1QaXR0T0FIbC1CTFFfMnNkUXRqdFhVeFZZbjg1dlpxNUFndEw5ZDFvNy10NTh3U056V3U0UkxmZUJRaDQ?oc=5",
+        "pubDate": "Thu, 25 Dec 2025 08:00:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
       }
     ]
   }
