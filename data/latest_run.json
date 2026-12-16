@@ -1,34 +1,16 @@
 {
-  "runAt": "2026-12-15T01:00:37.374284+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-16T02:02:56.686011+00:00",
+  "totalNew": 1,
   "entitiesChecked": 118,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 1,
   "newItemsByEntity": {
-    "Allopneus": [
+    "Feu Vert": [
       {
-        "title": "Takeover of Allopneus by Michelin: referrals by the European Commission to the Autorité de la concurrence - Autorité de la concurrence",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZl9hcG9VclVMU3ZFNE80clNUeDFDWnlKd01wLW0yUlJvVlZYc1gzVjlrNVJmWjdISzdlNVduZllyMk90YThhXzlMU05zVjZvdTd6Q3pnb1hLNFBKS1RFY0E1ZFllZmlHWlRyWlFOOW9WMG9yb2VRSEZTTkxfMTRkdzhnbGo5bTAzNE53UEhicloxT1puWnhUUDNKNnlqUDlaRXpqVGFQdm1SWXF4Zm05TzBjUkFlUGNFU0kxWjFKLXNEdVUxQWNkT3JkZXY5UUU?oc=5",
-        "pubDate": "Fri, 22 Oct 2021 07:00:00 GMT",
+        "title": "More funds for green prime after cash ran out - connexionfrance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDI1bVVnU3hKS3otRmRmS2hRNVVUUUktVjNvRnMzcVg1TTNYTjFqRmdKc3VobHdITkZmY1hCb0lFSGNLM0NSWmsxNzBvM3NiMU4xaV8yTGJNUzFvdUN1TWZ3ckJ1emUtSjNNblVOM2JHdHBWaHRDT2wtdHZjSTRGQ2NINmdpcEc0RWRFZ2lHLUFnZUZEcFhLQ193?oc=5",
+        "pubDate": "Mon, 29 Oct 2018 07:00:00 GMT",
         "country": "France",
         "cluster": "South-West"
-      }
-    ],
-    "MARSO": [
-      {
-        "title": "Working alongside partners in Multi-Agency Road Safety Operation (MARSO) in Willenhall - West Midlands Police",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU01veTg2QVExdG0xdEZGWkxFQUplTkVRODl3SXdrYUx1Qkw3WE1DRGhkR1U3NEtaM2VfVTNNTFVVNzA3QmV1cGZfSXQ4OUhFTlowdTN0bVJtS0pkVktCWWwzV2dWZkQ2ajNzZlhnLVBSUG5ITElxc3k4cVVvcFU4a0Eydm9QNWttMnFqTHpOb0FYaVRiQ2c3akExX1o1czFOXzRpZ01jWWdTaGJGdmEyNHBqVlFkU1V6azFQRUxZZWRqOGowdUFQLUNiVU5LQTAzWjJsSHBoMmh5SHpWV0ZfMmRoemwwLTM3TjJZWGhmWndoTC1OMVE?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 09:00:00 GMT",
-        "country": "Hungary",
-        "cluster": "South-East"
-      }
-    ],
-    "Vianor": [
-      {
-        "title": "VIP Tires Opens 2 New Stores - Modern Tire Dealer",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON21QemxfRGdRQldFSXU4VWE2VG9wT1JYRktCa0JfclZLYXljSlJUUEJWNjN5bXg0UC01OTVlOUE4M19NR0pTQU1WdkJBRzdSVmcwMThwNFE2U1I2aVI1UVZzcHVBOVVRR2hubEFsYTBBX1pxbzh1RTNGSGhBN2RNQzk3eHBSU0NCTkV1VGd0blNjcWR5ZlA5UkZQVm5tY184dndwZTg1M3lVLVVxV25B?oc=5",
-        "pubDate": "Fri, 09 Oct 2020 07:00:00 GMT",
-        "country": "Hungary",
-        "cluster": "South-East"
       }
     ]
   }

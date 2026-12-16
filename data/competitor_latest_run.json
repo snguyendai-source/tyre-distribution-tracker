@@ -1,31 +1,37 @@
 {
-  "runAt": "2026-12-15T01:00:37.374284+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-16T02:02:56.686011+00:00",
+  "totalNew": 4,
   "entitiesChecked": 26,
   "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Michelin": [
-      {
-        "title": "Michelin Pilot Sport S 6 tyre debuts - successor to Pilot Sport 4 S to go on sale in Europe, North America Q1 2027 - Paul Tan's Automotive News",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWhqS2lYV3JDWkl4Zzc0akMxTU5MMWZyNC0wNl9TVE43dnIyZXdReFNPRXpOb3o4VzlqSmFpcndhQl9yOEtPM3Bsek5vMURUQndyU0VmTWgyUERodGVqNHp3dnhtWVE2OEF5ZjluckV4ZlpFd3RGbVVENHhZOUsxNVdtYVM2S3Iyc0sybWVZSDloU1R4V3lxczg3M0x6RkdHS19qV3BnRWc0Uy00RlJQbDBEWFNSM3FsR0Jna01nS2J0TlZJcnZheVBqOE45eE5SNUxPLUpBOWZXVHM?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 05:13:11 GMT",
-        "category": "Premium global"
-      }
-    ],
     "Falken Tyres": [
       {
-        "title": "Falken Tyres forms partnership with Men's EHF EURO 2022 - EHF Champions League",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNGV05PRnZSN3VKcXJjallCdXNBUEpyV1ZFaVRlNllzcll5WldCcy1wblZDakpkeTFPYjFZOWsxbUhLNmJqMnlrbWxLajhoX2hSeXNKVWptcG1Kem9xb1lkUEhXRzNxYThtUG4tZFE3d21iTTd3NmR5RjRZdVRIbGY2bFNTb1NyLWI0ZFVEM19nblhUcDlHY3pSS1pJcWRnQW9pdXB0VndZb3pW?oc=5",
-        "pubDate": "Wed, 15 Dec 2021 08:00:00 GMT",
+        "title": "Falken Tyre Miura-Ori Sipes - Cision News",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0Juc0c2cFlZQlNGV0NQZzFzWmVyV1hLZHU0OHFxWldfeEltOGdBVWtvYW5GNUZhUG9NT2NQSWpNc0o3ZW1GRmo2ZXRiMlVOaWZ2b3dTMUxtVS1PNGJldUxKbTM1RG1FcGV4ZEZfWE9MWDIzOFB4R0IwWGdZTExwZGdsYTl5QXda?oc=5",
+        "pubDate": "Thu, 04 Aug 2016 07:00:00 GMT",
         "category": "Japanese"
       }
     ],
-    "Nankang Rubber": [
+    "Double Coin": [
       {
-        "title": "Nankang Rubber Tire Corp.,Ltd. (2101.TW) stock price, news, quote and history - Yahoo Finance Singapore",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42TUZmcHlFSVpVbXRJRzJfU3dTejJyd0FYQ0FoREVaSzh0ekdPd2lTRHhZcUlnSzVoZ2FCdVdZM1M1SzRMTmZoNTQ5N3RZeV9pM2ZZRGhn?oc=5",
-        "pubDate": "Mon, 12 Jun 2017 03:06:16 GMT",
-        "category": "Taiwanese"
+        "title": "Vredestein Quatrac Pro 2 Launches in Europe - Tire Review Magazine",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jdGR4S3o5VEZzaGRxaU9Dc0phWUE0UEZjaWVrcUZRVy1fcnI2UHdIN3M4TkxxZ20yYXJDMXRlMGFHZUhxOFZiSV9HWlBKMG1SV2dwa1J4RE0xTmtxZlFaTkZDamRHbzVLWHRjMURCUm9FREgz?oc=5",
+        "pubDate": "Sat, 21 Mar 2026 07:00:00 GMT",
+        "category": "Chinese"
+      }
+    ],
+    "Hankook": [
+      {
+        "title": "Hankook's Retired Mechanic Hank Pens a Ballad about Tyre Storage — LBB - LBB - Little Black Book",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnBMaWJzYjJObV9xRkZwZlJiZElfdUR5ZDBNZTZlRy0yVjVPejM3djJUTExMN3kwejNIeDNKbk1sREc5ME9xUjlyR0RZS09YU1ZabDQ3WnNtaTNhLURHTDR5OFRwbnZ4bGw4VXdLWVVBLXhOTkdSWW1xcWVObGJQZlBmeVlZdw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 14:07:06 GMT",
+        "category": "Korean"
+      },
+      {
+        "title": "Hankook supports TUNE IT! SAFE! 2026/27 with its off-road expertise - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOTGtLQlV2NW5DX0dYRGtIeFZFLWJoWUxIQ2dScG9yN3pzY3JxM05qSGl2M01IQzJHLVE3YnVZZmJ5MDVGYU9FR0ZMYlB3RkNPbVRuSjZfSzYtd0tnQXpYRWRWZU11T0VZWXVKdWJHRE5NUWcxd3FJdzUxNEI3bjJzd1JIVmxBWnc4RXNDNF9sLThJTmpMNnJRd1dYa2JMSV9RWXVTZlgyOWpYY2tqbnhGcUZyQWpEWkdPYm1ZLTBldm5ZcWIweXBBY2F4dkpNMEd2b0FGYngxRXdjNlZEMEFaendLaHRPbzA0SkFOS0lKalV6RURqVUctRkNNQk93cldRMDlTNVI5R2VWOGwxR0tJZ3p5Y2NzQWRDZGxpb1hoSHJhenhjMGI4cFMtODZBMzQ1aEdJSUhSWmdveXg3djBhTTBnOG5aRzNOODM4WHRxcw?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "category": "Korean"
       }
     ]
   }
