@@ -1,30 +1,30 @@
 {
-  "runAt": "2026-12-17T12:39:12.129549+00:00",
+  "runAt": "2026-12-18T12:15:30.734749+00:00",
   "totalNew": 3,
   "entitiesChecked": 26,
   "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Hankook": [
+    "Bridgestone": [
       {
-        "title": "Hankook Tires ‘Hank Retired In The Wild’ by INNOCEAN Berlin - The Drum",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHk2clQwS1o3b2hTR05obi00WG9jSUVzN2tFZWdrcVdjVU4yWG1McWNjMkVIa25QQXdqNHBDYWZyME96bGhPQzFOMVdGN3ZVM0xiU29xZHQ1NDgzcVM5VFhsemtzRjEtY3FtVHN1MGlhUi1wcVBnemZfRmhNZWFyZXlnQjF1UkRZenBSZ2dtb3BMQnpMOEljQ2lrYlI?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 01:27:53 GMT",
-        "category": "Korean"
+        "title": "Bridgestone Launches BATTLAX ADVENTURE A42 Motorcycle Tyre - Bridgestone EMEA newsroom",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkpEc2IwckotRUp6cmdjSnBYV1R2WS0xczVoX0tEWkJYeU51Z1hONF9hOU9LY29ZS3I1ZTI3WWtsa1ZxX3NJcV9aRWRBTUh6c3JjcHZ0cHFaLUJoaThxSTgzeUhxMUhBd09IZmdIT0JSRWg4VXpnVzdscUNmNEs0Rk9UMVZKSjdIMEpaNlRXbG1WbDZNM080bHRB?oc=5",
+        "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
+        "category": "Premium global"
       }
     ],
-    "Nokian Tyres": [
+    "Giti Tire": [
       {
-        "title": "New EU tire labels help drivers – especially useful for online shoppers - Cision News",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUm1BVER2YUhaeHZnLXVUZy10VjNscW1abEpwUWk3MlZFSGZqVUwwX1lEWFRlWkwtTGtocTJZZjBnT1Y5dVliTVJuZUtLWDFRVU5oUHZaWE5uRlNjeXR4Ry0wSnhpaTV0ZC1pdW5GRlhEYmhFS25kUlBHZjNpR3RHOW9QSENpVm9KMFg1d2k4Z0stcUF2UGdzQ3lIclV2ZGNic3Mwb3RMenZxRDJwWHJmdEdadzlKTUxQcWlV?oc=5",
-        "pubDate": "Wed, 06 Oct 2021 07:00:00 GMT",
-        "category": "Nordic"
+        "title": "Giti Tire supports VW ID.Buzz World Tour on its route into the record books - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFUyNFplTWNBQUdtdEswZTVyZXZMalJ2OERjS1I1eEQ4VDNWMEhFZUpMeXRHbkM5WFNBN1R6OFE2QjRyTjBjZENCTXVHUUNGSjF1RXBhWDVob0g4N2hnTlozaXFJN29NemVYT1RXTW9feEdiWmtDX1hja2kxVzZvUC05eV94TE9Fb2RCSDk3MHI1V1JsVE0xRkp2VXhLOC1vTHhSM1RPRUhFTUtlYU1R?oc=5",
+        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
+        "category": "Chinese"
       }
     ],
     "Maxxis Tyres": [
       {
-        "title": "Maxxis Assegai 3C MaxxGrip EXO+ review: Consistent all-rounder with superb grip - Cyclingnews",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTAtT0RiQmNTaUY1QnhEZTJnLWEyQ0ZDcmdVRWhwLXpvRUdHcHJwUFEyN0h2SDF2TnBHSHk5bDIwNkNsRS13ODJ5aXFJNXdwVkZzUDNaeTJoTlZqa0xhZmVzRWRIUk44TmpseFRXU3FUZTR5Wl9tZmxIQUR5c2xObVJlb0IwQnYzSU92eTV6TzliZ05BbFZkUXRUSGUwT0V2eWQ1VWV3?oc=5",
-        "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
+        "title": "Aggro rubber for big wheels – Our Maxxis Shorty 29″ tyre review - Wideopen Magazine",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazhUM3JNMzV2TmQwa2NXbDFkRXEyTjVPVkpVdFJNMHpjUW11eGpZUjQxVlhmWEEtQVRGV2NBUVRvd3cxQmQ0SUlMX2phNTRLcjJwcUJ6aTlzQVh3aVl1LXFrYmwxY0VyMTVsb3hfX25rMnRMNnNKRmhKTmdKeDhIWWhEeERSVlpYV1hSYVNtWlROUE41QWMyb21qZm84X1BVRGx4RnF0Ukp0R3lrQnc?oc=5",
+        "pubDate": "Wed, 28 Jan 2015 08:00:00 GMT",
         "category": "Taiwanese"
       }
     ]

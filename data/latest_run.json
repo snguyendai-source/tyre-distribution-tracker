@@ -1,16 +1,43 @@
 {
-  "runAt": "2026-12-17T12:39:12.129549+00:00",
-  "totalNew": 1,
+  "runAt": "2026-12-18T12:15:30.734749+00:00",
+  "totalNew": 4,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
+  "entitiesWithNews": 4,
   "newItemsByEntity": {
-    "Roady": [
+    "Premio": [
       {
-        "title": "Driven: Kumho Road Venture AT52 Is a Solid Budget-Friendly All-Terrain Tire With Good Size Options - The Drive",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXFPOXU2WEZuNkFFcC1OVGVWcjkxSlgyZlNrNlQzMmxmNjRGQTRXYjJPcUhNbUJpS29tbTZuemJUTGpSbmZpMW43aXBwNDN0blVteHBpeVFUQVE5OUJfWmdTREg5eXRFejJkMnAycldsbjY2dVh1ZXAydVNZNU9Vd0hKaWlZYS1DR2l4eVItNGpTUnZsamR6RmFTRzNOTzdWejJ2NmVqOGxocDYtZjNteWpvM3lIcWZ6WFlaY2YxMWk3MURTZlNycXNFOWJOUGl5WGhoNw?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 22:09:19 GMT",
+        "title": "Why Red Bull’s tyre gamble was a double risk for Verstappen – and how it so nearly backfired - Formula 1",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNanpEMDI3UVltTkVwaWRPeE5hMHZlYkF1TmNieGdOMGo2dmdON09pVWNqMi1nQWtrNmNkZTJkRXpBcTJjUXFtQjdSMHl3N1VrSjJWLUd0NVhDWUhFSmNtZTU5d0RGR0VuOHFDM0puc2RBUGJDN0NaNy00M1BXVk1xSDBNSWVDOGhodGdsUWxWNFg5QVZBWEo2RXZ4ejFMeFZGbkF6eENfaV9JSC13S08tNU5GTkM5UkJlYzk3NC1kNERiMzF5UU5abXNMQkJnenFPanJua1FXZW8?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 09:57:09 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Feu Vert": [
+      {
+        "title": "Gonfleurs sans fil : les meilleurs modèles testés par le Labo Auto Plus - Auto Plus",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2hfdmtLV2p6bEMzMEpTUjEwXzFXQ0txam1RYVRnbENGb01YcFgydEE4VEk1eDRjdHVwMm9LMHdCZ3h2RTNhbFNZZTZUZ2dveFMzdzBlUGJMX2dvbnpUd1ZnOHY0aFZYN1l0bkQ5dnB1ZV8xSHRabFlENkktQ1kwU1ZScHhuaFQwYTA4QjduLTFSUk52SE5kWFFzX0JmalJ1X3lBeHF4UUl2alhfS25BMmJOZXI2QQ?oc=5",
+        "pubDate": "Sat, 15 Nov 2025 08:00:00 GMT",
         "country": "France",
         "cluster": "South-West"
+      }
+    ],
+    "Blackcircles": [
+      {
+        "title": "Tyre retailer opens first Edinburgh PitStop - Insider Media Ltd",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDRHU29Lcl9ZSllHVWN3Y2tnT1hRbTlOX0xoSDE5bDQ2ZUhjSWdZZU9oSmRySEJMWGtBWXhDNUdKeXg0dzIxZEIyVlkxNTUxcWwzel9VSkhuRGgxUWMzMWg2SHlFWXNNdXdSTU0wMXhkMXBrTDFvMlkzOW13Zkh3eTRGMkZvZlBpSHFaZW0xRQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
+    "Profile Tyrecenter": [
+      {
+        "title": "Six transport companies receive 'Sustainable on the Road' certificate - TTM.nl",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTE4MXB6N1dLVVgtSVVSTXlvVVZmODZxcGhxcEhPaHZLb3FuN2RsQXZNWl96M2FPUk1XWEJFd1JaMVJhMlE0OUJTbHlmY0JjTHlibVczdEl6ZEpLLXVFRXU2RFdCNDFSTkl5R1lEVDVOdVd1Ymx1VzM3dlNkcHN2Y2VrcHJpMXRyMlMycExoaWFURWpULU0tVFp3?oc=5",
+        "pubDate": "Tue, 15 Jan 2013 08:00:00 GMT",
+        "country": "Netherlands",
+        "cluster": "North-West"
       }
     ]
   }
