@@ -1,30 +1,22 @@
 {
-  "runAt": "2026-12-18T12:15:30.734749+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-19T11:41:24.816402+00:00",
+  "totalNew": 2,
   "entitiesChecked": 26,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Bridgestone": [
+    "Yokohama Rubber": [
       {
-        "title": "Bridgestone Launches BATTLAX ADVENTURE A42 Motorcycle Tyre - Bridgestone EMEA newsroom",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkpEc2IwckotRUp6cmdjSnBYV1R2WS0xczVoX0tEWkJYeU51Z1hONF9hOU9LY29ZS3I1ZTI3WWtsa1ZxX3NJcV9aRWRBTUh6c3JjcHZ0cHFaLUJoaThxSTgzeUhxMUhBd09IZmdIT0JSRWg4VXpnVzdscUNmNEs0Rk9UMVZKSjdIMEpaNlRXbG1WbDZNM080bHRB?oc=5",
-        "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
-        "category": "Premium global"
-      }
-    ],
-    "Giti Tire": [
-      {
-        "title": "Giti Tire supports VW ID.Buzz World Tour on its route into the record books - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFUyNFplTWNBQUdtdEswZTVyZXZMalJ2OERjS1I1eEQ4VDNWMEhFZUpMeXRHbkM5WFNBN1R6OFE2QjRyTjBjZENCTXVHUUNGSjF1RXBhWDVob0g4N2hnTlozaXFJN29NemVYT1RXTW9feEdiWmtDX1hja2kxVzZvUC05eV94TE9Fb2RCSDk3MHI1V1JsVE0xRkp2VXhLOC1vTHhSM1RPRUhFTUtlYU1R?oc=5",
-        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
-        "category": "Chinese"
+        "title": "Yokohama starts up Mexican tire plant, launches OTR expansion - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmZzeUo0QXVnRW40Z1gxTkNZWUF0akVLdmFQOWVpZS00SHc2ekJmOHk4ZkZ5R0JOcXVXYU5LS01NQTNGUVhLaTZrLWc4R3oxZjNfbWlmYTZHQVBfX05ocFkzMnRycEFnaG9CZEh5Tlp4dDZnaVNwQ0VxYkp3Mzk4bEZFVl93VzlRSTRXODlHM283YUpOdzJteDlkdFpPb2R4Q1NXcWtpY2R4ZmZxeTlHNm9uQ1FPdEY2Vmc?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "category": "Japanese"
       }
     ],
     "Maxxis Tyres": [
       {
-        "title": "Aggro rubber for big wheels – Our Maxxis Shorty 29″ tyre review - Wideopen Magazine",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazhUM3JNMzV2TmQwa2NXbDFkRXEyTjVPVkpVdFJNMHpjUW11eGpZUjQxVlhmWEEtQVRGV2NBUVRvd3cxQmQ0SUlMX2phNTRLcjJwcUJ6aTlzQVh3aVl1LXFrYmwxY0VyMTVsb3hfX25rMnRMNnNKRmhKTmdKeDhIWWhEeERSVlpYV1hSYVNtWlROUE41QWMyb21qZm84X1BVRGx4RnF0Ukp0R3lrQnc?oc=5",
-        "pubDate": "Wed, 28 Jan 2015 08:00:00 GMT",
+        "title": "Maxxis Tyres receives supply orders from Hero MotoCorp - ET Auto",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXhBaDZUQ0ZQWVFSSTYtZlFjQjZrQTFLRFY5aUh0elFxZ3oxWDR4UENOdkFaQm5VQzBNekZlZzdoSUZfNmREZGRHem9RbS1xUDhaSGlQVnp4ZFp6S0xWaUtkeHU0Unp0RVhKWVNRLXl0Y0w5Q1FwSmFLck5HaUQ2VElRb2ZkZk5fYXM3V2NZUm0zcGFHNEVNTGxSMUFGdEhyQUVhQTRTUHJWMGZzOXdNdTU4QzFVd2fSAbwBQVVfeXFMT0U5Z1FJS3J2akdrZkNubG5SY3VhV25zU3luOGxPdUM4WUVIT2pwTUgwSko3clVzY1dLSHJWbjY0ZU5hZEU1eEc2N2ZCRmhMaTc2TFV3VGtUSUVSWlRlYTdpczh5ZkJyYTliNkRBMnV4V0tkOHdQdWpFMTR5V3VCLV9nZV84N1ZSQkl1VGJXYlFrQlhoT2VsXzljcEgxS0F4OEoyOTQtWnBBQUttVTNFa0I3Z1locDBYR0xMSDc?oc=5",
+        "pubDate": "Wed, 05 Jun 2019 07:00:00 GMT",
         "category": "Taiwanese"
       }
     ]

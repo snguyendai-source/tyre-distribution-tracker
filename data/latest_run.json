@@ -1,43 +1,16 @@
 {
-  "runAt": "2026-12-18T12:15:30.734749+00:00",
-  "totalNew": 4,
+  "runAt": "2026-12-19T11:41:24.816402+00:00",
+  "totalNew": 1,
   "entitiesChecked": 118,
-  "entitiesWithNews": 4,
+  "entitiesWithNews": 1,
   "newItemsByEntity": {
-    "Premio": [
+    "Allopneus": [
       {
-        "title": "Why Red Bull’s tyre gamble was a double risk for Verstappen – and how it so nearly backfired - Formula 1",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNanpEMDI3UVltTkVwaWRPeE5hMHZlYkF1TmNieGdOMGo2dmdON09pVWNqMi1nQWtrNmNkZTJkRXpBcTJjUXFtQjdSMHl3N1VrSjJWLUd0NVhDWUhFSmNtZTU5d0RGR0VuOHFDM0puc2RBUGJDN0NaNy00M1BXVk1xSDBNSWVDOGhodGdsUWxWNFg5QVZBWEo2RXZ4ejFMeFZGbkF6eENfaV9JSC13S08tNU5GTkM5UkJlYzk3NC1kNERiMzF5UU5abXNMQkJnenFPanJua1FXZW8?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 09:57:09 GMT",
-        "country": "Germany",
-        "cluster": "Central"
-      }
-    ],
-    "Feu Vert": [
-      {
-        "title": "Gonfleurs sans fil : les meilleurs modèles testés par le Labo Auto Plus - Auto Plus",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2hfdmtLV2p6bEMzMEpTUjEwXzFXQ0txam1RYVRnbENGb01YcFgydEE4VEk1eDRjdHVwMm9LMHdCZ3h2RTNhbFNZZTZUZ2dveFMzdzBlUGJMX2dvbnpUd1ZnOHY0aFZYN1l0bkQ5dnB1ZV8xSHRabFlENkktQ1kwU1ZScHhuaFQwYTA4QjduLTFSUk52SE5kWFFzX0JmalJ1X3lBeHF4UUl2alhfS25BMmJOZXI2QQ?oc=5",
-        "pubDate": "Sat, 15 Nov 2025 08:00:00 GMT",
+        "title": "Blackcircles bought by Michelin for £50m - The Scotsman",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGdsY28xRGoxT1RxaklLek9WTVdNMi0tUTEwRHJSN0FpUDFXOEUtMWdZa0QyWXg3RVM0cEdLdFJqSEtEcDZwTk5SejZQYjBEODhxSDhnS0lUVXZ1LWgtTXVHVGo5Q2JOUjJCLU92X2lDVmlIa0xsQzJNcWdZNDBvVEQtVUFJVXZDZnVF?oc=5",
+        "pubDate": "Wed, 06 May 2015 07:00:00 GMT",
         "country": "France",
         "cluster": "South-West"
-      }
-    ],
-    "Blackcircles": [
-      {
-        "title": "Tyre retailer opens first Edinburgh PitStop - Insider Media Ltd",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDRHU29Lcl9ZSllHVWN3Y2tnT1hRbTlOX0xoSDE5bDQ2ZUhjSWdZZU9oSmRySEJMWGtBWXhDNUdKeXg0dzIxZEIyVlkxNTUxcWwzel9VSkhuRGgxUWMzMWg2SHlFWXNNdXdSTU0wMXhkMXBrTDFvMlkzOW13Zkh3eTRGMkZvZlBpSHFaZW0xRQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "country": "UK",
-        "cluster": "North-West"
-      }
-    ],
-    "Profile Tyrecenter": [
-      {
-        "title": "Six transport companies receive 'Sustainable on the Road' certificate - TTM.nl",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTE4MXB6N1dLVVgtSVVSTXlvVVZmODZxcGhxcEhPaHZLb3FuN2RsQXZNWl96M2FPUk1XWEJFd1JaMVJhMlE0OUJTbHlmY0JjTHlibVczdEl6ZEpLLXVFRXU2RFdCNDFSTkl5R1lEVDVOdVd1Ymx1VzM3dlNkcHN2Y2VrcHJpMXRyMlMycExoaWFURWpULU0tVFp3?oc=5",
-        "pubDate": "Tue, 15 Jan 2013 08:00:00 GMT",
-        "country": "Netherlands",
-        "cluster": "North-West"
       }
     ]
   }
