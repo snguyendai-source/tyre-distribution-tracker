@@ -1,23 +1,23 @@
 {
-  "runAt": "2026-12-19T11:41:24.816402+00:00",
+  "runAt": "2026-12-20T11:49:12.645190+00:00",
   "totalNew": 2,
   "entitiesChecked": 26,
   "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Yokohama Rubber": [
+    "Nokian Tyres": [
       {
-        "title": "Yokohama starts up Mexican tire plant, launches OTR expansion - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmZzeUo0QXVnRW40Z1gxTkNZWUF0akVLdmFQOWVpZS00SHc2ekJmOHk4ZkZ5R0JOcXVXYU5LS01NQTNGUVhLaTZrLWc4R3oxZjNfbWlmYTZHQVBfX05ocFkzMnRycEFnaG9CZEh5Tlp4dDZnaVNwQ0VxYkp3Mzk4bEZFVl93VzlRSTRXODlHM283YUpOdzJteDlkdFpPb2R4Q1NXcWtpY2R4ZmZxeTlHNm9uQ1FPdEY2Vmc?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "category": "Japanese"
+        "title": "New Nokian Snowproof P – Reliable performance for Central European winter - Cision News",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1VIZUdndTdXdUpackI5UU9wdU5BRVJTZEhoeFZNdlFyM0lNSVU4ZkRjY1ZBY0VmYmxZTEtFUzFkcDFwTm8tSG1BdGlySFBnRk1HbVVIQnpZVm1VNUI3NE5xTXpYeksyY203b2kwRDVBakNLSlF5M0ZZdGl5VG56UVVvUWdnOUdNWFlqNEwtVzc0NEgtQ0dRUnQ4dWEwSXEyRVN4MnlSUEZNSmdWRWMwRi1pVkoxcE9qa1lQVzN3?oc=5",
+        "pubDate": "Wed, 11 Mar 2020 07:00:00 GMT",
+        "category": "Nordic"
       }
     ],
-    "Maxxis Tyres": [
+    "Giti Tire": [
       {
-        "title": "Maxxis Tyres receives supply orders from Hero MotoCorp - ET Auto",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXhBaDZUQ0ZQWVFSSTYtZlFjQjZrQTFLRFY5aUh0elFxZ3oxWDR4UENOdkFaQm5VQzBNekZlZzdoSUZfNmREZGRHem9RbS1xUDhaSGlQVnp4ZFp6S0xWaUtkeHU0Unp0RVhKWVNRLXl0Y0w5Q1FwSmFLck5HaUQ2VElRb2ZkZk5fYXM3V2NZUm0zcGFHNEVNTGxSMUFGdEhyQUVhQTRTUHJWMGZzOXdNdTU4QzFVd2fSAbwBQVVfeXFMT0U5Z1FJS3J2akdrZkNubG5SY3VhV25zU3luOGxPdUM4WUVIT2pwTUgwSko3clVzY1dLSHJWbjY0ZU5hZEU1eEc2N2ZCRmhMaTc2TFV3VGtUSUVSWlRlYTdpczh5ZkJyYTliNkRBMnV4V0tkOHdQdWpFMTR5V3VCLV9nZV84N1ZSQkl1VGJXYlFrQlhoT2VsXzljcEgxS0F4OEoyOTQtWnBBQUttVTNFa0I3Z1locDBYR0xMSDc?oc=5",
-        "pubDate": "Wed, 05 Jun 2019 07:00:00 GMT",
-        "category": "Taiwanese"
+        "title": "GT Radial ClimateActive launches in Europe - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMW5VS1RUVGVhZzJvWHB0ZWxjU1p5ZzRXRW5aRm5GbmpIWnZWRVJfckRpUnVuRWJsN3BDRUNZODZoWGJ3clplRHNnaXVsZkxEZ3pIOHZSWWEwVjYwMUhweHliRFB0d3pkaW5SRV93WTREMy1nTDRhWFRkZlRGYjc1bTEtbw?oc=5",
+        "pubDate": "Thu, 31 Jul 2025 07:00:00 GMT",
+        "category": "Chinese"
       }
     ]
   }

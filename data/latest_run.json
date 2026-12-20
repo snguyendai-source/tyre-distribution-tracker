@@ -1,15 +1,24 @@
 {
-  "runAt": "2026-12-19T11:41:24.816402+00:00",
-  "totalNew": 1,
+  "runAt": "2026-12-20T11:49:12.645190+00:00",
+  "totalNew": 2,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
+  "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Allopneus": [
+    "Kwik Fit": [
       {
-        "title": "Blackcircles bought by Michelin for £50m - The Scotsman",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGdsY28xRGoxT1RxaklLek9WTVdNMi0tUTEwRHJSN0FpUDFXOEUtMWdZa0QyWXg3RVM0cEdLdFJqSEtEcDZwTk5SejZQYjBEODhxSDhnS0lUVXZ1LWgtTXVHVGo5Q2JOUjJCLU92X2lDVmlIa0xsQzJNcWdZNDBvVEQtVUFJVXZDZnVF?oc=5",
-        "pubDate": "Wed, 06 May 2015 07:00:00 GMT",
-        "country": "France",
+        "title": "£300m and 16m miles: What does it really take to develop a tyre? - Autocar",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU50RlVFQ3duSUdwUDluUlVGYjZBaUlzMGIwVldMRVBWTExNalJjUUowUklwQkhMS3NsRjUtbjNMaXB0bFR3eG1UUlBGa1dNTEZmLU9VamtJb3ExcFNiSnYwMnI2bFMwWDBmMHFoYlo1aEJkeDJhZVpZdzczbVBVVWkzUUhOWkdqUVlrN3hOcW82MlJxWmpfUF9Yc1NWMEt0dlZTWWFjdjBSWG9HWHRVVUgwYU10YWRDMERJM041enpKeVFIWVlN?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 00:55:35 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ],
+    "Marangoni": [
+      {
+        "title": "Marangoni: Our retread would have had the same rolling resistance as a new tyre - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjNrWUFpbDdzd25JUzB1UG1xR0dHSG5XaUd6QUtWVFphVzgyaFE1OHJyTEpma0ZKR3ZoN2ZZbHEwQVlPallQcjZEOW5mbDEyVlpPLV91S0ZmTmlfTlVKR1pheFZOZ3laUG5mTG9mZ0xnY1JENzBNOFdHWnBXYm1rWTJsRktnckU4YjZYSFhXeXFIaHhCS3dzOEdCY0NucVJ4ZjZic2hqNG5ZRF9qVDR6c2taTQ?oc=5",
+        "pubDate": "Thu, 12 Oct 2023 07:00:00 GMT",
+        "country": "Italy",
         "cluster": "South-West"
       }
     ]
