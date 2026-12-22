@@ -1,7 +1,44 @@
 {
-  "runAt": "2026-12-21T14:38:28.709408+00:00",
-  "totalNew": 0,
+  "runAt": "2026-12-22T13:42:21.314557+00:00",
+  "totalNew": 4,
   "entitiesChecked": 118,
-  "entitiesWithNews": 0,
-  "newItemsByEntity": {}
+  "entitiesWithNews": 4,
+  "newItemsByEntity": {
+    "Premio": [
+      {
+        "title": "Williams ready to 'capitalise' on softer tyre strategies at 70th anniversary GP - Formula 1",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbWFXRGlTUjlaTDFIRzBFRVQ4aUM1V1BiYkE5UXlTQWtNTmF3S2dCYllyTTRCT09tcHNud2lqOHRpUmtURHNkaVdaZXpTRmR5Ni1lRGtzcXlxU09fTDR1VEpDSmR4THVWYTMwd2JXNVd6RXk4aGczcmh5RUJ5TFAzemVjQ2R0NllpZjZQYmkyRHRSUTdGdW9yZm1TckREZ1gzY1ZMX1NISWt5ZGJPM0FXZHpYelA3OW94S1dnc2lxTzA1TUdhN0owYkdLdUVPczMzdk5vSndSUkwyb3d1RWd1YUlvWEdTb0lLUmRTbFdTbGUxVjVUbGtn?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 00:22:33 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Speedy": [
+      {
+        "title": "Get your wheels retorqued after tire change, police caution following highway incident - CBC",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2c1TWRrS3NGYkp6RjJPV3FqMVpsRnFGemFWNVJ4Q01sZGlZVTVqbW1WaGx4THZJeHdFS20wanJPOGVtVFFSYkc2ZVhsUWVET3pCVXlWcUJyTkFSYnVZeEE4R25kX1V5aTdHVFpOeVR0aERtaldRZFhqNVdjVThNZFZmcUJaYXJYa20zNjR4OWQ1LW5lcEpxUjFvTkpZd0ZKN21pUTlJcFFSbmF4TkVUS3hCRS1rZ3N3elJhMldBYmdxR3VUVkhjTTNjQQ?oc=5",
+        "pubDate": "Wed, 13 May 2026 07:00:00 GMT",
+        "country": "France",
+        "cluster": "South-West"
+      }
+    ],
+    "Profile Tyrecenter": [
+      {
+        "title": "Profile Tyrecenter launches Tyreguide Truck - TTM.nl",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTGc0QlRRbTVjXzktVW1xQmRnVlZOQW5fVGZtMzVCYml5dWNieVg3aDJuYThadktnNUZTMk5YT25rSEs3U1dIbDRBOWFIU2F5TVJNMi0xbkl6eC1RVm5xaUI2OElGWTBKVU1TV3k2WFRxcHpubHYwMDRDNjNhZkVjem1zNU5tUQ?oc=5",
+        "pubDate": "Fri, 01 Jul 2011 07:00:00 GMT",
+        "country": "Netherlands",
+        "cluster": "North-West"
+      }
+    ],
+    "D'Ieteren": [
+      {
+        "title": "D'Ieteren Group shares slip 5% after lowered 2026 forecasts - Idéal Investisseur",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFlQc2d4enFqTFZKOVplQURGaE4yV0lqd1U3T2NMSEp5dUJIS2ZNZHRmZTY4UC1QeFNOVFNjbjhwZFpwZFo2QXQxMVI4OGo1ZE5VYlpMUGdEUmZXYll3c3BZMFBTUC1qdmdBSDh6ZFQ5Vk9HUzRvRDFSdDNtcHpBaEZZTTBFLWRqVnk3UE0wbEY4RnFhR0taRmFYQVZmOXZJRXFBbldvSXMxU0VTOFZ5TzNMWWVrLWc3?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "country": "Belgium",
+        "cluster": "North-West"
+      }
+    ]
+  }
 }

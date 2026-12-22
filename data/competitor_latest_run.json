@@ -1,55 +1,31 @@
 {
-  "runAt": "2026-12-21T14:38:28.709408+00:00",
-  "totalNew": 6,
+  "runAt": "2026-12-22T13:42:21.314557+00:00",
+  "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 6,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Hankook": [
+    "Yokohama Rubber": [
       {
-        "title": "Hankook and Schmitz Cargobull announce original equipment partnership - Hankook Media Center",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdzJCYzQ1NlJoYUhPeG92RlBHSkRiam1ycml2ZXNsZkhudHd1bkpoVzdNUHBmd3k5OFR0RGpPOEdrTGtBdGd4cWhmenE5Q3hwOUVGdldfU2tKNFJaSFhhVlFRUXNwdUVnbTZZTXhEb3l0Z3d4Zlp0ZlRWLTV1TjU3RjBXUTB1cXFmaVVYUUpoaVB4SmMwdjVPaHFnYVdMLWJTcjhxZGxzUnVEMm9JSnFZMG51cC11MzdMNDZpUl9QYjh1U1Zoamhr?oc=5",
-        "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT",
-        "category": "Korean"
-      }
-    ],
-    "Falken Tyres": [
-      {
-        "title": "Falken Tyres forms partnership with Men's EHF EURO 2022 - EHF Champions League",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0ZHcEpfdld3aDNxamxzTHI2TV9PRU1aTHR2N1c5NE0ydmI1VzFQWklFQkkxZ0Y4dDF0QjZyV0d3RUJTcXNwSE56elVuMk85NDdvcW5kN1hrZktVS1NFaV9hS2NvNUxrc0Vocy1jTFFPZklmUDhKNkRNelFfMUh0NldxNzdLRlJ3QlZNRzJSN0hmdVNpNHBwRUFTdTUtTkk1NDd4WjltYXlGUQ?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 01:27:15 GMT",
+        "title": "Yokohama Rubber to invest €100m in India tire capacity expansion - European Rubber Journal",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM213MllIZEtsYnZrUWxYNnkwRmNteVlOVHo4QkRaWTl5SkhOREdmcDNqeHp6R19DREdwRkh0WTJ2WW5mNWhkbUpXZWw2SS1GZWNBLUg0NU1PSC1aZ0twNUY3Mnl2ZGFIVDliNklBenF5TE1PUXB1Y1NndURNQjk3YU96eU1IdW9RTzZVT19McGdYMFRHUHJOaENIRjVaZTUwWWdicDJkeHpmRUowOHYzOHNXUWVpck94bmk0?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 07:43:30 GMT",
         "category": "Japanese"
       }
     ],
-    "Nokian Tyres": [
+    "Linglong Tire": [
       {
-        "title": "Russia’s loss is Romania’s gain - Emerging Europe",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpOXR0N3JJbWl0UjY2bXd3VW5yN2RDdTNNdE9kazhIWExCU09tTVVhSEEwUXZzLWtXQlRELXRtemtTN2VtQ3NIR1VSV25OSkxZNVlSWFZfX2dwV3dnY3ZVeHk3aVh4bVgz?oc=5",
-        "pubDate": "Wed, 02 Nov 2022 07:00:00 GMT",
-        "category": "Nordic"
-      }
-    ],
-    "Westlake Tire": [
-      {
-        "title": "10 Cheap Tire Brands That Are Actually Worth Buying - SlashGear",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2UVZmY1ZvMGxfVnowd2g3UnNacEFkZnBNYUFKVHFtcTU1bHM5UDBLLTQza1h6aUxTQWpDbDFjSHVPWW5iSWtZSFVfT2FNZ1BkX29aYkoyUDdPQWJUc1h3MHFKOHJldDNn?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 15:30:00 GMT",
+        "title": "China’s Linglong Tyre to Expand Serbian Plant to Meet European Demand; Shares Gain - 一财全球Yicai Global",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlFUb1Zid0VORVZkWWZRMm5lVm1FZFliNmZ1VkJaWm9ab0ZFd2JEeS1LSHB6TGpGN000bDZiV2trVTNyNjVBczhPUW1CSFEwRFptQ1RwbnhJQm53WC04c0VWb3o2ZUh0YTlNeVBLVVFUT3ZSMzQyS2lJaUN0QWlLNTB3VHlEYl9DOEc1UDNRWHI4Y2FGOF94ZWJQSDJJQkZOQVlZU0djTlVnTnVxYXNibXVXbWhsdWF4djZYcQ?oc=5",
+        "pubDate": "Fri, 09 Aug 2024 07:00:00 GMT",
         "category": "Chinese"
       }
     ],
-    "Prometeon Tyre Group": [
+    "Double Coin": [
       {
-        "title": "‘Strong double-digit’ – Premium tyres & SuperTruck driving Prometon market share - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbDdYQjJWYkQwa0NQSlN5UVFySEtSWWJuTXJlbWJiVjJWRWZlZ3N4Yi1TWDFIakVjaGw0a2pONW9lYzVTVXllTk9ERmhCSU9QQ0kzYnY4ZVc3Sjl5OVhmU3FlTHIzRnhPYXAxemd2TUc0dEdaa2o4aDlta0YzaVpOSUliRTBkNmNsYjhrZTMtdzlzODBsT2FSckxscVplVjNLR21HejdhQjJoWHhpQWc?oc=5",
-        "pubDate": "Mon, 13 May 2024 07:00:00 GMT",
-        "category": "Industrial/TBR"
-      }
-    ],
-    "JK Tyre": [
-      {
-        "title": "JK Tyre plans ₹6,000 crore expansion to boost manufacturing capacity and exports - Maritime Gateway",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWVlWenN2WlpoOUNsLU04OHZnMnhqRGNVS1BoZERzeGR6MmNMQWt0OTJMdWlfSDlPemtyeG4wVm9vR3AxcTJjdzJ2UzNWME9jNDE2Qk9WWGVaaFQzaEx4UmxkRjVESXZWODE2d3RSQTJOOWx1cnZ2TFY4eTEtOTVsbVZibjA3WmdoN2ZWMHFLY3NWSUYyRkpBSmhFMzNjWS1TTGZaUjNFMmFOZmhaVEphelBjeGVob0E5cUh2LQ?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 01:10:00 GMT",
-        "category": "Indian"
+        "title": "Double Coin North America Announces Launch of Redesigned Website - Mining.com",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSThWYjlkbllVenBTYlhqU0NwOHVzNkJjbVVvWVNnV09SQzk1cUhRUHI2c01BX09yWUhneG1LVmw0UzA0OGt0bjRwNExxVnE5MTRoOGYySmdLblZWOXdQY1UteTJIRGtJVFVwZ0VGaERpc0Z3SGRCTzFJQWJEU29iQ185aEdiNVl0b2kwM3Jpd3ZESVdPb0Z3?oc=5",
+        "pubDate": "Tue, 04 Aug 2015 07:00:00 GMT",
+        "category": "Chinese"
       }
     ]
   }
