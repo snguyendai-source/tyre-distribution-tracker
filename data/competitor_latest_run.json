@@ -1,31 +1,29 @@
 {
-  "runAt": "2026-12-22T13:42:21.314557+00:00",
+  "runAt": "2026-12-23T13:22:20.795775+00:00",
   "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Yokohama Rubber": [
+    "Continental": [
       {
-        "title": "Yokohama Rubber to invest €100m in India tire capacity expansion - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM213MllIZEtsYnZrUWxYNnkwRmNteVlOVHo4QkRaWTl5SkhOREdmcDNqeHp6R19DREdwRkh0WTJ2WW5mNWhkbUpXZWw2SS1GZWNBLUg0NU1PSC1aZ0twNUY3Mnl2ZGFIVDliNklBenF5TE1PUXB1Y1NndURNQjk3YU96eU1IdW9RTzZVT19McGdYMFRHUHJOaENIRjVaZTUwWWdicDJkeHpmRUowOHYzOHNXUWVpck94bmk0?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 07:43:30 GMT",
-        "category": "Japanese"
+        "title": "Continental designs an efficient tyre for electric Renaults - Flottes Automobiles",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUVRucXBzY3N3Wld1dFJvQl9QemxxVFRxbDU0ZHhhSmtrTHNwQkhuZVFsUnV0eFRiR3ViSW8zUVdreG81OFpMamNIWnJWbHA1N2c0MC1nNXRTZDNR?oc=5",
+        "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+        "category": "Premium global"
       }
     ],
-    "Linglong Tire": [
+    "Nankang Rubber": [
       {
-        "title": "China’s Linglong Tyre to Expand Serbian Plant to Meet European Demand; Shares Gain - 一财全球Yicai Global",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlFUb1Zid0VORVZkWWZRMm5lVm1FZFliNmZ1VkJaWm9ab0ZFd2JEeS1LSHB6TGpGN000bDZiV2trVTNyNjVBczhPUW1CSFEwRFptQ1RwbnhJQm53WC04c0VWb3o2ZUh0YTlNeVBLVVFUT3ZSMzQyS2lJaUN0QWlLNTB3VHlEYl9DOEc1UDNRWHI4Y2FGOF94ZWJQSDJJQkZOQVlZU0djTlVnTnVxYXNibXVXbWhsdWF4djZYcQ?oc=5",
-        "pubDate": "Fri, 09 Aug 2024 07:00:00 GMT",
-        "category": "Chinese"
-      }
-    ],
-    "Double Coin": [
+        "title": "【Nankang Rubber Tire FY2026 Q3 Earnings Call】\"World Pearl\" Handovers Booked; Consolidated EPS NT$5.81; Tire Core Revenue Down 17.6% YoY as Losses Widen - finance.biggo.com",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLbDZfWXVmVHFKX2J0ckxmQXZKVVI1WVJFeXZCdE9mbFpka1VpenNkdkU0NTQyV0ZyS1NOYm9KMzBkUTQwYVFrcXN3UlpSYWxWNEdvQ1c5MHBhbW50TkRqSkxR?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 11:34:00 GMT",
+        "category": "Taiwanese"
+      },
       {
-        "title": "Double Coin North America Announces Launch of Redesigned Website - Mining.com",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSThWYjlkbllVenBTYlhqU0NwOHVzNkJjbVVvWVNnV09SQzk1cUhRUHI2c01BX09yWUhneG1LVmw0UzA0OGt0bjRwNExxVnE5MTRoOGYySmdLblZWOXdQY1UteTJIRGtJVFVwZ0VGaERpc0Z3SGRCTzFJQWJEU29iQ185aEdiNVl0b2kwM3Jpd3ZESVdPb0Z3?oc=5",
-        "pubDate": "Tue, 04 Aug 2015 07:00:00 GMT",
-        "category": "Chinese"
+        "title": "Nankang Rubber Tire stock: TWD 52.728 million parent funding - AD HOC NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFV2SHUyRDdpTmFMSGRlU1RndTE3QVRBV1lWOE9paHpFUTktaV9Fb3Z0MnpkN0dQRWxvZ01Zb3ZHSV9HX093WEl6X3lHNnJFN3ZLYkptSlZwN1JpTXdRbWlMaXFkdnRabktrM3J3a0ppVXkwTEVKamtFUGZnVzlMU0NjcUxrU0dzUlVWNzBlWVV2NXFCb1lUWUF5YnJYbXZxOXdDWTFjUHhuNktCdlZQSlN1Smd0a3VCREE?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 23:56:57 GMT",
+        "category": "Taiwanese"
       }
     ]
   }
