@@ -1,52 +1,34 @@
 {
-  "runAt": "2026-12-24T13:29:58.553679+00:00",
-  "totalNew": 5,
+  "runAt": "2026-12-25T13:20:19.405360+00:00",
+  "totalNew": 3,
   "entitiesChecked": 118,
-  "entitiesWithNews": 5,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Allopneus": [
+    "Premio": [
       {
-        "title": "Michelin takes full ownership of online retailer Allopneus - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXZNOThMQXNxOE1sRER5bVN0eTdjTzVXdVY5b3pGR1k4QzNLbE1MWlpyNXFaMXBKWFp4aFRYNWxaS1pLRzF2ai1VNTNXbWxvZjF4TDNmSUw3UzVLLUw0VVlnWVJWV1pOMzlKMFMxaHRZX0FBNWI2TWtxWXZmX2pydVU1YjFVVm9xU3BUTzZ5WjM2VnB3T1NVdkRXZmkyazk1T3Bzd0ZDV0ZVc2hQOVh4b2ZkQTA?oc=5",
-        "pubDate": "Thu, 26 Aug 2021 07:00:00 GMT",
+        "title": "Mercedes ‘excited’ by the challenge of solving tyre blistering problems that blunted Silverstone pace - Formula 1",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNkNjbDZkU0VZdldIbUxCS1V2LUJaUWtyOXl1UTZCUWt4OEQ5ZVBEV19jMk5fVFk3UmxSQ084QmJJaXdKZDBJUHRCZUd4MzRsSkZyNUtSUl90bjNCckVmTXFZRlZTUnpJWWJlMU9SZFZ5UmJYbTVmWS1rV1Y5NFhNMWVKZUZJcEVmbUM4djZYUFdVVDRKYlhiOTQyaXFNTExsOUVCVlpuT2hnQWhQRzVnMUJFUzN1QlJJVFZLSTdiYU5qemhvS2lIeV9PRnFhZVM5SFpuS3BXeXhGd2EwNmY0dDlBdnVFMzJKYTRTTmFHbkdPVUJLam93ZFBR?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 07:08:02 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Feu Vert": [
+      {
+        "title": "Feu vert pour la Cadillac haut de gamme - L'Auto-Journal",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1NiTXU1RFBNczdJMWFGU3JiLWFSbk5VR0NKckE3ZW1iN0xLaVBYTHMzWkluZHptSlBBd0xmVnFPaDlCdlFXaWdqMXF1cjRGSG9WV0c2OHBGV2ZyaU5RRl82RW43T2NhbkMzcmRUU2hZVThOeXREd0VYbG9kSjRTbUU0OVo1Z0FSUDlhSUlvRThfWFI4dlFvNW14dTRUTGdiMEdxWjk2R3I?oc=5",
+        "pubDate": "Sat, 28 Nov 2020 08:00:00 GMT",
         "country": "France",
         "cluster": "South-West"
       }
     ],
-    "Kwik Fit": [
+    "Halfords Autocentres": [
       {
-        "title": "10 crazy tyre facts you need to know - Autocar",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaHk2Q0w5Y0hCczNVN3lKVzN4NWdHNVZMRFVEc2l4cm5HaDZTbVlrWmVLT1FEbXlCX2JGTXRpYjhWcXUyVjc5VmlBUTNLVm1jT2V0T2JGTUwyV1BObU9pYkVhdzNmRGxFN1VCRjZDUU1zLU5wU3FkckduMk1WWEEwYjEwejB3RkktX3Z3VVJuUHl6NmNCTWVwNHA0UGg0NXUxVkNSaVlpVUtGM3JzbllxTDlB?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
+        "title": "Halfords closed 43 ‘underperforming garages’ in 2026 - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTU5LTVqY1NlRkJEM2V0WW16Tl9WWVA0d2JKeHo0bnlQd01QUzVyNzludFZWVDFuclVhVnpHNU5nbXc5ZWlDSUpNYjlHc3RaWDFkOHFNRzZBZ2g1eUxKTlM0aW5MR0xncmYwd3pLc2JxWHRjVENGcHdINXRsTXBBVXBXTVZDVTZNY2NtcFFR?oc=5",
+        "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
         "country": "UK",
         "cluster": "North-West"
-      }
-    ],
-    "Point S UK": [
-      {
-        "title": "Shaikly Motor Company acquires ex-ATS Euromaster location - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82VE00dnZibHdKcGptNGZWQVpYWTBtVFRRVXp4NGRyTkRJd3JodmpPQ1FRSk9rNl9qZFRPNEthZFQ5T1VQLWJhaVhGcw?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 17:45:19 GMT",
-        "country": "UK",
-        "cluster": "North-West"
-      }
-    ],
-    "Marangoni": [
-      {
-        "title": "G&S Tyres joins Marangoni Ringtread Network - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVdUNlZ5X2pEVWtwRmkzM21aQ3RwX1JlcmtBTlBDTGhJSG50R2s4THdCb2c5Rk5YUG5xWDAtenVzdWE3VlBJaFVNc2lDMC1NZ0YwN0plc0FrWENQalQ3MTJ6Mml4OEIwS1VrcC03OXBTZFhnejUyOGpoNnV2dUx5dEtrcw?oc=5",
-        "pubDate": "Fri, 14 Jul 2023 07:00:00 GMT",
-        "country": "Italy",
-        "cluster": "South-West"
-      }
-    ],
-    "Genan Holding": [
-      {
-        "title": "Agreement on Genan’s future now in place - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tODhsM25WSlM5TUNLQ3hpVmVVdUh3dlhTQURuTXJiN1hwODBPVjdpN211a182cFJsWGkzNFNCQTVEWlAzaUxGSzF2bkxRRmRlSDFWYVpxWFkyVTRwTC1Mclp6RlJqaXdQNGRhMjRzZG9ZdUFrNWhDSjJUUGpQSEU?oc=5",
-        "pubDate": "Wed, 25 Feb 2015 08:00:00 GMT",
-        "country": "Denmark",
-        "cluster": "Central"
       }
     ]
   }

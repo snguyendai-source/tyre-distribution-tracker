@@ -1,5 +1,10 @@
 [
   {
+    "runAt": "2026-12-25T13:20:19.405360+00:00",
+    "totalNew": 3,
+    "entitiesWithNews": 3
+  },
+  {
     "runAt": "2026-12-24T13:29:58.553679+00:00",
     "totalNew": 5,
     "entitiesWithNews": 5
@@ -293,10 +298,5 @@
     "runAt": "2026-10-26T12:32:36.182674+00:00",
     "totalNew": 12,
     "entitiesWithNews": 7
-  },
-  {
-    "runAt": "2026-10-25T10:59:41.488690+00:00",
-    "totalNew": 2,
-    "entitiesWithNews": 2
   }
 ]

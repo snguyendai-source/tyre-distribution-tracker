@@ -1,39 +1,31 @@
 {
-  "runAt": "2026-12-24T13:29:58.553679+00:00",
-  "totalNew": 4,
+  "runAt": "2026-12-25T13:20:19.405360+00:00",
+  "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 4,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Continental": [
+    "Pirelli": [
       {
-        "title": "Continental announces switch to STI Group’s recycled corrugated board in bike tyre packaging - Packaging Europe",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0hIeG56M3Z3bk1KT0l3cjNGeWI4bHltTENySmZqWlBuU0VkOGVLU1ZOMmFnaG14Vm5nUERTRFE5YXhDMXkzNUNicDB0YXZpZGtlVFZNRHpITU9qVlJFTGJ5aEJNWGtHWlA0QXc1T1NfVFZDQnRaOGJJRU1LcE1HUEJQeWt6c1RqbVQ0dXgySTZwMVRWRGF0aXc4bjZQcUFxN3Vya0tYUlJvY201SEJvZlhjeUM4Y2xaLTJBYU1XdXRLZw?oc=5",
-        "pubDate": "Sun, 04 Oct 2026 22:59:28 GMT",
+        "title": "Pirelli Launches First Closed-Loop Tyre Recycling Initiative in North America - Tyre & Rubber Recycling",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVE1IMjdXakNaWXNrUjJjSE1aNkM3ZUt6Q3lONzFoQ1A0cUhUVGJxdTNyN2pRV3RwWUJrMWY0MmNWYndnZFdGaFJpUEFfeGo4cmVWVVVrZHptSE05SEkyRm1MOS1weDVuN0pvRllpcm9VdEg4ZG84SnhLRXJOejhKVU5obDg3dXVqV19DeDd1YTY2WmlnaHcxSk5VLUpXdmdhSmcwNWtiWVZwMzI1QkM3V0FSdVpQOE1mZjExT1JlUHdXT0pMMG51d2k0Yw?oc=5",
+        "pubDate": "Mon, 18 May 2026 07:00:00 GMT",
         "category": "Premium global"
       }
     ],
-    "Yokohama Rubber": [
+    "Hankook": [
       {
-        "title": "Yokohama accelerates tire simulation calculations 30-fold - European Rubber Journal",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmJ3Y0JnYjVmOFdDdW5tMEpmU1lxSlBMdlJpblFTZURUVXBOMjNyTGRXM25ubUtCLUVZZGZ0XzlHWmxjRURJOHZDc1d1RjVQMU1LNGhRX1BJdTc2Ukc5bDlxLXJRbjRCYUM0eHJ6d1I2aXdZOW5mNmUxZmtSaEZQckduM1VjOTh2bXFPS19hX2dIQWh6aDFlTlB6TUNDazRkR1VQQUxJSklkMFlVWkV4UlBOdw?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 06:18:55 GMT",
-        "category": "Japanese"
+        "title": "85 years of Hankook: from Korean pioneer to one of the world’s leading tyre manufacturers - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb2VJTEZGM3ZHcGhtMHNfX3FTSnlhdW5zZkozQ3RReGVqemZmeUZHU19JdE92ZHVmNXY0eEJ0bmxvMlFwc2xRVFJqcWM0MzlHbkVyVzRCTlJtb2dZNjQtT2ZvUzR2YkVCdGwxbGM5NkQ4RXlQb2REOW9vU1NNWTdlUTItd1pCV2dTRkpleVo2bm1YT2Fkd1VhMWZzMHFhZU5fcWp1cXd5b2EwZ3RSQ2N2dE9Ja0lyUlh6dVVGLVo4Qjc3TGFhTk9PNk43OGxQUEd3VGhjYWNXcVRHVHAxNEJwN3J3?oc=5",
+        "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT",
+        "category": "Korean"
       }
     ],
-    "Giti Tire": [
+    "Nokian Tyres": [
       {
-        "title": "Giti Tire appoints senior manager automotive engineering Europe OE - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONC03T2t4cDdPSUd3eGdFOTh1ZHNlYWZpbDA0clBhdGQ2N1JNZE93d0I2dDdpVkpXNVoyYzZjSGZKd05KQS1sRmROX1lrWmpRcVZleF92T1lOWWhMdDZKZWd1QUlqUXV4bWhTYVhvdExLRkJlbUN4d0ZyNUluLUlNR29YX3Frb25zbk5BN3pTMzg2aEhxV0xTMnkxVTZDSWZtZjIw?oc=5",
-        "pubDate": "Tue, 11 Jul 2023 07:00:00 GMT",
-        "category": "Chinese"
-      }
-    ],
-    "Nankang Rubber": [
-      {
-        "title": "NANKANG RUBBER TIRE CORP.,LTD. Earnings Call - December 23, 2026 - finance.biggo.com",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVndvQmVSc3Nrclo1YzJUYWxwQURGTGI0ZFlqcjdRWG1TNkU2RS02d3Vya3Bxa2lueTZoWEdneG1vSzQwNF83ZDZJN3cxNzNxQXFsSEdyRFZpTjFGYjZGY3FUUERhclhOZHBfQVdFc1hmcm11ZXNwcFdySXFqaUMyMg?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 12:45:59 GMT",
-        "category": "Taiwanese"
+        "title": "New EU label simplifies winter tire choice for consumers: The EU tire label is being renewed – focus on promoting winter safety and eco-friendliness - Cision News",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdDRoaldJMU03OEJPaS1HSXZPMi1BdmJDZ2NzYko3Ui1EMUFvNjFrOWZDdFdrRnZnQ1ZxNEkxNkp3SUdocWRnbzc2YWw4NWNxaTV1cFI3dDZ0WWdWX2wybUlKY0J4eWo2LWVoVm1ZbS11N0FheWhVTU1NZV9nQXZUc2NVaFY5M2tHbXY5TEd4eEp3TWdYek83Wk56dnN5aGQwbTRlOEc3MFV1NlNLdm96WmpDcWhiM3dCNmZNVDF5UWNCLXdtMjZaSGg5cXBncU1sUURia3BNM2txaXk0VUpmNVRR?oc=5",
+        "pubDate": "Tue, 03 Dec 2019 08:00:00 GMT",
+        "category": "Nordic"
       }
     ]
   }
