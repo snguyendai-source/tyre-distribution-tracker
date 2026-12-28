@@ -1,7 +1,17 @@
 {
-  "runAt": "2026-12-27T12:52:06.541019+00:00",
-  "totalNew": 0,
+  "runAt": "2026-12-28T15:55:15.280028+00:00",
+  "totalNew": 1,
   "entitiesChecked": 118,
-  "entitiesWithNews": 0,
-  "newItemsByEntity": {}
+  "entitiesWithNews": 1,
+  "newItemsByEntity": {
+    "Emil Frey": [
+      {
+        "title": "Pirelli unveils 2027 MotoGP tyre compounds and colour markings for 850cc era - Motors Addict",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONWtiV0c5cGR5VU9EOFBFM2VPX2RSeFl6ZEpEa3hXamhYbXBVT1ZEOW9tOXFrMy1oU2FjZktyNms1aVBvVjZHY19pZjhvYlpfWEtkWXdHSkQ2TW1sZEJzLWVWQmptLUpXQVRBMURuY2lNU2xmSjMtZU9lZmtQMmN6UVZGVUV4TmFybGhmcjZZbnh6MUVVRklXZUIwWWpJSFBKWHpYR1ctcV8zODdab0xrWUZYNi1zeEo4UFJWX3YydzZTdkdoal9MQXZWWldJRFBlVUdiMHBJeXdKTFQtcUsySQ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ]
+  }
 }

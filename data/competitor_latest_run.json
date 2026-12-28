@@ -1,39 +1,31 @@
 {
-  "runAt": "2026-12-27T12:52:06.541019+00:00",
-  "totalNew": 4,
+  "runAt": "2026-12-28T15:55:15.280028+00:00",
+  "totalNew": 3,
   "entitiesChecked": 26,
-  "entitiesWithNews": 4,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
-    "Goodyear": [
+    "Nokian Tyres": [
       {
-        "title": "Goodyear redefines the all-season category with Vector All Season 4 - WebWire",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wcEMtcHBGT213M3BuVmRIeVdIeEVSNzRwZVlIVE4xbUUzSUFfU0doZGc4SS1WQmV1emhBNVRmdXNhbFVONG90U05tb3VpR3RDaEUzbE1rLXJ3ZHViRDlKRA?oc=5",
-        "pubDate": "Tue, 05 May 2026 07:00:00 GMT",
-        "category": "Premium global"
+        "title": "Nokian Tyres Hakkapeliitta 01 Goes on Sale - Tire Review Magazine",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6bFZ4T1RtZlhEdXZ1OHA3Z3kyeE9OX1lTejV6Nm9KTkN4dHZ4VE40aFZGM3hxTUV5VzRLT29JQTVyT2FFaEdRRXZOcnp5MUt3aE1xMGN1eGpCSURJR0N0eUR3TlE5S1hNOWpaMFpsQmYxZw?oc=5",
+        "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
+        "category": "Nordic"
       }
     ],
-    "Kumho Tire": [
+    "Double Coin": [
       {
-        "title": "Kumho Plant to Make Tires for U.S. - Modern Tire Dealer",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0lsWWZ1REUyNHRSOXBtaHhUZnFwM2RQYXZJdFNmMVYwRzZQYVFWRnloaFUyVl9Fc0QyRjFxUzlzNllBYmdqUV9vQ0ZFclRZT0pBUkpnRmlQV0loVlN1M1VyOXB0YVQ4bzhKWUxqcVVxcmwxR1lPYVRRdEtjMF9kRzZaYU9oU3BONmk4aXQ1QmZqTDdmSFpF?oc=5",
-        "pubDate": "Mon, 08 Dec 2025 08:00:00 GMT",
-        "category": "Korean"
-      }
-    ],
-    "Falken Tyres": [
-      {
-        "title": "James Deane - Cision News",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHNUdCTXI4V0RYQnpQVDhZNjBCUHdPU0xPeGdZT1EyWFNBLWNUZ05lcnlqUlB6Qkdub3N6bnlvQXU2SzZ6X0R0aFhCM2w5U1loY1YtamF5SF9JLXY5RkJSeEVqQ3FnMTdvNHhJMnlCcUNwVG8?oc=5",
-        "pubDate": "Wed, 04 May 2016 07:00:00 GMT",
-        "category": "Japanese"
-      }
-    ],
-    "Aeolus Tyre": [
-      {
-        "title": "Final EC decision shows how anti-Chinese-produced truck tyre tariffs are working…or does it? - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhTUFhnQ1BXVGhsUk1WQm53UmlCWWZPWG1CWUhxcXMwQmYtN2hZNlVUWFVXUEx4c0l6M1o2UDFkT2VRZmEybXpQRy1icENaNmRSNEtyQ1hzaWZGRFM5XzM0djR2X0J3YU5kYlcyYWoyYVBlMzl0SnBkOUdqbXpNUTNOOEJmM1NnUFhwWDhqMW8xTzVzS0JYUXYyaWlpdUZMUEVlTk1GUTFOS2Q2OFJZZW5PajczQkRWT1VZaDAwZWtYcUU?oc=5",
-        "pubDate": "Fri, 17 Jan 2025 08:00:00 GMT",
+        "title": "Truck And Bus Radial Tire Strategy Expands In Europe - Tire Review Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UEV3c1VsQzBaYXV4NGMwM3VJNVZ5TUM5eUJtUGZjMzRUWkxRV2JUVVFNT2c5NExSNlAydjREMXhSM0FyaWItZUtPSWRHZUN6SzVuUWFNR2JUWXU1Nk12M1VLRnNJNldsb0E?oc=5",
+        "pubDate": "Tue, 30 Dec 2025 08:00:00 GMT",
         "category": "Chinese"
+      }
+    ],
+    "Nankang Rubber": [
+      {
+        "title": "EU Tightens Tariffs on Chinese Tires and Hybrid Cars; South Korean Automakers Face approximately $224 Million Annual Burden - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9USnBCNTJmUGtDVXZFY3VsWEtqVzBjTURNYUQwaWFYRDBSRU1TLUxfMnh3NjZEZjlJckpZLV9mSzZkX1V0LXBwM3IzVkpIay1ybXJocVF6c01YUlBJUWlGZEJDUnNKNW9xeFhKRkRUQV94SF8zRnc?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "category": "Taiwanese"
       }
     ]
   }
