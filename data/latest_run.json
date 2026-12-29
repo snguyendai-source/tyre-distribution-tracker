@@ -1,16 +1,25 @@
 {
-  "runAt": "2026-12-28T15:55:15.280028+00:00",
-  "totalNew": 1,
+  "runAt": "2026-12-29T14:44:41.913764+00:00",
+  "totalNew": 2,
   "entitiesChecked": 118,
-  "entitiesWithNews": 1,
+  "entitiesWithNews": 2,
   "newItemsByEntity": {
-    "Emil Frey": [
+    "Allopneus": [
       {
-        "title": "Pirelli unveils 2027 MotoGP tyre compounds and colour markings for 850cc era - Motors Addict",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONWtiV0c5cGR5VU9EOFBFM2VPX2RSeFl6ZEpEa3hXamhYbXBVT1ZEOW9tOXFrMy1oU2FjZktyNms1aVBvVjZHY19pZjhvYlpfWEtkWXdHSkQ2TW1sZEJzLWVWQmptLUpXQVRBMURuY2lNU2xmSjMtZU9lZmtQMmN6UVZGVUV4TmFybGhmcjZZbnh6MUVVRklXZUIwWWpJSFBKWHpYR1ctcV8zODdab0xrWUZYNi1zeEo4UFJWX3YydzZTdkdoal9MQXZWWldJRFBlVUdiMHBJeXdKTFQtcUsySQ?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "country": "Germany",
-        "cluster": "Central"
+        "title": "France winter tyre law 2026-27: chains, B58 and fines - Pixidia",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11dzVfbnJrR21DaFVvQXlDbjBlSzFmUDFZeUJfX1dDaGZfbjNjaVFJVW1hd083VEV1VXAyNG9zNVp3T01GUGEzdnF3TExGNS1TNDZnRWIyV3NZOVhyMHo4MzJxdGtxc1FERWN4TFl0aVY?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "country": "France",
+        "cluster": "South-West"
+      }
+    ],
+    "Kwik Fit": [
+      {
+        "title": "Car tyre firm founded by Sir Tom Farmer breaks through £800m turnover mark - The Herald",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEFPVGs4ZVNjXzVoaWNSMktpQWFRNzNvUm1iZGRNT1JuRjBXeUt0bGFkWl9paFV5VmtFbm1VTnE1YjRQTHNjRDZQOC02VndSS3V3WW92VUFrV0VRdFYwTnlNNkZqcVVKRWFQXzlOYWxQN1dzajRFWC0tRXBLZWRKazNYb2NaMTh2Q2VRSXBSWEdoc3dyMDRXb09yR2djZw?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
       }
     ]
   }

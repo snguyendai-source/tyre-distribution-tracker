@@ -1,31 +1,61 @@
 {
-  "runAt": "2026-12-28T15:55:15.280028+00:00",
-  "totalNew": 3,
+  "runAt": "2026-12-29T14:44:41.913764+00:00",
+  "totalNew": 7,
   "entitiesChecked": 26,
-  "entitiesWithNews": 3,
+  "entitiesWithNews": 6,
   "newItemsByEntity": {
-    "Nokian Tyres": [
+    "Bridgestone": [
       {
-        "title": "Nokian Tyres Hakkapeliitta 01 Goes on Sale - Tire Review Magazine",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6bFZ4T1RtZlhEdXZ1OHA3Z3kyeE9OX1lTejV6Nm9KTkN4dHZ4VE40aFZGM3hxTUV5VzRLT29JQTVyT2FFaEdRRXZOcnp5MUt3aE1xMGN1eGpCSURJR0N0eUR3TlE5S1hNOWpaMFpsQmYxZw?oc=5",
-        "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
-        "category": "Nordic"
+        "title": "Cabot Corporation Acquires Mexico Carbon Manufacturing S.A. de C.V. from Bridgestone - Tyre & Rubber Recycling",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLW90U1BaUG1fbDMtblJudHlJdHhnMk9STEhVZ3hnZmdMZW9mQjZNRzd1RXhEYldEbnFndk1lbUV4UW1TVEZGMVpVOVRfazc2WENjVGVHSVFzYXp5UmJ4V2lySWpVVm9Pb0Rna3VZdDg4SlpBa0F6aHBHTDltNUw1ZTk2dGlnNWxWSnFyZFE4VGRnb3hZaGlXTmZvSVpEN1FhQXBnemVhNXZxYkRESTkwT0J3dXhleF9OSXNLdTNYM0h6a0NTbWQ0VUtCUFJwelprbm1VT2FpT2VULW5Cbnc?oc=5",
+        "pubDate": "Tue, 03 Feb 2026 08:00:00 GMT",
+        "category": "Premium global"
+      }
+    ],
+    "Pirelli": [
+      {
+        "title": "ERC Tyre Supplier review: Pirelli at the double - FIA European Rally Championship",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEMxb3FKdVpyclFxZVh1ZzNzR1FURUJSeUtyTEluNjBlUlh0b0lvUF95SGlqR1lqOVRCWWFzdUlUamQzX05DMHZCM3c0UmtaV2lENzVwbVFaWEp4eXVLSkxpZXJEUlZIZVRLbHZJRE5lNHFFWGxUWk1Yc0YxMmRsbXRoMA?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 08:00:03 GMT",
+        "category": "Premium global"
+      },
+      {
+        "title": "South African Court Dismisses Pirelli Appeal in REDISA Fee Dispute - Tyre & Rubber Recycling",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0NLaTR2VXk3TDQtMXh1YXRHQWMtN3NkTW1pbmR1MFlwRjAtRFZuWHhyZ3MzX0xKZFdWWU9za05iU2VYS01aV1FISERQZ1hPWUYzRG9BSEMwVlk0UGZ0MVdHWjJ0dmZSaTlVYkZtcU03ZTRiME94bDFYbGZPN2FLZ1pwYXFEUlBTX2RhYmFIaEtHWnM2RWdmOXdPN2R1Z0VnVXZhRzl3RUd5clh6bjR3YUR4T1l2dkRSRDdEV0VyX0NsTDF1Smc?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 21:32:06 GMT",
+        "category": "Premium global"
+      }
+    ],
+    "Yokohama Rubber": [
+      {
+        "title": "Growth meets sustainability: Michelin continues to lead, Yokohama climbs, China’s tyremakers rising - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXJqUzcwbXVVSGJVcHRFT2I5V1RiWWJHMmFZVXI1bkh5MFhYRHNFdHUzRTdRNkRBM0JkMU4tLWh2ZHhHRURseXc3TEdmZTdXLW1LUzZVS3RwbUFvb0lwSlFuTTd0UG5kNG0tVjBqLXdaaThWaEF5MVdxdFpjcDc1Y3prSEV4RDh0SG83WGxaTU1iUTJKX3Eza3RwNFdCT2hSdlJTQVBTNjJFOHZROU1td0gzeG5BSEZCcEI2cDBuYkdlRTI0S2JBdTRn?oc=5",
+        "pubDate": "Fri, 17 Jul 2026 07:00:00 GMT",
+        "category": "Japanese"
       }
     ],
     "Double Coin": [
       {
-        "title": "Truck And Bus Radial Tire Strategy Expands In Europe - Tire Review Magazine",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UEV3c1VsQzBaYXV4NGMwM3VJNVZ5TUM5eUJtUGZjMzRUWkxRV2JUVVFNT2c5NExSNlAydjREMXhSM0FyaWItZUtPSWRHZUN6SzVuUWFNR2JUWXU1Nk12M1VLRnNJNldsb0E?oc=5",
-        "pubDate": "Tue, 30 Dec 2025 08:00:00 GMT",
+        "title": "Double Coin RLB450 tire receives EPA SmartWay verification - Fleet Equipment Magazine",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZcUVGQTV6TDIwb2RqakVmNVhuTndBcTctaXdmZktmODFmV3hhb092ZWhEZUVPbWMyenR2bGdDbmJqb2QwY1VhQjA2bTFzVUVIaTlERTYxV2dWZ1BFQU9BU1VCTE9FUHpNM0NBcVlmUEl5eWYwVGl0bTVibjVsVDA?oc=5",
+        "pubDate": "Thu, 22 Sep 2016 05:32:06 GMT",
         "category": "Chinese"
       }
     ],
     "Nankang Rubber": [
       {
-        "title": "EU Tightens Tariffs on Chinese Tires and Hybrid Cars; South Korean Automakers Face approximately $224 Million Annual Burden - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9USnBCNTJmUGtDVXZFY3VsWEtqVzBjTURNYUQwaWFYRDBSRU1TLUxfMnh3NjZEZjlJckpZLV9mSzZkX1V0LXBwM3IzVkpIay1ybXJocVF6c01YUlBJUWlGZEJDUnNKNW9xeFhKRkRUQV94SF8zRnc?oc=5",
-        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "title": "News-in-Brief - Tire Business",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlpGV19UcGVyNGg3amNhMHZ3amRLM0FkN0pmZHY3WmhscXN2U1VjdVB4MHVWWk5wOFpNX1NMSUxxa3hPeHJnZ3NJTWN4bnNyS191VWZiYWc2a1E1NVlxdEg0ZlBWdGcxWXJpV1lLU3RBaFJKWjNfNHN5RUJOUk1Cd0NB?oc=5",
+        "pubDate": "Mon, 31 Mar 2008 07:00:00 GMT",
         "category": "Taiwanese"
+      }
+    ],
+    "MRF Tyres": [
+      {
+        "title": "ERC Teams’ championship review: Team MRF Tyres to the four - FIA European Rally Championship",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTZvSEMwaTZFSUJ0aEg3aHQwUUdlR0pvUUhmQjdlYWNRYmJ1UUVWVlJkLURFS3ZIRFJ1blBuU09OTHlyWGNPbE5jTUFZbFdEcWczVEZubXNPVUU2YW4wa2Q4THQwRkNIQnViR1Bpb0xjTE1oRkVrVm1WMkhiWkhPSmdFa05UOU5ocmIxZGI2Uno?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 08:00:01 GMT",
+        "category": "Indian"
       }
     ]
   }
