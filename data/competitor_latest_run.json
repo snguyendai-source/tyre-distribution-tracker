@@ -1,61 +1,37 @@
 {
-  "runAt": "2026-12-29T14:44:41.913764+00:00",
-  "totalNew": 7,
+  "runAt": "2026-12-30T13:52:25.578810+00:00",
+  "totalNew": 4,
   "entitiesChecked": 26,
-  "entitiesWithNews": 6,
+  "entitiesWithNews": 3,
   "newItemsByEntity": {
     "Bridgestone": [
       {
-        "title": "Cabot Corporation Acquires Mexico Carbon Manufacturing S.A. de C.V. from Bridgestone - Tyre & Rubber Recycling",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLW90U1BaUG1fbDMtblJudHlJdHhnMk9STEhVZ3hnZmdMZW9mQjZNRzd1RXhEYldEbnFndk1lbUV4UW1TVEZGMVpVOVRfazc2WENjVGVHSVFzYXp5UmJ4V2lySWpVVm9Pb0Rna3VZdDg4SlpBa0F6aHBHTDltNUw1ZTk2dGlnNWxWSnFyZFE4VGRnb3hZaGlXTmZvSVpEN1FhQXBnemVhNXZxYkRESTkwT0J3dXhleF9OSXNLdTNYM0h6a0NTbWQ0VUtCUFJwelprbm1VT2FpT2VULW5Cbnc?oc=5",
-        "pubDate": "Tue, 03 Feb 2026 08:00:00 GMT",
-        "category": "Premium global"
-      }
-    ],
-    "Pirelli": [
-      {
-        "title": "ERC Tyre Supplier review: Pirelli at the double - FIA European Rally Championship",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEMxb3FKdVpyclFxZVh1ZzNzR1FURUJSeUtyTEluNjBlUlh0b0lvUF95SGlqR1lqOVRCWWFzdUlUamQzX05DMHZCM3c0UmtaV2lENzVwbVFaWEp4eXVLSkxpZXJEUlZIZVRLbHZJRE5lNHFFWGxUWk1Yc0YxMmRsbXRoMA?oc=5",
-        "pubDate": "Mon, 28 Dec 2026 08:00:03 GMT",
+        "title": "Bridgestone Launches Duravis MP Range to Help European Truck Fleets Optimise Cost Per Kilometre - Bridgestone EMEA newsroom",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWR5STZ2ZGtzQUtTcjlfM29nZUlDTzI4R00xQUxqOFd5bkxDZ2MyYkJabWVVRGNVOHRTQ3hIc3BBYU5NWWZDaXVadTd4R2RYZXQyRzhrd1RkNGdUOHpzc09IdmpzbENoalhmUDR5LWlUcktYV2NMSTVLeElQMU1hS3J2UDBNQWFRclVVSmpuLWQ1R2FkT2xoQ2NZRXo5MFR5UEdSWU9oUjJmUENycE1IWF9HS1UyMTlWbjd6SXNjV0FydS1FUWFIWmRFTQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 09:00:00 GMT",
         "category": "Premium global"
       },
       {
-        "title": "South African Court Dismisses Pirelli Appeal in REDISA Fee Dispute - Tyre & Rubber Recycling",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0NLaTR2VXk3TDQtMXh1YXRHQWMtN3NkTW1pbmR1MFlwRjAtRFZuWHhyZ3MzX0xKZFdWWU9za05iU2VYS01aV1FISERQZ1hPWUYzRG9BSEMwVlk0UGZ0MVdHWjJ0dmZSaTlVYkZtcU03ZTRiME94bDFYbGZPN2FLZ1pwYXFEUlBTX2RhYmFIaEtHWnM2RWdmOXdPN2R1Z0VnVXZhRzl3RUd5clh6bjR3YUR4T1l2dkRSRDdEV0VyX0NsTDF1Smc?oc=5",
-        "pubDate": "Mon, 28 Dec 2026 21:32:06 GMT",
+        "title": "Bridgestone Named Exclusive Tyre Supplier For Lamborghini Temerario Spyder - Autocar Professional",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeENEUHBPbjkxUUpBWDJoWDlzY20xc0prd2trSnJhTXFxRXRwek9WaHhNWWdrTEUtdWN0OV9vRTNHOGtzZktreC1zRHlGM3NkQzBfQzdFVDVxSHF2UlRiNVA3QzA3aWozY3dJUFUwUVhnZWg0OFZZMHBiejlJcXF1ZDJVZTJfVHRpQTVFTnZaWG9ieGlDNGJHQ2ZfZE1aUzV3SmJDOXdEWmxFUDJOYS0xSVdR0gG6AUFVX3lxTFBYRWVpQUJUeVdVY0cyQmVQeXlMaVpQQXBuRVZpQ2Y0emhoLTlkY3VLcTIxUTNRRk5vNGZyRUszWWl4N1VXTHF4ZVllbDV2ajFpQl8tY0hQRVVEOHBtak45c3d1bGY3MVRqMmwwSHFuU3NVLUxEMDJnNHRkRFI0Q050RkNWTkFnTEJkS3p1SUdnTjJyWGxZVk96VkhpRkFQbWNZSXdHMF9IX0tNaXBHQ0hDUUNJQjI0ZmhJdw?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
         "category": "Premium global"
       }
     ],
-    "Yokohama Rubber": [
+    "Hankook": [
       {
-        "title": "Growth meets sustainability: Michelin continues to lead, Yokohama climbs, China’s tyremakers rising - Tyrepress",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXJqUzcwbXVVSGJVcHRFT2I5V1RiWWJHMmFZVXI1bkh5MFhYRHNFdHUzRTdRNkRBM0JkMU4tLWh2ZHhHRURseXc3TEdmZTdXLW1LUzZVS3RwbUFvb0lwSlFuTTd0UG5kNG0tVjBqLXdaaThWaEF5MVdxdFpjcDc1Y3prSEV4RDh0SG83WGxaTU1iUTJKX3Eza3RwNFdCT2hSdlJTQVBTNjJFOHZROU1td0gzeG5BSEZCcEI2cDBuYkdlRTI0S2JBdTRn?oc=5",
-        "pubDate": "Fri, 17 Jul 2026 07:00:00 GMT",
-        "category": "Japanese"
+        "title": "Hankook Tyre UK to exclusively sponsor Transport Association Traffic Managers’ & Engineers’ Conference 2026 - Hankook Media Center",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNQVFaXzU5aEEyTFpGWE8zOTFrbzIzaGN5dkYwdDRIV21aamtNQ2FyOENrbUtmTEp5Y2hPeEV2ck9HWXBLY0RqamppalBicEJkOUFpOHRqX2dzcFA0X3NwWVNvM2d1dV9hYjF5b3JTTjRKRWI5YldITDFNb0Q1X3N4dk9MTS1LQlVhX3g2dkRtS3pmVlN2b3JEMjZWdWhiNXdoREUwRnBQa2ZxQ3RSS1hNc2NTMlVkMWJXdi1rdHNYSWMwbW9DLW53YkNDam5QQ2FBSjdyZ0h0M2p0OHdqOHIzRnYtbFY4bG95QTdXTG5yUEtHaVZWcWxBRFpoNTliRS0tS0VmbmRsNHVsOENHS0FYOWQxSHk1Nk0zcGpTMDh6a3BGZw?oc=5",
+        "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
+        "category": "Korean"
       }
     ],
     "Double Coin": [
       {
-        "title": "Double Coin RLB450 tire receives EPA SmartWay verification - Fleet Equipment Magazine",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZcUVGQTV6TDIwb2RqakVmNVhuTndBcTctaXdmZktmODFmV3hhb092ZWhEZUVPbWMyenR2bGdDbmJqb2QwY1VhQjA2bTFzVUVIaTlERTYxV2dWZ1BFQU9BU1VCTE9FUHpNM0NBcVlmUEl5eWYwVGl0bTVibjVsVDA?oc=5",
-        "pubDate": "Thu, 22 Sep 2016 05:32:06 GMT",
+        "title": "Double Coin updates mobile crane tire line - Power Progress",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0JyTFBzdFFHUnVZbnhCQ3E1Q0pnaHQ0c0lrdUxhQ3BnQndMVU5wSklGdXVmdTRHckdHcThBWGVsSWd3bFpaMjNYcUhQTWV3TEE2RVRtRm03WFk2UTVYcjB6UXRsRFNacnlZT0MtUTdfS29mLUxTM29qT1ZJV2pUZU4tSVNVZnpKOGlscTBJZVJpUG1aNjFOcQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 12:11:59 GMT",
         "category": "Chinese"
-      }
-    ],
-    "Nankang Rubber": [
-      {
-        "title": "News-in-Brief - Tire Business",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlpGV19UcGVyNGg3amNhMHZ3amRLM0FkN0pmZHY3WmhscXN2U1VjdVB4MHVWWk5wOFpNX1NMSUxxa3hPeHJnZ3NJTWN4bnNyS191VWZiYWc2a1E1NVlxdEg0ZlBWdGcxWXJpV1lLU3RBaFJKWjNfNHN5RUJOUk1Cd0NB?oc=5",
-        "pubDate": "Mon, 31 Mar 2008 07:00:00 GMT",
-        "category": "Taiwanese"
-      }
-    ],
-    "MRF Tyres": [
-      {
-        "title": "ERC Teams’ championship review: Team MRF Tyres to the four - FIA European Rally Championship",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTZvSEMwaTZFSUJ0aEg3aHQwUUdlR0pvUUhmQjdlYWNRYmJ1UUVWVlJkLURFS3ZIRFJ1blBuU09OTHlyWGNPbE5jTUFZbFdEcWczVEZubXNPVUU2YW4wa2Q4THQwRkNIQnViR1Bpb0xjTE1oRkVrVm1WMkhiWkhPSmdFa05UOU5ocmIxZGI2Uno?oc=5",
-        "pubDate": "Sun, 27 Dec 2026 08:00:01 GMT",
-        "category": "Indian"
       }
     ]
   }
