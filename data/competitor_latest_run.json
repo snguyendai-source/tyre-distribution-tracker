@@ -1,7 +1,16 @@
 {
-  "runAt": "2027-01-01T14:43:08.802715+00:00",
-  "totalNew": 0,
+  "runAt": "2027-01-02T13:16:03.554983+00:00",
+  "totalNew": 1,
   "entitiesChecked": 26,
-  "entitiesWithNews": 0,
-  "newItemsByEntity": {}
+  "entitiesWithNews": 1,
+  "newItemsByEntity": {
+    "Bridgestone": [
+      {
+        "title": "Bridgestone launches Duravis MP range to help truck fleets optimise cost per kilometre - Bridgestone EMEA newsroom",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFk5RVRmRU1Bb1hVU2wxb2xjb1MtUDFla21BeEtXTEVGYUhWbDJYaWlmTndMbEpsY29zSks1OG5mRVV2ODg0NzZ6VUR4VXVfQmV4UkU2c1JHZWoySXpuRi1XZVhhUG1jQTFtSVkwcnJ4OEhyNkR3bUlmTTR6X0VuTzJjWnAzeVBYV2R2V3pzdlF3SlVyYU41WHJtQTN5M1hxMmZPaHFoVEdpSHk1R2dsVFVEM3huYTVrRnBFb3AtOHNoT1k?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "category": "Premium global"
+      }
+    ]
+  }
 }

@@ -1,7 +1,26 @@
 {
-  "runAt": "2027-01-01T14:43:08.802715+00:00",
-  "totalNew": 0,
+  "runAt": "2027-01-02T13:16:03.554983+00:00",
+  "totalNew": 2,
   "entitiesChecked": 118,
-  "entitiesWithNews": 0,
-  "newItemsByEntity": {}
+  "entitiesWithNews": 2,
+  "newItemsByEntity": {
+    "Emil Frey": [
+      {
+        "title": "Lucid Announces Expansion to France, Its Sixth European Market - eletric-vehicles.com",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnU5ZXgtRVE0aDFCcWt2UV9iSG1DZFFyVVYxalFNbUtLTVVqWmZLT0N4R0lmeGFPbVN0SFozcElpSEdtUDFHMC0zWmdZRXVhcEFwblFoR0F2UVlaU0FVWDJWRGJ5bU5rejE1ZHBUUWgwX255Y3RGSnlIVWR6OEZIMU9SWE9YVjI4OTF1Unk1dVlyVkU4ZTV3a2Z3U0xIQQ?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
+        "country": "Germany",
+        "cluster": "Central"
+      }
+    ],
+    "Point S UK": [
+      {
+        "title": "Shaikly Motor Company acquires ex-ATS Euromaster location - Tyrepress",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVp3cGdSSzFNSUV1ODYxVlNYZHMxR3NORjhZVDdJNGo1amJHbzNBV1J3LU5iTzdjVXZsdEhrRVlmdzRsRHFSSkNjcXRJODN1VmlJV0tVbWMtVnVQNzhlcGdVTE0weXc5RU5wa1gxbndLMlhja0JuWWx0aGF4X24wRzh6N1FZd29ScEpnTExHa0k3eDZyU3hJ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "country": "UK",
+        "cluster": "North-West"
+      }
+    ]
+  }
 }
